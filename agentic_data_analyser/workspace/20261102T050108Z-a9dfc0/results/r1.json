@@ -1,0 +1,56 @@
+{
+ "result_id": "r1",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "mean"
+   },
+   {
+    "column": "revenue",
+    "function": "count"
+   }
+  ],
+  "group_by": [
+   "customer_segment"
+  ]
+ },
+ "seconds": 0.008,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "Computed mean_revenue, count_revenue by customer_segment over 3,169 rows \u2192 3 row(s). Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "total_count_revenue": 3169.0
+  },
+  "table": {
+   "columns": [
+    "customer_segment",
+    "mean_revenue",
+    "count_revenue"
+   ],
+   "rows": [
+    {
+     "customer_segment": "Consumer",
+     "mean_revenue": 539.01315,
+     "count_revenue": 1089
+    },
+    {
+     "customer_segment": "Small Business",
+     "mean_revenue": 532.699709,
+     "count_revenue": 1031
+    },
+    {
+     "customer_segment": "Corporate",
+     "mean_revenue": 512.702002,
+     "count_revenue": 1049
+    }
+   ],
+   "total_rows": 3
+  }
+ },
+ "notes": []
+}

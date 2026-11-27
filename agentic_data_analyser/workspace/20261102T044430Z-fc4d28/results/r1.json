@@ -1,0 +1,64 @@
+{
+ "result_id": "r1",
+ "tool": "correlation",
+ "args": {
+  "dataset": "df",
+  "method": "pearson",
+  "columns": [
+   "unit_price",
+   "revenue"
+  ]
+ },
+ "seconds": 0.0135,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "Pearson correlation over 1 pair(s). Strongest: unit_price ~ revenue r = 0.864 (strong positive). Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "method": "pearson",
+   "strongest": {
+    "column_a": "unit_price",
+    "column_b": "revenue",
+    "r": 0.864465
+   },
+   "matrix": {
+    "unit_price": {
+     "unit_price": 1.0,
+     "revenue": 0.8645
+    },
+    "revenue": {
+     "unit_price": 0.8645,
+     "revenue": 1.0
+    }
+   }
+  },
+  "table": {
+   "columns": [
+    "column_a",
+    "column_b",
+    "r",
+    "p_value",
+    "n",
+    "strength"
+   ],
+   "rows": [
+    {
+     "column_a": "unit_price",
+     "column_b": "revenue",
+     "r": 0.864465,
+     "p_value": 0.0,
+     "n": 3169,
+     "strength": "strong positive"
+    }
+   ],
+   "total_rows": 1
+  },
+  "notes": [
+   "Correlation measures association, not causation."
+  ]
+ },
+ "notes": [
+  "Correlation measures association, not causation."
+ ]
+}

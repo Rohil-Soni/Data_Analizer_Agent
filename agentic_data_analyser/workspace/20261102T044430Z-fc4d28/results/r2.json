@@ -1,0 +1,64 @@
+{
+ "result_id": "r2",
+ "tool": "correlation",
+ "args": {
+  "dataset": "df",
+  "method": "spearman",
+  "columns": [
+   "unit_price",
+   "revenue"
+  ]
+ },
+ "seconds": 0.0044,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Spearman correlation over 1 pair(s). Strongest: unit_price ~ revenue r = 0.923 (strong positive). Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "method": "spearman",
+   "strongest": {
+    "column_a": "unit_price",
+    "column_b": "revenue",
+    "r": 0.923014
+   },
+   "matrix": {
+    "unit_price": {
+     "unit_price": 1.0,
+     "revenue": 0.923
+    },
+    "revenue": {
+     "unit_price": 0.923,
+     "revenue": 1.0
+    }
+   }
+  },
+  "table": {
+   "columns": [
+    "column_a",
+    "column_b",
+    "r",
+    "p_value",
+    "n",
+    "strength"
+   ],
+   "rows": [
+    {
+     "column_a": "unit_price",
+     "column_b": "revenue",
+     "r": 0.923014,
+     "p_value": 0.0,
+     "n": 3169,
+     "strength": "strong positive"
+    }
+   ],
+   "total_rows": 1
+  },
+  "notes": [
+   "Correlation measures association, not causation."
+  ]
+ },
+ "notes": [
+  "Correlation measures association, not causation."
+ ]
+}

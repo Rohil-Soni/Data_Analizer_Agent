@@ -1,0 +1,117 @@
+{
+ "result_id": "r3",
+ "tool": "filter_rows",
+ "args": {
+  "dataset": "df",
+  "conditions": [
+   {
+    "column": "units",
+    "operator": ">",
+    "value": "50"
+   }
+  ],
+  "sort_by": "units",
+  "limit": 20
+ },
+ "seconds": 0.006,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Kept 6 of 3,169 rows (0.2%) [units > 50; sorted by units descending; first 20 rows]. Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "rows_in": 3169,
+   "rows_out": 6
+  },
+  "table": {
+   "columns": [
+    "order_id",
+    "order_date",
+    "region",
+    "product_category",
+    "product",
+    "customer_segment",
+    "units",
+    "unit_price",
+    "discount",
+    "revenue"
+   ],
+   "rows": [
+    {
+     "order_id": "ORD-01014",
+     "order_date": "2025-04-30T00:00:00",
+     "region": "West",
+     "product_category": "Groceries",
+     "product": "Tea Box",
+     "customer_segment": "Consumer",
+     "units": 112,
+     "unit_price": 8.45,
+     "discount": 0.0,
+     "revenue": 946.4
+    },
+    {
+     "order_id": "ORD-00886",
+     "order_date": "2025-04-16T00:00:00",
+     "region": "North",
+     "product_category": "Groceries",
+     "product": "Tea Box",
+     "customer_segment": "Corporate",
+     "units": 102,
+     "unit_price": 9.35,
+     "discount": 0.05,
+     "revenue": 906.01
+    },
+    {
+     "order_id": "ORD-02178",
+     "order_date": "2025-09-10T00:00:00",
+     "region": "East",
+     "product_category": "Groceries",
+     "product": "Olive Oil",
+     "customer_segment": "Corporate",
+     "units": 101,
+     "unit_price": 12.28,
+     "discount": 0.1,
+     "revenue": 1116.25
+    },
+    {
+     "order_id": "ORD-02825",
+     "order_date": "2025-11-26T00:00:00",
+     "region": "West",
+     "product_category": "Groceries",
+     "product": "Coffee Beans",
+     "customer_segment": "Consumer",
+     "units": 100,
+     "unit_price": 17.69,
+     "discount": 0.0,
+     "revenue": 1769.0
+    },
+    {
+     "order_id": "ORD-01396",
+     "order_date": "2025-06-10T00:00:00",
+     "region": "South",
+     "product_category": "Groceries",
+     "product": "Olive Oil",
+     "customer_segment": "Consumer",
+     "units": 91,
+     "unit_price": 12.91,
+     "discount": 0.0,
+     "revenue": 1174.81
+    },
+    {
+     "order_id": "ORD-02498",
+     "order_date": "2025-10-19T00:00:00",
+     "region": "East",
+     "product_category": "Groceries",
+     "product": "Tea Box",
+     "customer_segment": "Consumer",
+     "units": 81,
+     "unit_price": 8.86,
+     "discount": 0.0,
+     "revenue": 717.66
+    }
+   ],
+   "total_rows": 6
+  }
+ },
+ "notes": []
+}

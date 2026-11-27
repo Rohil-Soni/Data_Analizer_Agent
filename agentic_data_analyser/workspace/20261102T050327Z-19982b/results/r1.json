@@ -1,0 +1,62 @@
+{
+ "result_id": "r1",
+ "tool": "describe_statistics",
+ "args": {
+  "dataset": "df",
+  "columns": [
+   "revenue"
+  ]
+ },
+ "seconds": 0.0044,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "Statistics for 1 numeric column(s) over 3,169 rows of 'df'.",
+  "data": {
+   "revenue": {
+    "count": 3169,
+    "missing": 0,
+    "mean": 528.249643,
+    "std": 801.371566,
+    "min": 6.77,
+    "p25": 51.45,
+    "median": 193.94,
+    "p75": 606.35,
+    "max": 4669.95,
+    "sum": 1674023.12
+   }
+  },
+  "table": {
+   "columns": [
+    "column",
+    "count",
+    "missing",
+    "mean",
+    "std",
+    "min",
+    "p25",
+    "median",
+    "p75",
+    "max",
+    "sum"
+   ],
+   "rows": [
+    {
+     "column": "revenue",
+     "count": 3169,
+     "missing": 0,
+     "mean": 528.249643,
+     "std": 801.371566,
+     "min": 6.77,
+     "p25": 51.45,
+     "median": 193.94,
+     "p75": 606.35,
+     "max": 4669.95,
+     "sum": 1674023.12
+    }
+   ],
+   "total_rows": 1
+  }
+ },
+ "notes": []
+}

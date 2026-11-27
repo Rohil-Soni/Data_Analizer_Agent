@@ -1,0 +1,142 @@
+{
+ "result_id": "r3",
+ "tool": "compare_periods",
+ "args": {
+  "by": [
+   "product"
+  ],
+  "time_column": "order_date",
+  "period_a": "2025Q2",
+  "time_grain": "quarter",
+  "period_b": "2025Q3",
+  "top_n": 10,
+  "metric": {
+   "function": "sum",
+   "column": "revenue"
+  }
+ },
+ "seconds": 0.0118,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "sum_revenue fell from 469,167.62 (2025Q2) to 380,892.11 (2025Q3), change -88,275.51 (-18.8%). Broken down by product. Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "metric": "sum_revenue",
+   "period_a": "2025Q2",
+   "period_b": "2025Q3",
+   "total_a": 469167.62,
+   "total_b": 380892.11,
+   "total_change": -88275.51,
+   "total_pct_change": -18.815346,
+   "top_drivers": [
+    {
+     "product": "Smartphone",
+     "change": -51235.3
+    },
+    {
+     "product": "Laptop",
+     "change": -22295.9
+    },
+    {
+     "product": "Monitor",
+     "change": -16076.22
+    }
+   ]
+  },
+  "table": {
+   "columns": [
+    "product",
+    "2025Q2",
+    "2025Q3",
+    "change",
+    "pct_change",
+    "share_of_total_change_pct"
+   ],
+   "rows": [
+    {
+     "product": "Smartphone",
+     "2025Q2": 119030.05,
+     "2025Q3": 67794.75,
+     "change": -51235.3,
+     "pct_change": -43.044004,
+     "share_of_total_change_pct": 58.04022
+    },
+    {
+     "product": "Laptop",
+     "2025Q2": 143521.98,
+     "2025Q3": 121226.08,
+     "change": -22295.9,
+     "pct_change": -15.534833,
+     "share_of_total_change_pct": 25.257175
+    },
+    {
+     "product": "Monitor",
+     "2025Q2": 50979.84,
+     "2025Q3": 34903.62,
+     "change": -16076.22,
+     "pct_change": -31.534465,
+     "share_of_total_change_pct": 18.211416
+    },
+    {
+     "product": "Headphones",
+     "2025Q2": 19633.06,
+     "2025Q3": 14822.12,
+     "change": -4810.94,
+     "pct_change": -24.50428,
+     "share_of_total_change_pct": 5.449915
+    },
+    {
+     "product": "Desk",
+     "2025Q2": 53213.26,
+     "2025Q3": 48879.92,
+     "change": -4333.34,
+     "pct_change": -8.143346,
+     "share_of_total_change_pct": 4.908881
+    },
+    {
+     "product": "Tea Box",
+     "2025Q2": 3554.89,
+     "2025Q3": 1894.77,
+     "change": -1660.12,
+     "pct_change": -46.699617,
+     "share_of_total_change_pct": 1.880612
+    },
+    {
+     "product": "Coffee Beans",
+     "2025Q2": 3794.07,
+     "2025Q3": 2413.52,
+     "change": -1380.55,
+     "pct_change": -36.387046,
+     "share_of_total_change_pct": 1.563911
+    },
+    {
+     "product": "Building Blocks",
+     "2025Q2": 5131.26,
+     "2025Q3": 4702.27,
+     "change": -428.99,
+     "pct_change": -8.360325,
+     "share_of_total_change_pct": 0.485967
+    },
+    {
+     "product": "Board Game",
+     "2025Q2": 3111.07,
+     "2025Q3": 2787.71,
+     "change": -323.36,
+     "pct_change": -10.393852,
+     "share_of_total_change_pct": 0.366308
+    },
+    {
+     "product": "Olive Oil",
+     "2025Q2": 3452.54,
+     "2025Q3": 3165.61,
+     "change": -286.93,
+     "pct_change": -8.310693,
+     "share_of_total_change_pct": 0.325039
+    }
+   ],
+   "total_rows": 10
+  }
+ },
+ "notes": []
+}

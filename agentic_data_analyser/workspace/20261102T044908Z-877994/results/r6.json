@@ -1,0 +1,84 @@
+{
+ "result_id": "r6",
+ "tool": "create_chart",
+ "args": {
+  "dataset": "df_5",
+  "chart_type": "line",
+  "x": "period",
+  "y": "sum_units"
+ },
+ "seconds": 0.0239,
+ "payload": {
+  "result_id": "r6",
+  "ok": true,
+  "summary": "Created a line chart: sum_units over period (12 points).",
+  "data": {
+   "chart_type": "line",
+   "x": "period",
+   "y": "sum_units",
+   "color": null,
+   "n_points": 12,
+   "note": null,
+   "dataset": "df_5"
+  },
+  "table": {
+   "columns": [
+    "period",
+    "sum_units"
+   ],
+   "rows": [
+    {
+     "period": "2025-01",
+     "sum_units": 844.0
+    },
+    {
+     "period": "2025-02",
+     "sum_units": 727.0
+    },
+    {
+     "period": "2025-03",
+     "sum_units": 758.0
+    },
+    {
+     "period": "2025-04",
+     "sum_units": 1029.0
+    },
+    {
+     "period": "2025-05",
+     "sum_units": 868.0
+    },
+    {
+     "period": "2025-06",
+     "sum_units": 897.0
+    },
+    {
+     "period": "2025-07",
+     "sum_units": 740.0
+    },
+    {
+     "period": "2025-08",
+     "sum_units": 791.0
+    },
+    {
+     "period": "2025-09",
+     "sum_units": 819.0
+    },
+    {
+     "period": "2025-10",
+     "sum_units": 870.0
+    },
+    {
+     "period": "2025-11",
+     "sum_units": 885.0
+    },
+    {
+     "period": "2025-12",
+     "sum_units": 905.0
+    }
+   ],
+   "total_rows": 12
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

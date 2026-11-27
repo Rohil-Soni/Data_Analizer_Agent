@@ -1,0 +1,113 @@
+{
+ "result_id": "r5",
+ "tool": "column_values",
+ "args": {
+  "dataset": "df",
+  "column": "product"
+ },
+ "seconds": 0.0037,
+ "payload": {
+  "result_id": "r5",
+  "ok": true,
+  "summary": "'product' has 16 distinct value(s); 16: Tea Box (294), Olive Oil (268), Coffee Beans (263), Monitor (231), Shoes (219), Headphones (216), Jacket (214), Laptop (214), Smartphone (210), T-Shirt (209), Desk (184), Bookshelf (179), Office Chair (146), Puzzle (115), Board Game (104)",
+  "data": {
+   "column": "product",
+   "kind": "text",
+   "distinct": 16,
+   "missing": 0,
+   "matches": 16,
+   "values": [
+    "Tea Box",
+    "Olive Oil",
+    "Coffee Beans",
+    "Monitor",
+    "Shoes",
+    "Headphones",
+    "Jacket",
+    "Laptop",
+    "Smartphone",
+    "T-Shirt",
+    "Desk",
+    "Bookshelf",
+    "Office Chair",
+    "Puzzle",
+    "Board Game",
+    "Building Blocks"
+   ]
+  },
+  "table": {
+   "columns": [
+    "value",
+    "count"
+   ],
+   "rows": [
+    {
+     "value": "Tea Box",
+     "count": 294
+    },
+    {
+     "value": "Olive Oil",
+     "count": 268
+    },
+    {
+     "value": "Coffee Beans",
+     "count": 263
+    },
+    {
+     "value": "Monitor",
+     "count": 231
+    },
+    {
+     "value": "Shoes",
+     "count": 219
+    },
+    {
+     "value": "Headphones",
+     "count": 216
+    },
+    {
+     "value": "Jacket",
+     "count": 214
+    },
+    {
+     "value": "Laptop",
+     "count": 214
+    },
+    {
+     "value": "Smartphone",
+     "count": 210
+    },
+    {
+     "value": "T-Shirt",
+     "count": 209
+    },
+    {
+     "value": "Desk",
+     "count": 184
+    },
+    {
+     "value": "Bookshelf",
+     "count": 179
+    },
+    {
+     "value": "Office Chair",
+     "count": 146
+    },
+    {
+     "value": "Puzzle",
+     "count": 115
+    },
+    {
+     "value": "Board Game",
+     "count": 104
+    },
+    {
+     "value": "Building Blocks",
+     "count": 103
+    }
+   ],
+   "total_rows": 16
+  }
+ },
+ "notes": []
+}

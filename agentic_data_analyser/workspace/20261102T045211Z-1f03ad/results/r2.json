@@ -1,0 +1,203 @@
+{
+ "result_id": "r2",
+ "tool": "compare_periods",
+ "args": {
+  "dataset": "df",
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "period_a": "2025Q2",
+  "period_b": "2025Q3",
+  "metric": {
+   "column": "revenue",
+   "function": "sum"
+  },
+  "by": [
+   "region",
+   "product_category"
+  ],
+  "top_n": 15
+ },
+ "seconds": 0.0105,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "sum_revenue fell from 469,167.62 (2025Q2) to 380,892.11 (2025Q3), change -88,275.51 (-18.8%). Broken down by region, product_category. Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "metric": "sum_revenue",
+   "period_a": "2025Q2",
+   "period_b": "2025Q3",
+   "total_a": 469167.62,
+   "total_b": 380892.11,
+   "total_change": -88275.51,
+   "total_pct_change": -18.815346,
+   "top_drivers": [
+    {
+     "region": "West",
+     "product_category": "Electronics",
+     "change": -62606.78
+    },
+    {
+     "region": "North",
+     "product_category": "Electronics",
+     "change": -42786.23
+    },
+    {
+     "region": "South",
+     "product_category": "Electronics",
+     "change": -13400.73
+    }
+   ]
+  },
+  "table": {
+   "columns": [
+    "region",
+    "product_category",
+    "2025Q2",
+    "2025Q3",
+    "change",
+    "pct_change",
+    "share_of_total_change_pct"
+   ],
+   "rows": [
+    {
+     "region": "West",
+     "product_category": "Electronics",
+     "2025Q2": 85166.26,
+     "2025Q3": 22559.48,
+     "change": -62606.78,
+     "pct_change": -73.511247,
+     "share_of_total_change_pct": 70.922026
+    },
+    {
+     "region": "North",
+     "product_category": "Electronics",
+     "2025Q2": 105755.3,
+     "2025Q3": 62969.07,
+     "change": -42786.23,
+     "pct_change": -40.457764,
+     "share_of_total_change_pct": 48.468969
+    },
+    {
+     "region": "South",
+     "product_category": "Electronics",
+     "2025Q2": 80032.2,
+     "2025Q3": 66631.47,
+     "change": -13400.73,
+     "pct_change": -16.744173,
+     "share_of_total_change_pct": 15.180575
+    },
+    {
+     "region": "North",
+     "product_category": "Furniture",
+     "2025Q2": 23177.83,
+     "2025Q3": 18620.23,
+     "change": -4557.6,
+     "pct_change": -19.663618,
+     "share_of_total_change_pct": 5.162927
+    },
+    {
+     "region": "South",
+     "product_category": "Groceries",
+     "2025Q2": 3175.23,
+     "2025Q3": 1155.44,
+     "change": -2019.79,
+     "pct_change": -63.610825,
+     "share_of_total_change_pct": 2.288052
+    },
+    {
+     "region": "West",
+     "product_category": "Clothing",
+     "2025Q2": 10583.87,
+     "2025Q3": 8822.76,
+     "change": -1761.11,
+     "pct_change": -16.639566,
+     "share_of_total_change_pct": 1.995015
+    },
+    {
+     "region": "North",
+     "product_category": "Groceries",
+     "2025Q2": 3176.59,
+     "2025Q3": 1749.83,
+     "change": -1426.76,
+     "pct_change": -44.91483,
+     "share_of_total_change_pct": 1.616258
+    },
+    {
+     "region": "East",
+     "product_category": "Furniture",
+     "2025Q2": 24914.35,
+     "2025Q3": 23843.26,
+     "change": -1071.09,
+     "pct_change": -4.299089,
+     "share_of_total_change_pct": 1.213349
+    },
+    {
+     "region": "West",
+     "product_category": "Groceries",
+     "2025Q2": 2503.85,
+     "2025Q3": 1655.38,
+     "change": -848.47,
+     "pct_change": -33.886615,
+     "share_of_total_change_pct": 0.961161
+    },
+    {
+     "region": "East",
+     "product_category": "Clothing",
+     "2025Q2": 6904.37,
+     "2025Q3": 6147.91,
+     "change": -756.46,
+     "pct_change": -10.956249,
+     "share_of_total_change_pct": 0.856931
+    },
+    {
+     "region": "North",
+     "product_category": "Toys",
+     "2025Q2": 2746.28,
+     "2025Q3": 2192.81,
+     "change": -553.47,
+     "pct_change": -20.153444,
+     "share_of_total_change_pct": 0.62698
+    },
+    {
+     "region": "West",
+     "product_category": "Toys",
+     "2025Q2": 2810.81,
+     "2025Q3": 2369.92,
+     "change": -440.89,
+     "pct_change": -15.685514,
+     "share_of_total_change_pct": 0.499448
+    },
+    {
+     "region": "East",
+     "product_category": "Toys",
+     "2025Q2": 2919.69,
+     "2025Q3": 2494.82,
+     "change": -424.87,
+     "pct_change": -14.551887,
+     "share_of_total_change_pct": 0.4813
+    },
+    {
+     "region": "South",
+     "product_category": "Toys",
+     "2025Q2": 1596.99,
+     "2025Q3": 2165.66,
+     "change": 568.67,
+     "pct_change": 35.608864,
+     "share_of_total_change_pct": -0.644199
+    },
+    {
+     "region": "East",
+     "product_category": "Groceries",
+     "2025Q2": 1945.83,
+     "2025Q3": 2913.25,
+     "change": 967.42,
+     "pct_change": 49.717601,
+     "share_of_total_change_pct": -1.09591
+    }
+   ],
+   "total_rows": 15
+  }
+ },
+ "notes": []
+}

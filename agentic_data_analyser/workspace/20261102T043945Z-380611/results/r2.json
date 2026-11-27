@@ -1,0 +1,134 @@
+{
+ "result_id": "r2",
+ "tool": "describe_statistics",
+ "args": {
+  "dataset": "df"
+ },
+ "seconds": 0.0042,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Statistics for 4 numeric column(s) over 3,169 rows of 'df'.",
+  "data": {
+   "units": {
+    "count": 3169,
+    "missing": 0,
+    "mean": 3.197539,
+    "std": 4.377699,
+    "min": 1.0,
+    "p25": 2.0,
+    "median": 3.0,
+    "p75": 4.0,
+    "max": 112.0,
+    "sum": 10133.0
+   },
+   "unit_price": {
+    "count": 3169,
+    "missing": 0,
+    "mean": 182.221429,
+    "std": 239.793075,
+    "min": 8.11,
+    "p25": 19.46,
+    "median": 86.51,
+    "p75": 245.03,
+    "max": 934.75,
+    "sum": 577459.71
+   },
+   "discount": {
+    "count": 3106,
+    "missing": 63,
+    "mean": 0.050161,
+    "std": 0.061175,
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.1,
+    "max": 0.2,
+    "sum": 155.8
+   },
+   "revenue": {
+    "count": 3169,
+    "missing": 0,
+    "mean": 528.249643,
+    "std": 801.371566,
+    "min": 6.77,
+    "p25": 51.45,
+    "median": 193.94,
+    "p75": 606.35,
+    "max": 4669.95,
+    "sum": 1674023.12
+   }
+  },
+  "table": {
+   "columns": [
+    "column",
+    "count",
+    "missing",
+    "mean",
+    "std",
+    "min",
+    "p25",
+    "median",
+    "p75",
+    "max",
+    "sum"
+   ],
+   "rows": [
+    {
+     "column": "units",
+     "count": 3169,
+     "missing": 0,
+     "mean": 3.197539,
+     "std": 4.377699,
+     "min": 1.0,
+     "p25": 2.0,
+     "median": 3.0,
+     "p75": 4.0,
+     "max": 112.0,
+     "sum": 10133.0
+    },
+    {
+     "column": "unit_price",
+     "count": 3169,
+     "missing": 0,
+     "mean": 182.221429,
+     "std": 239.793075,
+     "min": 8.11,
+     "p25": 19.46,
+     "median": 86.51,
+     "p75": 245.03,
+     "max": 934.75,
+     "sum": 577459.71
+    },
+    {
+     "column": "discount",
+     "count": 3106,
+     "missing": 63,
+     "mean": 0.050161,
+     "std": 0.061175,
+     "min": 0.0,
+     "p25": 0.0,
+     "median": 0.0,
+     "p75": 0.1,
+     "max": 0.2,
+     "sum": 155.8
+    },
+    {
+     "column": "revenue",
+     "count": 3169,
+     "missing": 0,
+     "mean": 528.249643,
+     "std": 801.371566,
+     "min": 6.77,
+     "p25": 51.45,
+     "median": 193.94,
+     "p75": 606.35,
+     "max": 4669.95,
+     "sum": 1674023.12
+    }
+   ],
+   "total_rows": 4
+  }
+ },
+ "notes": []
+}

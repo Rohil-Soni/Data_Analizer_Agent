@@ -1,0 +1,116 @@
+{
+ "result_id": "r5",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "bar",
+  "dataset": "df_1",
+  "x": "product_category",
+  "y": "change",
+  "color": "region",
+  "title": "Revenue Change Q2\u2192Q3 by Product Category and Region",
+  "sort": "desc",
+  "top_n": 15
+ },
+ "seconds": 0.2599,
+ "payload": {
+  "result_id": "r5",
+  "ok": true,
+  "summary": "Created a bar chart: change by product_category and region (5 bars; first Toys = -850.56).",
+  "data": {
+   "chart_type": "bar",
+   "x": "product_category",
+   "y": "change",
+   "color": "region",
+   "n_points": 15,
+   "note": null,
+   "dataset": "df_1"
+  },
+  "table": {
+   "columns": [
+    "product_category",
+    "region",
+    "change"
+   ],
+   "rows": [
+    {
+     "product_category": "Electronics",
+     "region": "West",
+     "change": -62606.78
+    },
+    {
+     "product_category": "Electronics",
+     "region": "North",
+     "change": -42786.23
+    },
+    {
+     "product_category": "Electronics",
+     "region": "South",
+     "change": -13400.73
+    },
+    {
+     "product_category": "Furniture",
+     "region": "North",
+     "change": -4557.6
+    },
+    {
+     "product_category": "Groceries",
+     "region": "South",
+     "change": -2019.79
+    },
+    {
+     "product_category": "Clothing",
+     "region": "West",
+     "change": -1761.11
+    },
+    {
+     "product_category": "Groceries",
+     "region": "North",
+     "change": -1426.76
+    },
+    {
+     "product_category": "Furniture",
+     "region": "East",
+     "change": -1071.09
+    },
+    {
+     "product_category": "Groceries",
+     "region": "West",
+     "change": -848.47
+    },
+    {
+     "product_category": "Clothing",
+     "region": "East",
+     "change": -756.46
+    },
+    {
+     "product_category": "Toys",
+     "region": "North",
+     "change": -553.47
+    },
+    {
+     "product_category": "Toys",
+     "region": "West",
+     "change": -440.89
+    },
+    {
+     "product_category": "Toys",
+     "region": "East",
+     "change": -424.87
+    },
+    {
+     "product_category": "Toys",
+     "region": "South",
+     "change": 568.67
+    },
+    {
+     "product_category": "Groceries",
+     "region": "East",
+     "change": 967.42
+    }
+   ],
+   "total_rows": 15
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

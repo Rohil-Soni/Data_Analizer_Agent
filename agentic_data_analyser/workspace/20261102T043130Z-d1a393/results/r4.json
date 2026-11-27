@@ -1,0 +1,141 @@
+{
+ "result_id": "r4",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "region"
+  ],
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   },
+   {
+    "column": "units",
+    "function": "sum"
+   }
+  ]
+ },
+ "seconds": 0.0077,
+ "payload": {
+  "result_id": "r4",
+  "ok": true,
+  "summary": "Computed sum_revenue, sum_units by order_date_quarter, region over 3,169 rows \u2192 16 row(s). Saved as 'df_4'.",
+  "output_dataset": "df_4",
+  "data": {
+   "total_sum_revenue": 1674023.12,
+   "total_sum_units": 10133.0
+  },
+  "table": {
+   "columns": [
+    "order_date_quarter",
+    "region",
+    "sum_revenue",
+    "sum_units"
+   ],
+   "rows": [
+    {
+     "order_date_quarter": "2025Q1",
+     "region": "East",
+     "sum_revenue": 100157.79,
+     "sum_units": 577
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "region": "North",
+     "sum_revenue": 115144.23,
+     "sum_units": 619
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "region": "South",
+     "sum_revenue": 97965.17,
+     "sum_units": 582
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "region": "West",
+     "sum_revenue": 90812.24,
+     "sum_units": 551
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "region": "East",
+     "sum_revenue": 98895.41,
+     "sum_units": 587
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "region": "North",
+     "sum_revenue": 140235.23,
+     "sum_units": 793
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "region": "South",
+     "sum_revenue": 112235.7,
+     "sum_units": 679
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "region": "West",
+     "sum_revenue": 117801.28,
+     "sum_units": 735
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "region": "East",
+     "sum_revenue": 121985.79,
+     "sum_units": 740
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "region": "North",
+     "sum_revenue": 92646.89,
+     "sum_units": 531
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "region": "South",
+     "sum_revenue": 100064.67,
+     "sum_units": 542
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "region": "West",
+     "sum_revenue": 66194.76,
+     "sum_units": 537
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "region": "East",
+     "sum_revenue": 120899.94,
+     "sum_units": 729
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "region": "North",
+     "sum_revenue": 112547.13,
+     "sum_units": 654
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "region": "South",
+     "sum_revenue": 89235.85,
+     "sum_units": 566
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "region": "West",
+     "sum_revenue": 97201.04,
+     "sum_units": 711
+    }
+   ],
+   "total_rows": 16
+  }
+ },
+ "notes": []
+}

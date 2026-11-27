@@ -1,0 +1,54 @@
+{
+ "result_id": "r5",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "bar",
+  "dataset": "df_1",
+  "x": "region",
+  "y": "row_count",
+  "title": "Orders by Region",
+  "sort": "desc"
+ },
+ "seconds": 0.2555,
+ "payload": {
+  "result_id": "r5",
+  "ok": true,
+  "summary": "Created a bar chart: sum_row_count by region (4 bars; first East = 836.00).",
+  "data": {
+   "chart_type": "bar",
+   "x": "region",
+   "y": "row_count",
+   "color": null,
+   "n_points": 4,
+   "note": null,
+   "dataset": "df_1"
+  },
+  "table": {
+   "columns": [
+    "region",
+    "sum_row_count"
+   ],
+   "rows": [
+    {
+     "region": "East",
+     "sum_row_count": 836
+    },
+    {
+     "region": "North",
+     "sum_row_count": 818
+    },
+    {
+     "region": "South",
+     "sum_row_count": 765
+    },
+    {
+     "region": "West",
+     "sum_row_count": 750
+    }
+   ],
+   "total_rows": 4
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

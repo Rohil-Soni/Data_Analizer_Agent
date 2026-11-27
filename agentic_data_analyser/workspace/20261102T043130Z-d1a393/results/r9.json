@@ -1,0 +1,138 @@
+{
+ "result_id": "r9",
+ "tool": "create_chart",
+ "args": {
+  "dataset": "df_8",
+  "chart_type": "line",
+  "x": "order_date_quarter",
+  "y": "sum_units",
+  "color": "product_category"
+ },
+ "seconds": 0.2766,
+ "payload": {
+  "result_id": "r9",
+  "ok": true,
+  "summary": "Created a line chart: sum_units over order_date_quarter by product_category (20 points).",
+  "data": {
+   "chart_type": "line",
+   "x": "order_date_quarter",
+   "y": "sum_units",
+   "color": "product_category",
+   "n_points": 20,
+   "note": null,
+   "dataset": "df_8"
+  },
+  "table": {
+   "columns": [
+    "order_date_quarter",
+    "product_category",
+    "sum_units"
+   ],
+   "rows": [
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Clothing",
+     "sum_units": 490
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Electronics",
+     "sum_units": 680
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Furniture",
+     "sum_units": 326
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Groceries",
+     "sum_units": 625
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Toys",
+     "sum_units": 208
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Clothing",
+     "sum_units": 471
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Electronics",
+     "sum_units": 753
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Furniture",
+     "sum_units": 371
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Groceries",
+     "sum_units": 942
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Toys",
+     "sum_units": 257
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Clothing",
+     "sum_units": 484
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Electronics",
+     "sum_units": 542
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Furniture",
+     "sum_units": 447
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Groceries",
+     "sum_units": 642
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Toys",
+     "sum_units": 235
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Clothing",
+     "sum_units": 509
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Electronics",
+     "sum_units": 683
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Furniture",
+     "sum_units": 374
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Groceries",
+     "sum_units": 840
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Toys",
+     "sum_units": 254
+    }
+   ],
+   "total_rows": 20
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

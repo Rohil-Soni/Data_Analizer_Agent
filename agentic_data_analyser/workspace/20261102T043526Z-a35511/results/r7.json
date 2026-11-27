@@ -1,0 +1,91 @@
+{
+ "result_id": "r7",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "bar",
+  "dataset": "df_5",
+  "x": "product",
+  "y": "change",
+  "color": "region",
+  "title": "Revenue Change Q2\u2192Q3 by Product and Region",
+  "sort": "desc",
+  "top_n": 10
+ },
+ "seconds": 0.0319,
+ "payload": {
+  "result_id": "r7",
+  "ok": true,
+  "summary": "Created a bar chart: change by product and region (5 bars; first Headphones = -2,813.24).",
+  "data": {
+   "chart_type": "bar",
+   "x": "product",
+   "y": "change",
+   "color": "region",
+   "n_points": 10,
+   "note": null,
+   "dataset": "df_5"
+  },
+  "table": {
+   "columns": [
+    "product",
+    "region",
+    "change"
+   ],
+   "rows": [
+    {
+     "product": "Laptop",
+     "region": "West",
+     "change": -27533.0
+    },
+    {
+     "product": "Smartphone",
+     "region": "West",
+     "change": -25301.39
+    },
+    {
+     "product": "Smartphone",
+     "region": "North",
+     "change": -25195.54
+    },
+    {
+     "product": "Desk",
+     "region": "East",
+     "change": -9141.8
+    },
+    {
+     "product": "Laptop",
+     "region": "North",
+     "change": -8194.09
+    },
+    {
+     "product": "Smartphone",
+     "region": "South",
+     "change": -7931.64
+    },
+    {
+     "product": "Monitor",
+     "region": "North",
+     "change": -7507.65
+    },
+    {
+     "product": "Monitor",
+     "region": "West",
+     "change": -6959.15
+    },
+    {
+     "product": "Monitor",
+     "region": "South",
+     "change": -5896.6
+    },
+    {
+     "product": "Headphones",
+     "region": "West",
+     "change": -2813.24
+    }
+   ],
+   "total_rows": 10
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

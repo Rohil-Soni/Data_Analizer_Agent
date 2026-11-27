@@ -1,0 +1,112 @@
+{
+ "result_id": "r1",
+ "tool": "compare_periods",
+ "args": {
+  "period_a": "2025Q2",
+  "by": [
+   "product_category",
+   "region"
+  ],
+  "top_n": 5,
+  "period_b": "2025Q3",
+  "time_column": "order_date",
+  "metric": {
+   "function": "sum",
+   "column": "revenue"
+  },
+  "time_grain": "quarter"
+ },
+ "seconds": 0.0115,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "sum_revenue fell from 469,167.62 (2025Q2) to 380,892.11 (2025Q3), change -88,275.51 (-18.8%). Broken down by product_category, region. Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "metric": "sum_revenue",
+   "period_a": "2025Q2",
+   "period_b": "2025Q3",
+   "total_a": 469167.62,
+   "total_b": 380892.11,
+   "total_change": -88275.51,
+   "total_pct_change": -18.815346,
+   "top_drivers": [
+    {
+     "product_category": "Electronics",
+     "region": "West",
+     "change": -62606.78
+    },
+    {
+     "product_category": "Electronics",
+     "region": "North",
+     "change": -42786.23
+    },
+    {
+     "product_category": "Electronics",
+     "region": "South",
+     "change": -13400.73
+    }
+   ]
+  },
+  "table": {
+   "columns": [
+    "product_category",
+    "region",
+    "2025Q2",
+    "2025Q3",
+    "change",
+    "pct_change",
+    "share_of_total_change_pct"
+   ],
+   "rows": [
+    {
+     "product_category": "Electronics",
+     "region": "West",
+     "2025Q2": 85166.26,
+     "2025Q3": 22559.48,
+     "change": -62606.78,
+     "pct_change": -73.511247,
+     "share_of_total_change_pct": 70.922026
+    },
+    {
+     "product_category": "Electronics",
+     "region": "North",
+     "2025Q2": 105755.3,
+     "2025Q3": 62969.07,
+     "change": -42786.23,
+     "pct_change": -40.457764,
+     "share_of_total_change_pct": 48.468969
+    },
+    {
+     "product_category": "Electronics",
+     "region": "South",
+     "2025Q2": 80032.2,
+     "2025Q3": 66631.47,
+     "change": -13400.73,
+     "pct_change": -16.744173,
+     "share_of_total_change_pct": 15.180575
+    },
+    {
+     "product_category": "Furniture",
+     "region": "North",
+     "2025Q2": 23177.83,
+     "2025Q3": 18620.23,
+     "change": -4557.6,
+     "pct_change": -19.663618,
+     "share_of_total_change_pct": 5.162927
+    },
+    {
+     "product_category": "Groceries",
+     "region": "South",
+     "2025Q2": 3175.23,
+     "2025Q3": 1155.44,
+     "change": -2019.79,
+     "pct_change": -63.610825,
+     "share_of_total_change_pct": 2.288052
+    }
+   ],
+   "total_rows": 5
+  }
+ },
+ "notes": []
+}

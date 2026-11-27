@@ -1,0 +1,400 @@
+{
+ "result_id": "r3",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "region",
+   "product_category",
+   "customer_segment"
+  ],
+  "metrics": [
+   {
+    "column": "*",
+    "function": "count"
+   }
+  ]
+ },
+ "seconds": 0.0027,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Computed row_count by region, product_category, customer_segment over 3,169 rows \u2192 60 row(s). Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "total_row_count": 3169.0
+  },
+  "table": {
+   "columns": [
+    "region",
+    "product_category",
+    "customer_segment",
+    "row_count"
+   ],
+   "rows": [
+    {
+     "region": "North",
+     "product_category": "Electronics",
+     "customer_segment": "Small Business",
+     "row_count": 94
+    },
+    {
+     "region": "East",
+     "product_category": "Electronics",
+     "customer_segment": "Consumer",
+     "row_count": 85
+    },
+    {
+     "region": "East",
+     "product_category": "Electronics",
+     "customer_segment": "Corporate",
+     "row_count": 83
+    },
+    {
+     "region": "North",
+     "product_category": "Electronics",
+     "customer_segment": "Consumer",
+     "row_count": 82
+    },
+    {
+     "region": "East",
+     "product_category": "Groceries",
+     "customer_segment": "Consumer",
+     "row_count": 78
+    },
+    {
+     "region": "North",
+     "product_category": "Groceries",
+     "customer_segment": "Consumer",
+     "row_count": 77
+    },
+    {
+     "region": "South",
+     "product_category": "Electronics",
+     "customer_segment": "Small Business",
+     "row_count": 77
+    },
+    {
+     "region": "East",
+     "product_category": "Electronics",
+     "customer_segment": "Small Business",
+     "row_count": 74
+    },
+    {
+     "region": "East",
+     "product_category": "Groceries",
+     "customer_segment": "Corporate",
+     "row_count": 74
+    },
+    {
+     "region": "South",
+     "product_category": "Groceries",
+     "customer_segment": "Corporate",
+     "row_count": 73
+    },
+    {
+     "region": "South",
+     "product_category": "Electronics",
+     "customer_segment": "Corporate",
+     "row_count": 71
+    },
+    {
+     "region": "West",
+     "product_category": "Groceries",
+     "customer_segment": "Consumer",
+     "row_count": 70
+    },
+    {
+     "region": "North",
+     "product_category": "Groceries",
+     "customer_segment": "Small Business",
+     "row_count": 69
+    },
+    {
+     "region": "South",
+     "product_category": "Electronics",
+     "customer_segment": "Consumer",
+     "row_count": 69
+    },
+    {
+     "region": "West",
+     "product_category": "Groceries",
+     "customer_segment": "Small Business",
+     "row_count": 69
+    },
+    {
+     "region": "West",
+     "product_category": "Electronics",
+     "customer_segment": "Consumer",
+     "row_count": 66
+    },
+    {
+     "region": "West",
+     "product_category": "Electronics",
+     "customer_segment": "Corporate",
+     "row_count": 66
+    },
+    {
+     "region": "South",
+     "product_category": "Groceries",
+     "customer_segment": "Consumer",
+     "row_count": 65
+    },
+    {
+     "region": "East",
+     "product_category": "Groceries",
+     "customer_segment": "Small Business",
+     "row_count": 64
+    },
+    {
+     "region": "South",
+     "product_category": "Groceries",
+     "customer_segment": "Small Business",
+     "row_count": 64
+    },
+    {
+     "region": "West",
+     "product_category": "Clothing",
+     "customer_segment": "Corporate",
+     "row_count": 63
+    },
+    {
+     "region": "North",
+     "product_category": "Groceries",
+     "customer_segment": "Corporate",
+     "row_count": 61
+    },
+    {
+     "region": "West",
+     "product_category": "Groceries",
+     "customer_segment": "Corporate",
+     "row_count": 61
+    },
+    {
+     "region": "North",
+     "product_category": "Electronics",
+     "customer_segment": "Corporate",
+     "row_count": 60
+    },
+    {
+     "region": "North",
+     "product_category": "Furniture",
+     "customer_segment": "Consumer",
+     "row_count": 59
+    },
+    {
+     "region": "East",
+     "product_category": "Clothing",
+     "customer_segment": "Small Business",
+     "row_count": 57
+    },
+    {
+     "region": "North",
+     "product_category": "Clothing",
+     "customer_segment": "Consumer",
+     "row_count": 56
+    },
+    {
+     "region": "South",
+     "product_category": "Clothing",
+     "customer_segment": "Corporate",
+     "row_count": 56
+    },
+    {
+     "region": "South",
+     "product_category": "Clothing",
+     "customer_segment": "Small Business",
+     "row_count": 56
+    },
+    {
+     "region": "West",
+     "product_category": "Clothing",
+     "customer_segment": "Consumer",
+     "row_count": 53
+    },
+    {
+     "region": "East",
+     "product_category": "Clothing",
+     "customer_segment": "Corporate",
+     "row_count": 52
+    },
+    {
+     "region": "West",
+     "product_category": "Furniture",
+     "customer_segment": "Small Business",
+     "row_count": 52
+    },
+    {
+     "region": "North",
+     "product_category": "Clothing",
+     "customer_segment": "Corporate",
+     "row_count": 51
+    },
+    {
+     "region": "South",
+     "product_category": "Clothing",
+     "customer_segment": "Consumer",
+     "row_count": 51
+    },
+    {
+     "region": "West",
+     "product_category": "Clothing",
+     "customer_segment": "Small Business",
+     "row_count": 51
+    },
+    {
+     "region": "North",
+     "product_category": "Clothing",
+     "customer_segment": "Small Business",
+     "row_count": 49
+    },
+    {
+     "region": "South",
+     "product_category": "Furniture",
+     "customer_segment": "Consumer",
+     "row_count": 48
+    },
+    {
+     "region": "East",
+     "product_category": "Clothing",
+     "customer_segment": "Consumer",
+     "row_count": 47
+    },
+    {
+     "region": "West",
+     "product_category": "Electronics",
+     "customer_segment": "Small Business",
+     "row_count": 44
+    },
+    {
+     "region": "East",
+     "product_category": "Furniture",
+     "customer_segment": "Consumer",
+     "row_count": 42
+    },
+    {
+     "region": "East",
+     "product_category": "Furniture",
+     "customer_segment": "Corporate",
+     "row_count": 42
+    },
+    {
+     "region": "North",
+     "product_category": "Furniture",
+     "customer_segment": "Small Business",
+     "row_count": 41
+    },
+    {
+     "region": "South",
+     "product_category": "Furniture",
+     "customer_segment": "Corporate",
+     "row_count": 41
+    },
+    {
+     "region": "East",
+     "product_category": "Furniture",
+     "customer_segment": "Small Business",
+     "row_count": 40
+    },
+    {
+     "region": "East",
+     "product_category": "Toys",
+     "customer_segment": "Corporate",
+     "row_count": 40
+    },
+    {
+     "region": "West",
+     "product_category": "Furniture",
+     "customer_segment": "Consumer",
+     "row_count": 40
+    },
+    {
+     "region": "North",
+     "product_category": "Furniture",
+     "customer_segment": "Corporate",
+     "row_count": 39
+    },
+    {
+     "region": "West",
+     "product_category": "Furniture",
+     "customer_segment": "Corporate",
+     "row_count": 35
+    },
+    {
+     "region": "North",
+     "product_category": "Toys",
+     "customer_segment": "Corporate",
+     "row_count": 33
+    },
+    {
+     "region": "West",
+     "product_category": "Toys",
+     "customer_segment": "Corporate",
+     "row_count": 31
+    },
+    {
+     "region": "East",
+     "product_category": "Toys",
+     "customer_segment": "Small Business",
+     "row_count": 30
+    },
+    {
+     "region": "North",
+     "product_category": "Toys",
+     "customer_segment": "Consumer",
+     "row_count": 30
+    },
+    {
+     "region": "South",
+     "product_category": "Furniture",
+     "customer_segment": "Small Business",
+     "row_count": 30
+    },
+    {
+     "region": "South",
+     "product_category": "Toys",
+     "customer_segment": "Small Business",
+     "row_count": 29
+    },
+    {
+     "region": "East",
+     "product_category": "Toys",
+     "customer_segment": "Consumer",
+     "row_count": 28
+    },
+    {
+     "region": "West",
+     "product_category": "Toys",
+     "customer_segment": "Consumer",
+     "row_count": 25
+    },
+    {
+     "region": "West",
+     "product_category": "Toys",
+     "customer_segment": "Small Business",
+     "row_count": 24
+    },
+    {
+     "region": "South",
+     "product_category": "Toys",
+     "customer_segment": "Consumer",
+     "row_count": 18
+    },
+    {
+     "region": "North",
+     "product_category": "Toys",
+     "customer_segment": "Small Business",
+     "row_count": 17
+    },
+    {
+     "region": "South",
+     "product_category": "Toys",
+     "customer_segment": "Corporate",
+     "row_count": 17
+    }
+   ],
+   "total_rows": 60
+  }
+ },
+ "notes": []
+}

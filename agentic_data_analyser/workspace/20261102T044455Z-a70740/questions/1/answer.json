@@ -1,0 +1,75 @@
+{
+ "headline": "No, corporate customers do not spend more per order than consumers.",
+ "answer_md": "Statistical analysis shows no significant difference in average order revenue between corporate customers and consumers. While consumers have a slightly higher mean revenue, the difference is not statistically significant.",
+ "findings": [
+  {
+   "text": "Consumers spend an average of 539.01 per order, while corporate customers spend an average of 512.70.",
+   "evidence": [
+    "r1"
+   ]
+  },
+  {
+   "text": "The difference in spending is not statistically significant (p = 0.4479) with a negligible effect size (Cohen's d = 0.03).",
+   "evidence": [
+    "r1"
+   ]
+  }
+ ],
+ "chart_ids": [],
+ "table_ids": [
+  "r1"
+ ],
+ "caveats": [
+  "The analysis identified 3 exact duplicate rows and 6 extreme values beyond 3xIQR.",
+  "There are 63 missing values for the discount variable."
+ ],
+ "follow_ups": [
+  "Does the frequency of orders differ significantly between corporate customers and consumers?",
+  "How does the distribution of order values compare between these two segments?",
+  "Are there specific product categories that drive higher spending in one segment over the other?"
+ ],
+ "validation": {
+  "numbers_checked": 7,
+  "numbers_ok": 7,
+  "problems": [],
+  "removed": [],
+  "rechecks": [],
+  "repaired": false,
+  "fallback": false
+ },
+ "steps": [
+  {
+   "result_id": "r1",
+   "tool": "compare_groups",
+   "args": {
+    "dataset": "df",
+    "group_column": "customer_segment",
+    "groups": [
+     "Corporate",
+     "Consumer"
+    ],
+    "metric_column": "revenue"
+   },
+   "ok": true,
+   "summary": "Mean revenue by customer_segment: highest Consumer 539.01 (n=1089), lowest Corporate 512.70 (n=1049). Welch t-test p = 0.4479; Cohen's d 0.03 (negligible). Significant at 5%: no. Saved as 'df_1'.",
+   "rows": 2,
+   "seconds": 0.008,
+   "auto": false
+  }
+ ],
+ "stats": {
+  "stop_reason": "text_final",
+  "status": "done",
+  "llm_calls": 4,
+  "tool_calls": 1,
+  "seconds": 77.18,
+  "models": [
+   "agnes/agnes-2.5-pro-alpha",
+   "kilo/dots-studio/dots-3-note-preview:free",
+   "google/gemini-3.1-flash-lite-preview"
+  ]
+ },
+ "kind": "answer",
+ "suggestions": [],
+ "trace_path": "/home/Rohil-Arch/Code_Repo/Kush_Sir_Major/agentic_data_analyser/workspace/20261102T044455Z-a70740/questions/1/trace.jsonl"
+}

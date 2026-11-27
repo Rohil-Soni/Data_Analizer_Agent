@@ -1,0 +1,89 @@
+{
+ "result_id": "r2",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "discount"
+  ],
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "mean"
+   },
+   {
+    "column": "revenue",
+    "function": "sum"
+   },
+   {
+    "column": "order_id",
+    "function": "count"
+   }
+  ],
+  "sort_by": "\"discount\""
+ },
+ "seconds": 0.0034,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Computed mean_revenue, sum_revenue, count_order_id by discount over 3,169 rows \u2192 6 row(s). Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "total_sum_revenue": 1674023.12,
+   "total_count_order_id": 3169.0
+  },
+  "table": {
+   "columns": [
+    "discount",
+    "mean_revenue",
+    "sum_revenue",
+    "count_order_id"
+   ],
+   "rows": [
+    {
+     "discount": 0.2,
+     "mean_revenue": 333.45,
+     "sum_revenue": 48350.25,
+     "count_order_id": 145
+    },
+    {
+     "discount": 0.15,
+     "mean_revenue": 474.855152,
+     "sum_revenue": 155752.49,
+     "count_order_id": 328
+    },
+    {
+     "discount": 0.1,
+     "mean_revenue": 518.536168,
+     "sum_revenue": 246304.68,
+     "count_order_id": 475
+    },
+    {
+     "discount": 0.05,
+     "mean_revenue": 499.214784,
+     "sum_revenue": 300527.3,
+     "count_order_id": 602
+    },
+    {
+     "discount": 0.0,
+     "mean_revenue": 578.787571,
+     "sum_revenue": 900593.46,
+     "count_order_id": 1556
+    },
+    {
+     "discount": null,
+     "mean_revenue": 357.06254,
+     "sum_revenue": 22494.94,
+     "count_order_id": 63
+    }
+   ],
+   "total_rows": 6
+  },
+  "notes": [
+   "Interpreted column '\"discount\"' as 'discount'."
+  ]
+ },
+ "notes": [
+  "Interpreted column '\"discount\"' as 'discount'."
+ ]
+}

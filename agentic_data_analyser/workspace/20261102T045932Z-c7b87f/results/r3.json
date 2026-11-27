@@ -1,0 +1,45 @@
+{
+ "result_id": "r3",
+ "tool": "detect_outliers",
+ "args": {
+  "dataset": "df",
+  "column": "revenue",
+  "method": "iqr",
+  "log_scale": "auto"
+ },
+ "seconds": 0.0046,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "0 outlier(s) in 'revenue' (0.00% of 3,169 values) using IQR k=1.5 on log scale; normal range 1.272 to 2.453e+04.",
+  "data": {
+   "column": "revenue",
+   "method": "iqr",
+   "threshold": 1.5,
+   "scale": "log",
+   "lower_bound": 1.271682,
+   "upper_bound": 24531.854835,
+   "outlier_count": 0,
+   "outlier_pct": 0.0,
+   "high_count": 0,
+   "low_count": 0
+  },
+  "table": {
+   "columns": [
+    "order_id",
+    "order_date",
+    "region",
+    "product_category",
+    "product",
+    "customer_segment",
+    "units",
+    "unit_price",
+    "discount",
+    "revenue"
+   ],
+   "rows": [],
+   "total_rows": 0
+  }
+ },
+ "notes": []
+}

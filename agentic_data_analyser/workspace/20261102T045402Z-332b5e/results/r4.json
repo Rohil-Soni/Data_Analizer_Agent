@@ -1,0 +1,58 @@
+{
+ "result_id": "r4",
+ "tool": "column_values",
+ "args": {
+  "column": "product_category",
+  "dataset": "df"
+ },
+ "seconds": 0.0038,
+ "payload": {
+  "result_id": "r4",
+  "ok": true,
+  "summary": "'product_category' has 5 distinct value(s); 5: Electronics (871), Groceries (825), Clothing (642), Furniture (509), Toys (322)",
+  "data": {
+   "column": "product_category",
+   "kind": "text",
+   "distinct": 5,
+   "missing": 0,
+   "matches": 5,
+   "values": [
+    "Electronics",
+    "Groceries",
+    "Clothing",
+    "Furniture",
+    "Toys"
+   ]
+  },
+  "table": {
+   "columns": [
+    "value",
+    "count"
+   ],
+   "rows": [
+    {
+     "value": "Electronics",
+     "count": 871
+    },
+    {
+     "value": "Groceries",
+     "count": 825
+    },
+    {
+     "value": "Clothing",
+     "count": 642
+    },
+    {
+     "value": "Furniture",
+     "count": 509
+    },
+    {
+     "value": "Toys",
+     "count": 322
+    }
+   ],
+   "total_rows": 5
+  }
+ },
+ "notes": []
+}

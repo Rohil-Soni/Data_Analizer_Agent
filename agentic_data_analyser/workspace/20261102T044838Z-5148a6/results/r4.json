@@ -1,0 +1,62 @@
+{
+ "result_id": "r4",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "region"
+  ],
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   },
+   {
+    "column": "revenue",
+    "function": "mean"
+   }
+  ],
+  "sort_by": "sum_revenue"
+ },
+ "seconds": 0.0023,
+ "payload": {
+  "result_id": "r4",
+  "ok": true,
+  "summary": "Computed sum_revenue, mean_revenue by region over 3,169 rows \u2192 4 row(s). Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "total_sum_revenue": 1674023.12
+  },
+  "table": {
+   "columns": [
+    "region",
+    "sum_revenue",
+    "mean_revenue"
+   ],
+   "rows": [
+    {
+     "region": "North",
+     "sum_revenue": 460573.48,
+     "mean_revenue": 563.048264
+    },
+    {
+     "region": "East",
+     "sum_revenue": 441938.93,
+     "mean_revenue": 528.635084
+    },
+    {
+     "region": "South",
+     "sum_revenue": 399501.39,
+     "mean_revenue": 522.224039
+    },
+    {
+     "region": "West",
+     "sum_revenue": 372009.32,
+     "mean_revenue": 496.012427
+    }
+   ],
+   "total_rows": 4
+  }
+ },
+ "notes": []
+}

@@ -1,0 +1,53 @@
+{
+ "result_id": "r3",
+ "tool": "create_chart",
+ "args": {
+  "dataset": "df_2",
+  "chart_type": "bar",
+  "x": "region",
+  "y": "change",
+  "top_n": 15
+ },
+ "seconds": 0.0297,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Created a bar chart: sum_change by region (4 bars; first West = -65,657.25).",
+  "data": {
+   "chart_type": "bar",
+   "x": "region",
+   "y": "change",
+   "color": null,
+   "n_points": 4,
+   "note": null,
+   "dataset": "df_2"
+  },
+  "table": {
+   "columns": [
+    "region",
+    "sum_change"
+   ],
+   "rows": [
+    {
+     "region": "East",
+     "sum_change": -1285.0
+    },
+    {
+     "region": "North",
+     "sum_change": -49324.06
+    },
+    {
+     "region": "South",
+     "sum_change": -14851.85
+    },
+    {
+     "region": "West",
+     "sum_change": -65657.25
+    }
+   ],
+   "total_rows": 4
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

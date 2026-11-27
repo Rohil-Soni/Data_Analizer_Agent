@@ -1,0 +1,138 @@
+{
+ "result_id": "r1",
+ "tool": "data_quality_report",
+ "args": {},
+ "seconds": 0.0014,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "3 data-quality issue(s) in 'df' (3,169 rows): 3 exact duplicate row(s). 'units': 6 extreme value(s) beyond 3\u00d7IQR (log scale) (median 3, max 112). 'discount': 63 missing (1.99%).",
+  "data": {
+   "rows": 3169,
+   "columns": 10,
+   "duplicate_rows": 3,
+   "missing_cells": 63,
+   "columns_with_missing": {
+    "discount": 63
+   },
+   "outlier_counts": {
+    "units": 6
+   },
+   "issue_count": 3,
+   "issues": [
+    {
+     "severity": "warning",
+     "kind": "duplicate_rows",
+     "column": null,
+     "message": "3 exact duplicate row(s)."
+    },
+    {
+     "severity": "info",
+     "kind": "outliers",
+     "column": "units",
+     "message": "'units': 6 extreme value(s) beyond 3\u00d7IQR (log scale) (median 3, max 112)."
+    },
+    {
+     "severity": "info",
+     "kind": "missing_values",
+     "column": "discount",
+     "message": "'discount': 63 missing (1.99%)."
+    }
+   ]
+  },
+  "table": {
+   "columns": [
+    "column",
+    "role",
+    "missing",
+    "missing_pct",
+    "unique",
+    "extreme_outliers"
+   ],
+   "rows": [
+    {
+     "column": "order_id",
+     "role": "identifier",
+     "missing": 0,
+     "missing_pct": 0.0,
+     "unique": 3166,
+     "extreme_outliers": 0
+    },
+    {
+     "column": "order_date",
+     "role": "datetime",
+     "missing": 0,
+     "missing_pct": 0.0,
+     "unique": 365,
+     "extreme_outliers": 0
+    },
+    {
+     "column": "region",
+     "role": "categorical",
+     "missing": 0,
+     "missing_pct": 0.0,
+     "unique": 4,
+     "extreme_outliers": 0
+    },
+    {
+     "column": "product_category",
+     "role": "categorical",
+     "missing": 0,
+     "missing_pct": 0.0,
+     "unique": 5,
+     "extreme_outliers": 0
+    },
+    {
+     "column": "product",
+     "role": "categorical",
+     "missing": 0,
+     "missing_pct": 0.0,
+     "unique": 16,
+     "extreme_outliers": 0
+    },
+    {
+     "column": "customer_segment",
+     "role": "categorical",
+     "missing": 0,
+     "missing_pct": 0.0,
+     "unique": 3,
+     "extreme_outliers": 0
+    },
+    {
+     "column": "units",
+     "role": "numeric",
+     "missing": 0,
+     "missing_pct": 0.0,
+     "unique": 11,
+     "extreme_outliers": 6
+    },
+    {
+     "column": "unit_price",
+     "role": "numeric",
+     "missing": 0,
+     "missing_pct": 0.0,
+     "unique": 2702,
+     "extreme_outliers": 0
+    },
+    {
+     "column": "discount",
+     "role": "numeric",
+     "missing": 63,
+     "missing_pct": 1.99,
+     "unique": 5,
+     "extreme_outliers": 0
+    },
+    {
+     "column": "revenue",
+     "role": "numeric",
+     "missing": 0,
+     "missing_pct": 0.0,
+     "unique": 3043,
+     "extreme_outliers": 0
+    }
+   ],
+   "total_rows": 10
+  }
+ },
+ "notes": []
+}

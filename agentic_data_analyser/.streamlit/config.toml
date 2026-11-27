@@ -1,0 +1,7 @@
+[server]
+# Keep in sync with MAX_UPLOAD_MB in .env (the loader enforces that value too).
+# Files bigger than this: use "Open a file by path" in the sidebar instead.
+maxUploadSize = 1024
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,23 @@
+{
+  "session_id": "20261102T043745Z-32219d",
+  "created_at": "2026-11-02T04:37:45.903170+00:00",
+  "source_name": "sales_data.xlsx \u203a ReadMe",
+  "sheet_name": "ReadMe",
+  "source_path": null,
+  "cache_path": null,
+  "rows": 2,
+  "columns": [
+    "note"
+  ],
+  "load_notes": [],
+  "settings": {
+    "llm_base_url": "http://localhost:3001/v1",
+    "llm_model": "auto:smart",
+    "llm_timeout_s": 60.0,
+    "llm_max_retries": 2,
+    "llm_context_budget_tokens": 24000,
+    "agent_max_steps": 8,
+    "agent_max_seconds": 180.0,
+    "max_upload_mb": 1024
+  }
+}

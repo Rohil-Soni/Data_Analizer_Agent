@@ -1,0 +1,35 @@
+{
+ "result_id": "r2",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df_1",
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   }
+  ]
+ },
+ "seconds": 0.0026,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Computed sum_revenue over 746 rows \u2192 1 row(s). Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "total_sum_revenue": 380892.11
+  },
+  "table": {
+   "columns": [
+    "sum_revenue"
+   ],
+   "rows": [
+    {
+     "sum_revenue": 380892.11
+    }
+   ],
+   "total_rows": 1
+  }
+ },
+ "notes": []
+}

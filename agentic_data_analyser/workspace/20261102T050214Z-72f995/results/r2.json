@@ -1,0 +1,139 @@
+{
+ "result_id": "r2",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df_1",
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   }
+  ],
+  "group_by": [
+   "product_category"
+  ],
+  "time_column": "order_date",
+  "time_grain": "quarter"
+ },
+ "seconds": 0.0122,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Computed sum_revenue by order_date_quarter, product_category over 750 rows \u2192 20 row(s). Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "total_sum_revenue": 372009.32
+  },
+  "table": {
+   "columns": [
+    "order_date_quarter",
+    "product_category",
+    "sum_revenue"
+   ],
+   "rows": [
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Clothing",
+     "sum_revenue": 7139.2
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Electronics",
+     "sum_revenue": 67514.7
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Furniture",
+     "sum_revenue": 12505.76
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Groceries",
+     "sum_revenue": 1899.43
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Toys",
+     "sum_revenue": 1753.15
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Clothing",
+     "sum_revenue": 10583.87
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Electronics",
+     "sum_revenue": 85166.26
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Furniture",
+     "sum_revenue": 16736.49
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Groceries",
+     "sum_revenue": 2503.85
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Toys",
+     "sum_revenue": 2810.81
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Clothing",
+     "sum_revenue": 8822.76
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Electronics",
+     "sum_revenue": 22559.48
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Furniture",
+     "sum_revenue": 30787.22
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Groceries",
+     "sum_revenue": 1655.38
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Toys",
+     "sum_revenue": 2369.92
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Clothing",
+     "sum_revenue": 7081.83
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Electronics",
+     "sum_revenue": 59790.82
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Furniture",
+     "sum_revenue": 23705.8
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Groceries",
+     "sum_revenue": 3878.22
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Toys",
+     "sum_revenue": 2744.37
+    }
+   ],
+   "total_rows": 20
+  }
+ },
+ "notes": []
+}

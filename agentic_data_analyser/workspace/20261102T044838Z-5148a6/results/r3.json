@@ -1,0 +1,85 @@
+{
+ "result_id": "r3",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "line",
+  "dataset": "df_1",
+  "x": "period",
+  "y": "sum_revenue",
+  "title": "Monthly Revenue Trend 2025"
+ },
+ "seconds": 0.0276,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Created a line chart: sum_revenue over period (12 points).",
+  "data": {
+   "chart_type": "line",
+   "x": "period",
+   "y": "sum_revenue",
+   "color": null,
+   "n_points": 12,
+   "note": null,
+   "dataset": "df_1"
+  },
+  "table": {
+   "columns": [
+    "period",
+    "sum_revenue"
+   ],
+   "rows": [
+    {
+     "period": "2025-01",
+     "sum_revenue": 167221.43
+    },
+    {
+     "period": "2025-02",
+     "sum_revenue": 102225.23
+    },
+    {
+     "period": "2025-03",
+     "sum_revenue": 134632.77
+    },
+    {
+     "period": "2025-04",
+     "sum_revenue": 158629.5
+    },
+    {
+     "period": "2025-05",
+     "sum_revenue": 152340.54
+    },
+    {
+     "period": "2025-06",
+     "sum_revenue": 158197.58
+    },
+    {
+     "period": "2025-07",
+     "sum_revenue": 128729.97
+    },
+    {
+     "period": "2025-08",
+     "sum_revenue": 128017.29
+    },
+    {
+     "period": "2025-09",
+     "sum_revenue": 124144.85
+    },
+    {
+     "period": "2025-10",
+     "sum_revenue": 134976.34
+    },
+    {
+     "period": "2025-11",
+     "sum_revenue": 146833.95
+    },
+    {
+     "period": "2025-12",
+     "sum_revenue": 138073.67
+    }
+   ],
+   "total_rows": 12
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

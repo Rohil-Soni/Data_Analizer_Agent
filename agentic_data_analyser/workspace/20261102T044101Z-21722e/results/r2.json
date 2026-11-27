@@ -1,0 +1,58 @@
+{
+ "result_id": "r2",
+ "tool": "create_chart",
+ "args": {
+  "dataset": "df_1",
+  "chart_type": "bar",
+  "x": "product",
+  "y": "sum_revenue",
+  "title": "Top 5 Products by Revenue",
+  "sort": "desc"
+ },
+ "seconds": 0.0223,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Created a bar chart: sum_revenue by product (5 bars; first Laptop = 524,284.80).",
+  "data": {
+   "chart_type": "bar",
+   "x": "product",
+   "y": "sum_revenue",
+   "color": null,
+   "n_points": 5,
+   "note": null,
+   "dataset": "df_1"
+  },
+  "table": {
+   "columns": [
+    "product",
+    "sum_revenue"
+   ],
+   "rows": [
+    {
+     "product": "Laptop",
+     "sum_revenue": 524284.8
+    },
+    {
+     "product": "Smartphone",
+     "sum_revenue": 378309.63
+    },
+    {
+     "product": "Desk",
+     "sum_revenue": 180430.53
+    },
+    {
+     "product": "Monitor",
+     "sum_revenue": 175495.02
+    },
+    {
+     "product": "Bookshelf",
+     "sum_revenue": 76713.31
+    }
+   ],
+   "total_rows": 5
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

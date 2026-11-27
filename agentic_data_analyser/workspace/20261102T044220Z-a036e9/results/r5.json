@@ -1,0 +1,288 @@
+{
+ "result_id": "r5",
+ "tool": "filter_rows",
+ "args": {
+  "dataset": "df",
+  "conditions": [
+   {
+    "column": "discount",
+    "operator": "is_null"
+   }
+  ],
+  "limit": 20
+ },
+ "seconds": 0.0057,
+ "payload": {
+  "result_id": "r5",
+  "ok": true,
+  "summary": "Kept 20 of 3,169 rows (0.6%) [discount is empty; first 20 rows]. Saved as 'df_4'.",
+  "output_dataset": "df_4",
+  "data": {
+   "rows_in": 3169,
+   "rows_out": 20
+  },
+  "table": {
+   "columns": [
+    "order_id",
+    "order_date",
+    "region",
+    "product_category",
+    "product",
+    "customer_segment",
+    "units",
+    "unit_price",
+    "discount",
+    "revenue"
+   ],
+   "rows": [
+    {
+     "order_id": "ORD-00019",
+     "order_date": "2025-01-02T00:00:00",
+     "region": "West",
+     "product_category": "Clothing",
+     "product": "Jacket",
+     "customer_segment": "Corporate",
+     "units": 3,
+     "unit_price": 96.54,
+     "discount": null,
+     "revenue": 275.14
+    },
+    {
+     "order_id": "ORD-00035",
+     "order_date": "2025-01-05T00:00:00",
+     "region": "West",
+     "product_category": "Groceries",
+     "product": "Tea Box",
+     "customer_segment": "Corporate",
+     "units": 3,
+     "unit_price": 8.22,
+     "discount": null,
+     "revenue": 24.66
+    },
+    {
+     "order_id": "ORD-00046",
+     "order_date": "2025-01-05T00:00:00",
+     "region": "West",
+     "product_category": "Clothing",
+     "product": "Jacket",
+     "customer_segment": "Corporate",
+     "units": 3,
+     "unit_price": 101.62,
+     "discount": null,
+     "revenue": 274.37
+    },
+    {
+     "order_id": "ORD-00086",
+     "order_date": "2025-01-11T00:00:00",
+     "region": "North",
+     "product_category": "Toys",
+     "product": "Board Game",
+     "customer_segment": "Corporate",
+     "units": 2,
+     "unit_price": 36.68,
+     "discount": null,
+     "revenue": 66.02
+    },
+    {
+     "order_id": "ORD-00110",
+     "order_date": "2025-01-13T00:00:00",
+     "region": "East",
+     "product_category": "Toys",
+     "product": "Board Game",
+     "customer_segment": "Corporate",
+     "units": 1,
+     "unit_price": 43.88,
+     "discount": null,
+     "revenue": 39.49
+    },
+    {
+     "order_id": "ORD-00188",
+     "order_date": "2025-01-22T00:00:00",
+     "region": "West",
+     "product_category": "Toys",
+     "product": "Building Blocks",
+     "customer_segment": "Small Business",
+     "units": 5,
+     "unit_price": 56.04,
+     "discount": null,
+     "revenue": 280.2
+    },
+    {
+     "order_id": "ORD-00274",
+     "order_date": "2025-02-01T00:00:00",
+     "region": "East",
+     "product_category": "Groceries",
+     "product": "Tea Box",
+     "customer_segment": "Corporate",
+     "units": 1,
+     "unit_price": 9.85,
+     "discount": null,
+     "revenue": 9.85
+    },
+    {
+     "order_id": "ORD-00308",
+     "order_date": "2025-02-05T00:00:00",
+     "region": "South",
+     "product_category": "Groceries",
+     "product": "Coffee Beans",
+     "customer_segment": "Consumer",
+     "units": 1,
+     "unit_price": 19.14,
+     "discount": null,
+     "revenue": 18.18
+    },
+    {
+     "order_id": "ORD-00420",
+     "order_date": "2025-02-18T00:00:00",
+     "region": "North",
+     "product_category": "Clothing",
+     "product": "Jacket",
+     "customer_segment": "Corporate",
+     "units": 5,
+     "unit_price": 86.65,
+     "discount": null,
+     "revenue": 433.25
+    },
+    {
+     "order_id": "ORD-00480",
+     "order_date": "2025-02-25T00:00:00",
+     "region": "East",
+     "product_category": "Clothing",
+     "product": "Jacket",
+     "customer_segment": "Corporate",
+     "units": 3,
+     "unit_price": 89.91,
+     "discount": null,
+     "revenue": 242.76
+    },
+    {
+     "order_id": "ORD-00512",
+     "order_date": "2025-03-02T00:00:00",
+     "region": "East",
+     "product_category": "Electronics",
+     "product": "Monitor",
+     "customer_segment": "Consumer",
+     "units": 2,
+     "unit_price": 254.25,
+     "discount": null,
+     "revenue": 432.22
+    },
+    {
+     "order_id": "ORD-00528",
+     "order_date": "2025-03-04T00:00:00",
+     "region": "North",
+     "product_category": "Electronics",
+     "product": "Monitor",
+     "customer_segment": "Consumer",
+     "units": 2,
+     "unit_price": 238.6,
+     "discount": null,
+     "revenue": 477.2
+    },
+    {
+     "order_id": "ORD-00551",
+     "order_date": "2025-03-07T00:00:00",
+     "region": "South",
+     "product_category": "Furniture",
+     "product": "Bookshelf",
+     "customer_segment": "Corporate",
+     "units": 2,
+     "unit_price": 151.8,
+     "discount": null,
+     "revenue": 273.24
+    },
+    {
+     "order_id": "ORD-00590",
+     "order_date": "2025-03-12T00:00:00",
+     "region": "West",
+     "product_category": "Groceries",
+     "product": "Coffee Beans",
+     "customer_segment": "Small Business",
+     "units": 5,
+     "unit_price": 18.89,
+     "discount": null,
+     "revenue": 94.45
+    },
+    {
+     "order_id": "ORD-00723",
+     "order_date": "2025-03-28T00:00:00",
+     "region": "North",
+     "product_category": "Groceries",
+     "product": "Tea Box",
+     "customer_segment": "Consumer",
+     "units": 4,
+     "unit_price": 9.71,
+     "discount": null,
+     "revenue": 36.9
+    },
+    {
+     "order_id": "ORD-00725",
+     "order_date": "2025-03-28T00:00:00",
+     "region": "South",
+     "product_category": "Clothing",
+     "product": "T-Shirt",
+     "customer_segment": "Small Business",
+     "units": 3,
+     "unit_price": 24.16,
+     "discount": null,
+     "revenue": 72.48
+    },
+    {
+     "order_id": "ORD-00793",
+     "order_date": "2025-04-05T00:00:00",
+     "region": "West",
+     "product_category": "Clothing",
+     "product": "Jacket",
+     "customer_segment": "Corporate",
+     "units": 5,
+     "unit_price": 87.04,
+     "discount": null,
+     "revenue": 435.2
+    },
+    {
+     "order_id": "ORD-00842",
+     "order_date": "2025-04-11T00:00:00",
+     "region": "East",
+     "product_category": "Clothing",
+     "product": "Jacket",
+     "customer_segment": "Corporate",
+     "units": 4,
+     "unit_price": 94.97,
+     "discount": null,
+     "revenue": 322.9
+    },
+    {
+     "order_id": "ORD-00917",
+     "order_date": "2025-04-19T00:00:00",
+     "region": "North",
+     "product_category": "Electronics",
+     "product": "Smartphone",
+     "customer_segment": "Consumer",
+     "units": 2,
+     "unit_price": 595.53,
+     "discount": null,
+     "revenue": 1131.51
+    },
+    {
+     "order_id": "ORD-01078",
+     "order_date": "2025-05-06T00:00:00",
+     "region": "North",
+     "product_category": "Clothing",
+     "product": "T-Shirt",
+     "customer_segment": "Small Business",
+     "units": 2,
+     "unit_price": 24.04,
+     "discount": null,
+     "revenue": 38.46
+    }
+   ],
+   "total_rows": 20
+  },
+  "notes": [
+   "Ignored unknown argument(s): group_by."
+  ]
+ },
+ "notes": [
+  "Ignored unknown argument(s): group_by."
+ ]
+}

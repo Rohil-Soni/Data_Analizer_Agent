@@ -1,0 +1,187 @@
+{
+ "result_id": "r2",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "histogram",
+  "dataset": "df",
+  "x": "unit_price",
+  "title": "Distribution of Unit Prices"
+ },
+ "seconds": 0.0087,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Created a histogram chart: distribution of unit_price in 30 bins over 3,169 values; most common range 8.11\u201339.",
+  "data": {
+   "chart_type": "histogram",
+   "x": "unit_price",
+   "y": null,
+   "color": null,
+   "n_points": 30,
+   "note": null,
+   "dataset": "df"
+  },
+  "table": {
+   "columns": [
+    "bin_start",
+    "bin_end",
+    "count"
+   ],
+   "rows": [
+    {
+     "bin_start": 8.11,
+     "bin_end": 38.998,
+     "count": 1194
+    },
+    {
+     "bin_start": 38.998,
+     "bin_end": 69.886,
+     "count": 190
+    },
+    {
+     "bin_start": 69.886,
+     "bin_end": 100.774,
+     "count": 361
+    },
+    {
+     "bin_start": 100.774,
+     "bin_end": 131.662,
+     "count": 258
+    },
+    {
+     "bin_start": 131.662,
+     "bin_end": 162.55,
+     "count": 163
+    },
+    {
+     "bin_start": 162.55,
+     "bin_end": 193.438,
+     "count": 145
+    },
+    {
+     "bin_start": 193.438,
+     "bin_end": 224.326,
+     "count": 19
+    },
+    {
+     "bin_start": 224.326,
+     "bin_end": 255.214,
+     "count": 93
+    },
+    {
+     "bin_start": 255.214,
+     "bin_end": 286.102,
+     "count": 138
+    },
+    {
+     "bin_start": 286.102,
+     "bin_end": 316.99,
+     "count": 28
+    },
+    {
+     "bin_start": 316.99,
+     "bin_end": 347.878,
+     "count": 83
+    },
+    {
+     "bin_start": 347.878,
+     "bin_end": 378.766,
+     "count": 73
+    },
+    {
+     "bin_start": 378.766,
+     "bin_end": 409.654,
+     "count": 0
+    },
+    {
+     "bin_start": 409.654,
+     "bin_end": 440.542,
+     "count": 0
+    },
+    {
+     "bin_start": 440.542,
+     "bin_end": 471.43,
+     "count": 0
+    },
+    {
+     "bin_start": 471.43,
+     "bin_end": 502.318,
+     "count": 0
+    },
+    {
+     "bin_start": 502.318,
+     "bin_end": 533.206,
+     "count": 0
+    },
+    {
+     "bin_start": 533.206,
+     "bin_end": 564.094,
+     "count": 6
+    },
+    {
+     "bin_start": 564.094,
+     "bin_end": 594.982,
+     "count": 62
+    },
+    {
+     "bin_start": 594.982,
+     "bin_end": 625.87,
+     "count": 51
+    },
+    {
+     "bin_start": 625.87,
+     "bin_end": 656.758,
+     "count": 47
+    },
+    {
+     "bin_start": 656.758,
+     "bin_end": 687.646,
+     "count": 44
+    },
+    {
+     "bin_start": 687.646,
+     "bin_end": 718.534,
+     "count": 0
+    },
+    {
+     "bin_start": 718.534,
+     "bin_end": 749.422,
+     "count": 0
+    },
+    {
+     "bin_start": 749.422,
+     "bin_end": 780.31,
+     "count": 22
+    },
+    {
+     "bin_start": 780.31,
+     "bin_end": 811.198,
+     "count": 47
+    },
+    {
+     "bin_start": 811.198,
+     "bin_end": 842.086,
+     "count": 34
+    },
+    {
+     "bin_start": 842.086,
+     "bin_end": 872.974,
+     "count": 37
+    },
+    {
+     "bin_start": 872.974,
+     "bin_end": 903.862,
+     "count": 40
+    },
+    {
+     "bin_start": 903.862,
+     "bin_end": 934.75,
+     "count": 34
+    }
+   ],
+   "total_rows": 30
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

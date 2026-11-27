@@ -1,0 +1,20 @@
+{
+ "result_id": "r4",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "bar",
+  "dataset": "df",
+  "x": "region",
+  "y": "row_count",
+  "agg": "count",
+  "title": "Orders by Region",
+  "sort": "desc"
+ },
+ "seconds": 0.0004,
+ "payload": {
+  "result_id": "r4",
+  "ok": false,
+  "error": "Column 'row_count' not found. Did you mean: discount, product? Available columns: order_id, order_date, region, product_category, product, customer_segment, units, unit_price, discount, revenue."
+ },
+ "notes": []
+}

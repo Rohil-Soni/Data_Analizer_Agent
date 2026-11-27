@@ -1,0 +1,58 @@
+{
+ "result_id": "r5",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "customer_segment"
+  ],
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   },
+   {
+    "column": "order_id",
+    "function": "count"
+   }
+  ],
+  "sort_by": "sum_revenue"
+ },
+ "seconds": 0.0026,
+ "payload": {
+  "result_id": "r5",
+  "ok": true,
+  "summary": "Computed sum_revenue, count_order_id by customer_segment over 3,169 rows \u2192 3 row(s). Saved as 'df_3'.",
+  "output_dataset": "df_3",
+  "data": {
+   "total_sum_revenue": 1674023.12,
+   "total_count_order_id": 3169.0
+  },
+  "table": {
+   "columns": [
+    "customer_segment",
+    "sum_revenue",
+    "count_order_id"
+   ],
+   "rows": [
+    {
+     "customer_segment": "Consumer",
+     "sum_revenue": 586985.32,
+     "count_order_id": 1089
+    },
+    {
+     "customer_segment": "Small Business",
+     "sum_revenue": 549213.4,
+     "count_order_id": 1031
+    },
+    {
+     "customer_segment": "Corporate",
+     "sum_revenue": 537824.4,
+     "count_order_id": 1049
+    }
+   ],
+   "total_rows": 3
+  }
+ },
+ "notes": []
+}

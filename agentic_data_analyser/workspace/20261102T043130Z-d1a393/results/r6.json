@@ -1,0 +1,498 @@
+{
+ "result_id": "r6",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "product"
+  ],
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   },
+   {
+    "column": "units",
+    "function": "sum"
+   },
+   {
+    "column": "unit_price",
+    "function": "mean"
+   }
+  ]
+ },
+ "seconds": 0.0067,
+ "payload": {
+  "result_id": "r6",
+  "ok": true,
+  "summary": "Computed sum_revenue, sum_units, mean_unit_price by order_date_quarter, product over 3,169 rows \u2192 64 row(s). Saved as 'df_6'.",
+  "output_dataset": "df_6",
+  "data": {
+   "total_sum_revenue": 1674023.12,
+   "total_sum_units": 10133.0
+  },
+  "table": {
+   "columns": [
+    "order_date_quarter",
+    "product",
+    "sum_revenue",
+    "sum_units",
+    "mean_unit_price"
+   ],
+   "rows": [
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Board Game",
+     "sum_revenue": 2362.77,
+     "sum_units": 65,
+     "mean_unit_price": 39.331304
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Bookshelf",
+     "sum_revenue": 16617.9,
+     "sum_units": 117,
+     "mean_unit_price": 149.636154
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Building Blocks",
+     "sum_revenue": 3559.14,
+     "sum_units": 68,
+     "mean_unit_price": 55.495909
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Coffee Beans",
+     "sum_revenue": 3025.92,
+     "sum_units": 178,
+     "mean_unit_price": 17.959138
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Desk",
+     "sum_revenue": 37512.72,
+     "sum_units": 117,
+     "mean_unit_price": 339.360833
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Headphones",
+     "sum_revenue": 20852.15,
+     "sum_units": 181,
+     "mean_unit_price": 121.121897
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Jacket",
+     "sum_revenue": 12826.37,
+     "sum_units": 146,
+     "mean_unit_price": 93.852558
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Laptop",
+     "sum_revenue": 135714.01,
+     "sum_units": 171,
+     "mean_unit_price": 845.129474
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Monitor",
+     "sum_revenue": 42203.3,
+     "sum_units": 170,
+     "mean_unit_price": 259.408036
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Office Chair",
+     "sum_revenue": 15280.44,
+     "sum_units": 92,
+     "mean_unit_price": 177.501379
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Olive Oil",
+     "sum_revenue": 2666.37,
+     "sum_units": 230,
+     "mean_unit_price": 12.050143
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Puzzle",
+     "sum_revenue": 1718.31,
+     "sum_units": 75,
+     "mean_unit_price": 24.255455
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Shoes",
+     "sum_revenue": 11676.65,
+     "sum_units": 165,
+     "mean_unit_price": 74.310926
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Smartphone",
+     "sum_revenue": 92484.31,
+     "sum_units": 158,
+     "mean_unit_price": 610.953273
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "T-Shirt",
+     "sum_revenue": 3702.73,
+     "sum_units": 179,
+     "mean_unit_price": 21.892909
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product": "Tea Box",
+     "sum_revenue": 1876.34,
+     "sum_units": 217,
+     "mean_unit_price": 9.006447
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Board Game",
+     "sum_revenue": 3111.07,
+     "sum_units": 82,
+     "mean_unit_price": 39.414074
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Bookshelf",
+     "sum_revenue": 18092.86,
+     "sum_units": 123,
+     "mean_unit_price": 152.335
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Building Blocks",
+     "sum_revenue": 5131.26,
+     "sum_units": 100,
+     "mean_unit_price": 54.9875
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Coffee Beans",
+     "sum_revenue": 3794.07,
+     "sum_units": 227,
+     "mean_unit_price": 17.961282
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Desk",
+     "sum_revenue": 53213.26,
+     "sum_units": 165,
+     "mean_unit_price": 335.364821
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Headphones",
+     "sum_revenue": 19633.06,
+     "sum_units": 172,
+     "mean_unit_price": 118.96125
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Jacket",
+     "sum_revenue": 15830.52,
+     "sum_units": 175,
+     "mean_unit_price": 96.562069
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Laptop",
+     "sum_revenue": 143521.98,
+     "sum_units": 177,
+     "mean_unit_price": 847.547797
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Monitor",
+     "sum_revenue": 50979.84,
+     "sum_units": 202,
+     "mean_unit_price": 265.686324
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Office Chair",
+     "sum_revenue": 14215.56,
+     "sum_units": 83,
+     "mean_unit_price": 182.405556
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Olive Oil",
+     "sum_revenue": 3452.54,
+     "sum_units": 297,
+     "mean_unit_price": 12.002353
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Puzzle",
+     "sum_revenue": 1831.44,
+     "sum_units": 75,
+     "mean_unit_price": 25.315385
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Shoes",
+     "sum_revenue": 10701.97,
+     "sum_units": 149,
+     "mean_unit_price": 74.718679
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Smartphone",
+     "sum_revenue": 119030.05,
+     "sum_units": 202,
+     "mean_unit_price": 619.853538
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "T-Shirt",
+     "sum_revenue": 3073.25,
+     "sum_units": 147,
+     "mean_unit_price": 22.10766
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product": "Tea Box",
+     "sum_revenue": 3554.89,
+     "sum_units": 418,
+     "mean_unit_price": 8.896429
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Board Game",
+     "sum_revenue": 2787.71,
+     "sum_units": 73,
+     "mean_unit_price": 40.080385
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Bookshelf",
+     "sum_revenue": 23154.24,
+     "sum_units": 162,
+     "mean_unit_price": 148.975
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Building Blocks",
+     "sum_revenue": 4702.27,
+     "sum_units": 89,
+     "mean_unit_price": 55.695667
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Coffee Beans",
+     "sum_revenue": 2413.52,
+     "sum_units": 140,
+     "mean_unit_price": 18.036977
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Desk",
+     "sum_revenue": 48879.92,
+     "sum_units": 151,
+     "mean_unit_price": 344.640408
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Headphones",
+     "sum_revenue": 14822.12,
+     "sum_units": 132,
+     "mean_unit_price": 119.011364
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Jacket",
+     "sum_revenue": 16532.36,
+     "sum_units": 181,
+     "mean_unit_price": 94.416774
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Laptop",
+     "sum_revenue": 121226.08,
+     "sum_units": 152,
+     "mean_unit_price": 839.489783
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Monitor",
+     "sum_revenue": 34903.62,
+     "sum_units": 144,
+     "mean_unit_price": 256.161429
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Office Chair",
+     "sum_revenue": 22922.1,
+     "sum_units": 134,
+     "mean_unit_price": 178.996667
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Olive Oil",
+     "sum_revenue": 3165.61,
+     "sum_units": 281,
+     "mean_unit_price": 12.032131
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Puzzle",
+     "sum_revenue": 1733.23,
+     "sum_units": 73,
+     "mean_unit_price": 25.347692
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Shoes",
+     "sum_revenue": 10774.14,
+     "sum_units": 150,
+     "mean_unit_price": 74.964706
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Smartphone",
+     "sum_revenue": 67794.75,
+     "sum_units": 114,
+     "mean_unit_price": 626.947895
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "T-Shirt",
+     "sum_revenue": 3185.67,
+     "sum_units": 153,
+     "mean_unit_price": 22.124902
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product": "Tea Box",
+     "sum_revenue": 1894.77,
+     "sum_units": 221,
+     "mean_unit_price": 9.041948
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Board Game",
+     "sum_revenue": 3102.8,
+     "sum_units": 83,
+     "mean_unit_price": 39.785714
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Bookshelf",
+     "sum_revenue": 18848.31,
+     "sum_units": 132,
+     "mean_unit_price": 149.210682
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Building Blocks",
+     "sum_revenue": 3079.17,
+     "sum_units": 59,
+     "mean_unit_price": 55.424211
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Coffee Beans",
+     "sum_revenue": 5939.62,
+     "sum_units": 344,
+     "mean_unit_price": 18.099762
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Desk",
+     "sum_revenue": 40824.63,
+     "sum_units": 123,
+     "mean_unit_price": 342.516279
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Headphones",
+     "sum_revenue": 19311.6,
+     "sum_units": 170,
+     "mean_unit_price": 118.757069
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Jacket",
+     "sum_revenue": 12995.24,
+     "sum_units": 147,
+     "mean_unit_price": 94.337451
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Laptop",
+     "sum_revenue": 123822.73,
+     "sum_units": 153,
+     "mean_unit_price": 849.641538
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Monitor",
+     "sum_revenue": 47408.26,
+     "sum_units": 193,
+     "mean_unit_price": 259.352923
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Office Chair",
+     "sum_revenue": 21021.48,
+     "sum_units": 119,
+     "mean_unit_price": 182.191667
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Olive Oil",
+     "sum_revenue": 2236.18,
+     "sum_units": 195,
+     "mean_unit_price": 12.005942
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Puzzle",
+     "sum_revenue": 2688.03,
+     "sum_units": 112,
+     "mean_unit_price": 25.192927
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Shoes",
+     "sum_revenue": 13444.92,
+     "sum_units": 188,
+     "mean_unit_price": 75.297869
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Smartphone",
+     "sum_revenue": 99000.52,
+     "sum_units": 167,
+     "mean_unit_price": 622.23
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "T-Shirt",
+     "sum_revenue": 3545.48,
+     "sum_units": 174,
+     "mean_unit_price": 22.023571
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product": "Tea Box",
+     "sum_revenue": 2614.99,
+     "sum_units": 301,
+     "mean_unit_price": 8.974225
+    }
+   ],
+   "total_rows": 64
+  }
+ },
+ "notes": []
+}

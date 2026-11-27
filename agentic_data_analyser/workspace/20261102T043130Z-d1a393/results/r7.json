@@ -1,0 +1,560 @@
+{
+ "result_id": "r7",
+ "tool": "filter_rows",
+ "args": {
+  "dataset": "df",
+  "conditions": [
+   {
+    "column": "product_category",
+    "operator": "==",
+    "value": "Electronics"
+   },
+   {
+    "column": "order_date",
+    "operator": "between",
+    "values": [
+     "2025-04-01",
+     "2025-09-30"
+    ]
+   }
+  ],
+  "columns": [
+   "product",
+   "order_date",
+   "region",
+   "customer_segment",
+   "units",
+   "unit_price",
+   "discount",
+   "revenue"
+  ],
+  "limit": 50
+ },
+ "seconds": 0.0057,
+ "payload": {
+  "result_id": "r7",
+  "ok": true,
+  "summary": "Kept 50 of 3,169 rows (1.6%) [product_category == Electronics; order_date between 2025-04-01 and 2025-09-30; first 50 rows]. Saved as 'df_7'.",
+  "output_dataset": "df_7",
+  "data": {
+   "rows_in": 3169,
+   "rows_out": 50
+  },
+  "table": {
+   "columns": [
+    "product",
+    "order_date",
+    "region",
+    "customer_segment",
+    "units",
+    "unit_price",
+    "discount",
+    "revenue"
+   ],
+   "rows": [
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-01T00:00:00",
+     "region": "West",
+     "customer_segment": "Corporate",
+     "units": 2,
+     "unit_price": 283.5,
+     "discount": 0.1,
+     "revenue": 510.3
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-01T00:00:00",
+     "region": "West",
+     "customer_segment": "Consumer",
+     "units": 2,
+     "unit_price": 112.53,
+     "discount": 0.1,
+     "revenue": 202.55
+    },
+    {
+     "product": "Laptop",
+     "order_date": "2025-04-01T00:00:00",
+     "region": "North",
+     "customer_segment": "Corporate",
+     "units": 2,
+     "unit_price": 923.13,
+     "discount": 0.0,
+     "revenue": 1846.26
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-01T00:00:00",
+     "region": "North",
+     "customer_segment": "Small Business",
+     "units": 4,
+     "unit_price": 243.81,
+     "discount": 0.0,
+     "revenue": 975.24
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-01T00:00:00",
+     "region": "North",
+     "customer_segment": "Corporate",
+     "units": 5,
+     "unit_price": 252.38,
+     "discount": 0.0,
+     "revenue": 1261.9
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-01T00:00:00",
+     "region": "South",
+     "customer_segment": "Small Business",
+     "units": 2,
+     "unit_price": 272.42,
+     "discount": 0.0,
+     "revenue": 544.84
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-03T00:00:00",
+     "region": "North",
+     "customer_segment": "Small Business",
+     "units": 5,
+     "unit_price": 592.93,
+     "discount": 0.0,
+     "revenue": 2964.65
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-03T00:00:00",
+     "region": "North",
+     "customer_segment": "Small Business",
+     "units": 3,
+     "unit_price": 251.84,
+     "discount": 0.05,
+     "revenue": 717.74
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-04T00:00:00",
+     "region": "North",
+     "customer_segment": "Corporate",
+     "units": 1,
+     "unit_price": 268.89,
+     "discount": 0.0,
+     "revenue": 268.89
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-04T00:00:00",
+     "region": "South",
+     "customer_segment": "Small Business",
+     "units": 2,
+     "unit_price": 640.1,
+     "discount": 0.0,
+     "revenue": 1280.2
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-04T00:00:00",
+     "region": "West",
+     "customer_segment": "Consumer",
+     "units": 5,
+     "unit_price": 268.44,
+     "discount": 0.0,
+     "revenue": 1342.2
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-05T00:00:00",
+     "region": "North",
+     "customer_segment": "Small Business",
+     "units": 4,
+     "unit_price": 127.13,
+     "discount": 0.0,
+     "revenue": 508.52
+    },
+    {
+     "product": "Laptop",
+     "order_date": "2025-04-06T00:00:00",
+     "region": "East",
+     "customer_segment": "Corporate",
+     "units": 2,
+     "unit_price": 916.65,
+     "discount": 0.0,
+     "revenue": 1833.3
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-06T00:00:00",
+     "region": "East",
+     "customer_segment": "Corporate",
+     "units": 4,
+     "unit_price": 279.84,
+     "discount": 0.0,
+     "revenue": 1119.36
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-06T00:00:00",
+     "region": "South",
+     "customer_segment": "Small Business",
+     "units": 1,
+     "unit_price": 268.74,
+     "discount": 0.0,
+     "revenue": 268.74
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-06T00:00:00",
+     "region": "West",
+     "customer_segment": "Consumer",
+     "units": 2,
+     "unit_price": 284.31,
+     "discount": 0.0,
+     "revenue": 568.62
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-07T00:00:00",
+     "region": "North",
+     "customer_segment": "Corporate",
+     "units": 5,
+     "unit_price": 282.45,
+     "discount": 0.0,
+     "revenue": 1412.25
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-07T00:00:00",
+     "region": "West",
+     "customer_segment": "Small Business",
+     "units": 4,
+     "unit_price": 108.9,
+     "discount": 0.05,
+     "revenue": 413.82
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-07T00:00:00",
+     "region": "North",
+     "customer_segment": "Small Business",
+     "units": 4,
+     "unit_price": 127.55,
+     "discount": 0.0,
+     "revenue": 510.2
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-08T00:00:00",
+     "region": "South",
+     "customer_segment": "Small Business",
+     "units": 3,
+     "unit_price": 120.61,
+     "discount": 0.05,
+     "revenue": 343.74
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-08T00:00:00",
+     "region": "West",
+     "customer_segment": "Consumer",
+     "units": 2,
+     "unit_price": 626.13,
+     "discount": 0.15,
+     "revenue": 1064.42
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-08T00:00:00",
+     "region": "South",
+     "customer_segment": "Consumer",
+     "units": 3,
+     "unit_price": 124.15,
+     "discount": 0.1,
+     "revenue": 335.21
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-09T00:00:00",
+     "region": "South",
+     "customer_segment": "Consumer",
+     "units": 2,
+     "unit_price": 259.61,
+     "discount": 0.0,
+     "revenue": 519.22
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-09T00:00:00",
+     "region": "East",
+     "customer_segment": "Corporate",
+     "units": 5,
+     "unit_price": 284.26,
+     "discount": 0.05,
+     "revenue": 1350.24
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-09T00:00:00",
+     "region": "North",
+     "customer_segment": "Small Business",
+     "units": 4,
+     "unit_price": 241.2,
+     "discount": 0.0,
+     "revenue": 964.8
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-09T00:00:00",
+     "region": "East",
+     "customer_segment": "Corporate",
+     "units": 3,
+     "unit_price": 114.34,
+     "discount": 0.1,
+     "revenue": 308.72
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-10T00:00:00",
+     "region": "North",
+     "customer_segment": "Corporate",
+     "units": 3,
+     "unit_price": 587.74,
+     "discount": 0.05,
+     "revenue": 1675.06
+    },
+    {
+     "product": "Laptop",
+     "order_date": "2025-04-10T00:00:00",
+     "region": "North",
+     "customer_segment": "Corporate",
+     "units": 4,
+     "unit_price": 827.62,
+     "discount": 0.0,
+     "revenue": 3310.48
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-10T00:00:00",
+     "region": "South",
+     "customer_segment": "Consumer",
+     "units": 1,
+     "unit_price": 108.35,
+     "discount": 0.0,
+     "revenue": 108.35
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-10T00:00:00",
+     "region": "East",
+     "customer_segment": "Corporate",
+     "units": 1,
+     "unit_price": 242.33,
+     "discount": 0.05,
+     "revenue": 230.21
+    },
+    {
+     "product": "Laptop",
+     "order_date": "2025-04-11T00:00:00",
+     "region": "East",
+     "customer_segment": "Small Business",
+     "units": 3,
+     "unit_price": 904.96,
+     "discount": 0.15,
+     "revenue": 2307.65
+    },
+    {
+     "product": "Laptop",
+     "order_date": "2025-04-11T00:00:00",
+     "region": "East",
+     "customer_segment": "Corporate",
+     "units": 3,
+     "unit_price": 794.55,
+     "discount": 0.0,
+     "revenue": 2383.65
+    },
+    {
+     "product": "Laptop",
+     "order_date": "2025-04-11T00:00:00",
+     "region": "South",
+     "customer_segment": "Small Business",
+     "units": 3,
+     "unit_price": 914.03,
+     "discount": 0.0,
+     "revenue": 2742.09
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-11T00:00:00",
+     "region": "West",
+     "customer_segment": "Small Business",
+     "units": 4,
+     "unit_price": 558.69,
+     "discount": 0.2,
+     "revenue": 1787.81
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-11T00:00:00",
+     "region": "East",
+     "customer_segment": "Corporate",
+     "units": 4,
+     "unit_price": 129.28,
+     "discount": 0.0,
+     "revenue": 517.12
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-11T00:00:00",
+     "region": "West",
+     "customer_segment": "Corporate",
+     "units": 2,
+     "unit_price": 665.88,
+     "discount": 0.0,
+     "revenue": 1331.76
+    },
+    {
+     "product": "Laptop",
+     "order_date": "2025-04-11T00:00:00",
+     "region": "East",
+     "customer_segment": "Consumer",
+     "units": 3,
+     "unit_price": 773.56,
+     "discount": 0.0,
+     "revenue": 2320.68
+    },
+    {
+     "product": "Laptop",
+     "order_date": "2025-04-11T00:00:00",
+     "region": "North",
+     "customer_segment": "Consumer",
+     "units": 5,
+     "unit_price": 779.16,
+     "discount": 0.1,
+     "revenue": 3506.22
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-12T00:00:00",
+     "region": "North",
+     "customer_segment": "Corporate",
+     "units": 3,
+     "unit_price": 273.66,
+     "discount": 0.0,
+     "revenue": 820.98
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-12T00:00:00",
+     "region": "North",
+     "customer_segment": "Corporate",
+     "units": 5,
+     "unit_price": 558.67,
+     "discount": 0.0,
+     "revenue": 2793.35
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-12T00:00:00",
+     "region": "South",
+     "customer_segment": "Consumer",
+     "units": 2,
+     "unit_price": 114.32,
+     "discount": 0.0,
+     "revenue": 228.64
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-13T00:00:00",
+     "region": "East",
+     "customer_segment": "Small Business",
+     "units": 2,
+     "unit_price": 558.49,
+     "discount": 0.05,
+     "revenue": 1061.13
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-14T00:00:00",
+     "region": "North",
+     "customer_segment": "Corporate",
+     "units": 5,
+     "unit_price": 576.44,
+     "discount": 0.2,
+     "revenue": 2305.76
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-14T00:00:00",
+     "region": "East",
+     "customer_segment": "Corporate",
+     "units": 2,
+     "unit_price": 584.78,
+     "discount": 0.0,
+     "revenue": 1169.56
+    },
+    {
+     "product": "Monitor",
+     "order_date": "2025-04-15T00:00:00",
+     "region": "South",
+     "customer_segment": "Corporate",
+     "units": 2,
+     "unit_price": 266.05,
+     "discount": 0.1,
+     "revenue": 478.89
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-15T00:00:00",
+     "region": "South",
+     "customer_segment": "Small Business",
+     "units": 3,
+     "unit_price": 671.17,
+     "discount": 0.05,
+     "revenue": 1912.83
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-15T00:00:00",
+     "region": "West",
+     "customer_segment": "Consumer",
+     "units": 3,
+     "unit_price": 667.73,
+     "discount": 0.0,
+     "revenue": 2003.19
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-15T00:00:00",
+     "region": "West",
+     "customer_segment": "Consumer",
+     "units": 5,
+     "unit_price": 631.62,
+     "discount": 0.0,
+     "revenue": 3158.1
+    },
+    {
+     "product": "Smartphone",
+     "order_date": "2025-04-15T00:00:00",
+     "region": "West",
+     "customer_segment": "Corporate",
+     "units": 1,
+     "unit_price": 661.99,
+     "discount": 0.05,
+     "revenue": 628.89
+    },
+    {
+     "product": "Headphones",
+     "order_date": "2025-04-16T00:00:00",
+     "region": "North",
+     "customer_segment": "Small Business",
+     "units": 1,
+     "unit_price": 116.39,
+     "discount": 0.0,
+     "revenue": 116.39
+    }
+   ],
+   "total_rows": 50
+  }
+ },
+ "notes": []
+}

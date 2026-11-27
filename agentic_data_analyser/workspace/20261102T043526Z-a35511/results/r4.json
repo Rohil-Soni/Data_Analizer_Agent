@@ -1,0 +1,152 @@
+{
+ "result_id": "r4",
+ "tool": "compare_periods",
+ "args": {
+  "dataset": "df",
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "period_a": "2025Q2",
+  "period_b": "2025Q3",
+  "metric": {
+   "column": "unit_price",
+   "function": "mean"
+  },
+  "by": [
+   "product_category",
+   "region"
+  ],
+  "top_n": 10
+ },
+ "seconds": 0.0102,
+ "payload": {
+  "result_id": "r4",
+  "ok": true,
+  "summary": "mean_unit_price fell from 194.67 (2025Q2) to 171.64 (2025Q3), change -23.03 (-11.8%). Broken down by product_category, region. Saved as 'df_4'.",
+  "output_dataset": "df_4",
+  "data": {
+   "metric": "mean_unit_price",
+   "period_a": "2025Q2",
+   "period_b": "2025Q3",
+   "total_a": 194.669113,
+   "total_b": 171.642011,
+   "total_change": -23.027102,
+   "total_pct_change": -11.828842,
+   "top_drivers": [
+    {
+     "product_category": "Electronics",
+     "region": "West",
+     "change": -65.324101
+    },
+    {
+     "product_category": "Furniture",
+     "region": "East",
+     "change": -38.251183
+    },
+    {
+     "product_category": "Furniture",
+     "region": "North",
+     "change": -20.627
+    }
+   ]
+  },
+  "table": {
+   "columns": [
+    "product_category",
+    "region",
+    "2025Q2",
+    "2025Q3",
+    "change",
+    "pct_change"
+   ],
+   "rows": [
+    {
+     "product_category": "Electronics",
+     "region": "West",
+     "2025Q2": 483.240351,
+     "2025Q3": 417.91625,
+     "change": -65.324101,
+     "pct_change": -13.517932
+    },
+    {
+     "product_category": "Furniture",
+     "region": "East",
+     "2025Q2": 260.124516,
+     "2025Q3": 221.873333,
+     "change": -38.251183,
+     "pct_change": -14.704951
+    },
+    {
+     "product_category": "Furniture",
+     "region": "North",
+     "2025Q2": 225.69,
+     "2025Q3": 205.063,
+     "change": -20.627,
+     "pct_change": -9.139528
+    },
+    {
+     "product_category": "Furniture",
+     "region": "West",
+     "2025Q2": 242.218621,
+     "2025Q3": 234.174889,
+     "change": -8.043732,
+     "pct_change": -3.320856
+    },
+    {
+     "product_category": "Furniture",
+     "region": "South",
+     "2025Q2": 232.099355,
+     "2025Q3": 225.231429,
+     "change": -6.867926,
+     "pct_change": -2.959046
+    },
+    {
+     "product_category": "Electronics",
+     "region": "East",
+     "2025Q2": 440.227551,
+     "2025Q3": 434.123143,
+     "change": -6.104408,
+     "pct_change": -1.386648
+    },
+    {
+     "product_category": "Clothing",
+     "region": "West",
+     "2025Q2": 69.332609,
+     "2025Q3": 64.604444,
+     "change": -4.728164,
+     "pct_change": -6.819539
+    },
+    {
+     "product_category": "Clothing",
+     "region": "East",
+     "2025Q2": 64.972,
+     "2025Q3": 62.563784,
+     "change": -2.408216,
+     "pct_change": -3.706545
+    },
+    {
+     "product_category": "Toys",
+     "region": "East",
+     "2025Q2": 41.401538,
+     "2025Q3": 39.4308,
+     "change": -1.970738,
+     "pct_change": -4.760061
+    },
+    {
+     "product_category": "Groceries",
+     "region": "South",
+     "2025Q2": 13.21371,
+     "2025Q3": 11.366667,
+     "change": -1.847043,
+     "pct_change": -13.978232
+    }
+   ],
+   "total_rows": 10
+  },
+  "notes": [
+   "Contributions are only computed for sum/count metrics."
+  ]
+ },
+ "notes": [
+  "Contributions are only computed for sum/count metrics."
+ ]
+}

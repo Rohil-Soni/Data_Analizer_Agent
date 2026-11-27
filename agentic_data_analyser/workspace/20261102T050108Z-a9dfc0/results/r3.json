@@ -1,0 +1,49 @@
+{
+ "result_id": "r3",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "bar",
+  "x": "customer_segment",
+  "y": "mean_revenue",
+  "dataset": "df_1",
+  "title": "Mean Revenue by Customer Segment"
+ },
+ "seconds": 0.0229,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Created a bar chart: mean_revenue by customer_segment (3 bars; first Consumer = 539.01).",
+  "data": {
+   "chart_type": "bar",
+   "x": "customer_segment",
+   "y": "mean_revenue",
+   "color": null,
+   "n_points": 3,
+   "note": null,
+   "dataset": "df_1"
+  },
+  "table": {
+   "columns": [
+    "customer_segment",
+    "mean_revenue"
+   ],
+   "rows": [
+    {
+     "customer_segment": "Consumer",
+     "mean_revenue": 539.01315
+    },
+    {
+     "customer_segment": "Small Business",
+     "mean_revenue": 532.699709
+    },
+    {
+     "customer_segment": "Corporate",
+     "mean_revenue": 512.702002
+    }
+   ],
+   "total_rows": 3
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

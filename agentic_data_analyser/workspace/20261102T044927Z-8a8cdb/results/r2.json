@@ -1,0 +1,52 @@
+{
+ "result_id": "r2",
+ "tool": "create_chart",
+ "args": {
+  "dataset": "df",
+  "chart_type": "bar",
+  "x": "region",
+  "y": "revenue"
+ },
+ "seconds": 0.0228,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Created a bar chart: sum_revenue by region (4 bars; first North = 460,573.48).",
+  "data": {
+   "chart_type": "bar",
+   "x": "region",
+   "y": "revenue",
+   "color": null,
+   "n_points": 4,
+   "note": null,
+   "dataset": "df"
+  },
+  "table": {
+   "columns": [
+    "region",
+    "sum_revenue"
+   ],
+   "rows": [
+    {
+     "region": "East",
+     "sum_revenue": 441938.93
+    },
+    {
+     "region": "North",
+     "sum_revenue": 460573.48
+    },
+    {
+     "region": "South",
+     "sum_revenue": 399501.39
+    },
+    {
+     "region": "West",
+     "sum_revenue": 372009.32
+    }
+   ],
+   "total_rows": 4
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

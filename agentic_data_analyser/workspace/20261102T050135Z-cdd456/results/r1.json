@@ -1,0 +1,61 @@
+{
+ "result_id": "r1",
+ "tool": "describe_statistics",
+ "args": {
+  "columns": [
+   "unit_price"
+  ]
+ },
+ "seconds": 0.005,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "Statistics for 1 numeric column(s) over 3,169 rows of 'df'.",
+  "data": {
+   "unit_price": {
+    "count": 3169,
+    "missing": 0,
+    "mean": 182.221429,
+    "std": 239.793075,
+    "min": 8.11,
+    "p25": 19.46,
+    "median": 86.51,
+    "p75": 245.03,
+    "max": 934.75,
+    "sum": 577459.71
+   }
+  },
+  "table": {
+   "columns": [
+    "column",
+    "count",
+    "missing",
+    "mean",
+    "std",
+    "min",
+    "p25",
+    "median",
+    "p75",
+    "max",
+    "sum"
+   ],
+   "rows": [
+    {
+     "column": "unit_price",
+     "count": 3169,
+     "missing": 0,
+     "mean": 182.221429,
+     "std": 239.793075,
+     "min": 8.11,
+     "p25": 19.46,
+     "median": 86.51,
+     "p75": 245.03,
+     "max": 934.75,
+     "sum": 577459.71
+    }
+   ],
+   "total_rows": 1
+  }
+ },
+ "notes": []
+}

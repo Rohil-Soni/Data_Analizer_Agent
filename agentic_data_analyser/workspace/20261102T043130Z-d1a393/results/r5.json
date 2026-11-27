@@ -1,0 +1,93 @@
+{
+ "result_id": "r5",
+ "tool": "compare_periods",
+ "args": {
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "period_a": "2025Q2",
+  "period_b": "2025Q3",
+  "metric": {
+   "column": "revenue",
+   "function": "sum"
+  },
+  "by": [
+   "region"
+  ]
+ },
+ "seconds": 0.0092,
+ "payload": {
+  "result_id": "r5",
+  "ok": true,
+  "summary": "sum_revenue fell from 469,167.62 (2025Q2) to 380,892.11 (2025Q3), change -88,275.51 (-18.8%). Broken down by region. Saved as 'df_5'.",
+  "output_dataset": "df_5",
+  "data": {
+   "metric": "sum_revenue",
+   "period_a": "2025Q2",
+   "period_b": "2025Q3",
+   "total_a": 469167.62,
+   "total_b": 380892.11,
+   "total_change": -88275.51,
+   "total_pct_change": -18.815346,
+   "top_drivers": [
+    {
+     "region": "West",
+     "change": -51606.52
+    },
+    {
+     "region": "North",
+     "change": -47588.34
+    },
+    {
+     "region": "South",
+     "change": -12171.03
+    }
+   ]
+  },
+  "table": {
+   "columns": [
+    "region",
+    "2025Q2",
+    "2025Q3",
+    "change",
+    "pct_change",
+    "share_of_total_change_pct"
+   ],
+   "rows": [
+    {
+     "region": "West",
+     "2025Q2": 117801.28,
+     "2025Q3": 66194.76,
+     "change": -51606.52,
+     "pct_change": -43.808115,
+     "share_of_total_change_pct": 58.460744
+    },
+    {
+     "region": "North",
+     "2025Q2": 140235.23,
+     "2025Q3": 92646.89,
+     "change": -47588.34,
+     "pct_change": -33.934654,
+     "share_of_total_change_pct": 53.908881
+    },
+    {
+     "region": "South",
+     "2025Q2": 112235.7,
+     "2025Q3": 100064.67,
+     "change": -12171.03,
+     "pct_change": -10.84417,
+     "share_of_total_change_pct": 13.78755
+    },
+    {
+     "region": "East",
+     "2025Q2": 98895.41,
+     "2025Q3": 121985.79,
+     "change": 23090.38,
+     "pct_change": 23.348283,
+     "share_of_total_change_pct": -26.157175
+    }
+   ],
+   "total_rows": 4
+  }
+ },
+ "notes": []
+}

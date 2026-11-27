@@ -1,0 +1,215 @@
+{
+ "result_id": "r2",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "product_category"
+  ],
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   },
+   {
+    "column": "units",
+    "function": "sum"
+   },
+   {
+    "column": "unit_price",
+    "function": "mean"
+   },
+   {
+    "column": "discount",
+    "function": "mean"
+   }
+  ]
+ },
+ "seconds": 0.0067,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Computed sum_revenue, sum_units, mean_unit_price, mean_discount by order_date_quarter, product_category over 3,169 rows \u2192 20 row(s). Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "total_sum_revenue": 1674023.12,
+   "total_sum_units": 10133.0
+  },
+  "table": {
+   "columns": [
+    "order_date_quarter",
+    "product_category",
+    "sum_revenue",
+    "sum_units",
+    "mean_unit_price",
+    "mean_discount"
+   ],
+   "rows": [
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Clothing",
+     "sum_revenue": 28205.75,
+     "sum_units": 490,
+     "mean_unit_price": 60.872105,
+     "mean_discount": 0.053401
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Electronics",
+     "sum_revenue": 291253.77,
+     "sum_units": 680,
+     "mean_unit_price": 457.19792,
+     "mean_discount": 0.050893
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Furniture",
+     "sum_revenue": 69411.06,
+     "sum_units": 326,
+     "mean_unit_price": 223.080192,
+     "mean_discount": 0.051942
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Groceries",
+     "sum_revenue": 7568.63,
+     "sum_units": 625,
+     "mean_unit_price": 12.596225,
+     "mean_discount": 0.046482
+    },
+    {
+     "order_date_quarter": "2025Q1",
+     "product_category": "Toys",
+     "sum_revenue": 7640.22,
+     "sum_units": 208,
+     "mean_unit_price": 39.688806,
+     "mean_discount": 0.05625
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Clothing",
+     "sum_revenue": 29605.74,
+     "sum_units": 471,
+     "mean_unit_price": 67.087025,
+     "mean_discount": 0.053571
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Electronics",
+     "sum_revenue": 333164.93,
+     "sum_units": 753,
+     "mean_unit_price": 463.807661,
+     "mean_discount": 0.044239
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Furniture",
+     "sum_revenue": 85521.68,
+     "sum_units": 371,
+     "mean_unit_price": 239.434016,
+     "mean_discount": 0.047177
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Groceries",
+     "sum_revenue": 10801.5,
+     "sum_units": 942,
+     "mean_unit_price": 13.147639,
+     "mean_discount": 0.061737
+    },
+    {
+     "order_date_quarter": "2025Q2",
+     "product_category": "Toys",
+     "sum_revenue": 10073.77,
+     "sum_units": 257,
+     "mean_unit_price": 40.964471,
+     "mean_discount": 0.051786
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Clothing",
+     "sum_revenue": 30492.17,
+     "sum_units": 484,
+     "mean_unit_price": 65.886646,
+     "mean_discount": 0.044688
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Electronics",
+     "sum_revenue": 238746.57,
+     "sum_units": 542,
+     "mean_unit_price": 461.387235,
+     "mean_discount": 0.051205
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Furniture",
+     "sum_revenue": 94956.26,
+     "sum_units": 447,
+     "mean_unit_price": 222.992752,
+     "mean_discount": 0.046259
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Groceries",
+     "sum_revenue": 7473.9,
+     "sum_units": 642,
+     "mean_unit_price": 12.18663,
+     "mean_discount": 0.052
+    },
+    {
+     "order_date_quarter": "2025Q3",
+     "product_category": "Toys",
+     "sum_revenue": 9223.21,
+     "sum_units": 235,
+     "mean_unit_price": 41.121951,
+     "mean_discount": 0.053704
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Clothing",
+     "sum_revenue": 29985.64,
+     "sum_units": 509,
+     "mean_unit_price": 63.319643,
+     "mean_discount": 0.059756
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Electronics",
+     "sum_revenue": 289543.11,
+     "sum_units": 683,
+     "mean_unit_price": 441.776079,
+     "mean_discount": 0.046364
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Furniture",
+     "sum_revenue": 80694.42,
+     "sum_units": 374,
+     "mean_unit_price": 224.383876,
+     "mean_discount": 0.034884
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Groceries",
+     "sum_revenue": 10790.79,
+     "sum_units": 840,
+     "mean_unit_price": 13.330179,
+     "mean_discount": 0.049095
+    },
+    {
+     "order_date_quarter": "2025Q4",
+     "product_category": "Toys",
+     "sum_revenue": 8870.0,
+     "sum_units": 254,
+     "mean_unit_price": 36.363295,
+     "mean_discount": 0.053977
+    }
+   ],
+   "total_rows": 20
+  }
+ },
+ "notes": []
+}

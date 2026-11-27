@@ -1,0 +1,62 @@
+{
+ "result_id": "r3",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "bar",
+  "dataset": "df_2",
+  "x": "discount",
+  "y": "mean_revenue",
+  "title": "Mean Revenue by Discount Level",
+  "sort": "asc"
+ },
+ "seconds": 0.0263,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Created a bar chart: mean_revenue by discount (5 bars; first 0.2 = 333.45).",
+  "data": {
+   "chart_type": "bar",
+   "x": "discount",
+   "y": "mean_revenue",
+   "color": null,
+   "n_points": 6,
+   "note": null,
+   "dataset": "df_2"
+  },
+  "table": {
+   "columns": [
+    "discount",
+    "mean_revenue"
+   ],
+   "rows": [
+    {
+     "discount": "0.2",
+     "mean_revenue": 333.45
+    },
+    {
+     "discount": "0.15",
+     "mean_revenue": 474.855152
+    },
+    {
+     "discount": "0.1",
+     "mean_revenue": 518.536168
+    },
+    {
+     "discount": "0.05",
+     "mean_revenue": 499.214784
+    },
+    {
+     "discount": "0.0",
+     "mean_revenue": 578.787571
+    },
+    {
+     "discount": null,
+     "mean_revenue": 357.06254
+    }
+   ],
+   "total_rows": 6
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

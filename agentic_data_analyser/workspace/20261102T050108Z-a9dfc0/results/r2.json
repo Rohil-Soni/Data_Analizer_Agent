@@ -1,0 +1,67 @@
+{
+ "result_id": "r2",
+ "tool": "compare_groups",
+ "args": {
+  "dataset": "df",
+  "metric_column": "revenue",
+  "group_column": "customer_segment"
+ },
+ "seconds": 0.0082,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Mean revenue by customer_segment: highest Consumer 539.01 (n=1089), lowest Corporate 512.70 (n=1049). one-way ANOVA p = 0.7324; eta\u00b2 0.000 (negligible). Significant at 5%: no. Saved as 'df_2'.",
+  "output_dataset": "df_2",
+  "data": {
+   "metric": "revenue",
+   "group_column": "customer_segment",
+   "groups": 3,
+   "test": "one-way ANOVA",
+   "statistic": 0.311416,
+   "p_value": 0.732431,
+   "kruskal_h": 0.513639,
+   "kruskal_p": 0.773508,
+   "effect_size_eta_squared": 0.000197,
+   "effect_size_label": "negligible",
+   "significant_at_5pct": "no"
+  },
+  "table": {
+   "columns": [
+    "customer_segment",
+    "n",
+    "mean",
+    "median",
+    "std",
+    "sum"
+   ],
+   "rows": [
+    {
+     "customer_segment": "Consumer",
+     "n": 1089,
+     "mean": 539.01315,
+     "median": 196.67,
+     "std": 815.740127,
+     "sum": 586985.32
+    },
+    {
+     "customer_segment": "Small Business",
+     "n": 1031,
+     "mean": 532.699709,
+     "median": 189.57,
+     "std": 801.06916,
+     "sum": 549213.4
+    },
+    {
+     "customer_segment": "Corporate",
+     "n": 1049,
+     "mean": 512.702002,
+     "median": 191.97,
+     "std": 787.015863,
+     "sum": 537824.4
+    }
+   ],
+   "total_rows": 3
+  }
+ },
+ "notes": []
+}

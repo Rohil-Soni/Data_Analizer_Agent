@@ -1,0 +1,63 @@
+{
+ "result_id": "r3",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "region"
+  ],
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   },
+   {
+    "column": "order_id",
+    "function": "count"
+   }
+  ],
+  "sort_by": "sum_revenue"
+ },
+ "seconds": 0.0056,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Computed sum_revenue, count_order_id by region over 3,169 rows \u2192 4 row(s). Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "total_sum_revenue": 1674023.12,
+   "total_count_order_id": 3169.0
+  },
+  "table": {
+   "columns": [
+    "region",
+    "sum_revenue",
+    "count_order_id"
+   ],
+   "rows": [
+    {
+     "region": "North",
+     "sum_revenue": 460573.48,
+     "count_order_id": 818
+    },
+    {
+     "region": "East",
+     "sum_revenue": 441938.93,
+     "count_order_id": 836
+    },
+    {
+     "region": "South",
+     "sum_revenue": 399501.39,
+     "count_order_id": 765
+    },
+    {
+     "region": "West",
+     "sum_revenue": 372009.32,
+     "count_order_id": 750
+    }
+   ],
+   "total_rows": 4
+  }
+ },
+ "notes": []
+}

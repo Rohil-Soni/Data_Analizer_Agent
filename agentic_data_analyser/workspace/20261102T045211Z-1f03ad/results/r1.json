@@ -1,0 +1,118 @@
+{
+ "result_id": "r1",
+ "tool": "trend_analysis",
+ "args": {
+  "dataset": "df",
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "metric": {
+   "column": "revenue",
+   "function": "sum"
+  }
+ },
+ "seconds": 0.0185,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "Trend of sum_revenue per quarter. overall: no clear trend (slope -4,086.19 per quarter, R\u00b2 0.02); peak 2025Q2, trough 2025Q3; anomalous periods: none. Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "metric": "sum_revenue",
+   "time_grain": "quarter",
+   "series": {
+    "overall": {
+     "n_periods": 4,
+     "direction": "no clear trend",
+     "anomalies": [],
+     "peak": {
+      "period": "2025Q2",
+      "value": 469167.62
+     },
+     "trough": {
+      "period": "2025Q3",
+      "value": 380892.11
+     },
+     "first": {
+      "period": "2025Q1",
+      "value": 404079.43
+     },
+     "last": {
+      "period": "2025Q4",
+      "value": 419883.96
+     },
+     "change_first_to_last_pct": 3.911243,
+     "slope": -4086.192,
+     "intercept": 424635.068,
+     "r2": 0.019918,
+     "p_value": 0.858869,
+     "below_trend_periods": [
+      "2025Q1",
+      "2025Q3"
+     ]
+    }
+   },
+   "incomplete_last_period": null
+  },
+  "table": {
+   "columns": [
+    "period",
+    "sum_revenue",
+    "pct_vs_prev",
+    "rolling_mean",
+    "trend",
+    "residual",
+    "vs_trend",
+    "robust_z",
+    "anomaly"
+   ],
+   "rows": [
+    {
+     "period": "2025Q1",
+     "sum_revenue": 404079.43,
+     "pct_vs_prev": null,
+     "rolling_mean": 404079.43,
+     "trend": 424635.068,
+     "residual": -20555.638,
+     "vs_trend": "below",
+     "robust_z": -0.439402,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q2",
+     "sum_revenue": 469167.62,
+     "pct_vs_prev": 16.107771,
+     "rolling_mean": 436623.525,
+     "trend": 420548.876,
+     "residual": 48618.744,
+     "vs_trend": "above",
+     "robust_z": 1.726812,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q3",
+     "sum_revenue": 380892.11,
+     "pct_vs_prev": -18.815346,
+     "rolling_mean": 418046.386667,
+     "trend": 416462.684,
+     "residual": -35570.574,
+     "vs_trend": "below",
+     "robust_z": -0.909598,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q4",
+     "sum_revenue": 419883.96,
+     "pct_vs_prev": 10.23698,
+     "rolling_mean": 423314.563333,
+     "trend": 412376.492,
+     "residual": 7507.468,
+     "vs_trend": "above",
+     "robust_z": 0.439402,
+     "anomaly": false
+    }
+   ],
+   "total_rows": 4
+  }
+ },
+ "notes": []
+}

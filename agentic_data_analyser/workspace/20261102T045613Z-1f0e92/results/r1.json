@@ -1,0 +1,52 @@
+{
+ "result_id": "r1",
+ "tool": "column_values",
+ "args": {
+  "column": "region"
+ },
+ "seconds": 0.0037,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "'region' has 4 distinct value(s); 4: East (836), North (818), South (765), West (750)",
+  "data": {
+   "column": "region",
+   "kind": "text",
+   "distinct": 4,
+   "missing": 0,
+   "matches": 4,
+   "values": [
+    "East",
+    "North",
+    "South",
+    "West"
+   ]
+  },
+  "table": {
+   "columns": [
+    "value",
+    "count"
+   ],
+   "rows": [
+    {
+     "value": "East",
+     "count": 836
+    },
+    {
+     "value": "North",
+     "count": 818
+    },
+    {
+     "value": "South",
+     "count": 765
+    },
+    {
+     "value": "West",
+     "count": 750
+    }
+   ],
+   "total_rows": 4
+  }
+ },
+ "notes": []
+}

@@ -1,0 +1,611 @@
+{
+ "result_id": "r4",
+ "tool": "trend_analysis",
+ "args": {
+  "dataset": "df",
+  "time_column": "order_date",
+  "metric": {
+   "column": "revenue",
+   "function": "sum"
+  },
+  "time_grain": "month",
+  "by": "customer_segment"
+ },
+ "seconds": 0.0165,
+ "payload": {
+  "result_id": "r4",
+  "ok": true,
+  "summary": "Trend of sum_revenue per month. Consumer: no clear trend (slope -506.71 per month, R\u00b2 0.02); peak 2025-05, trough 2025-09; anomalous periods: none | Small Business: no clear trend (slope +770.02 per month, R\u00b2 0.06); peak 2025-01, trough 2025-02; anomalous periods: 2025-01 (above trend), 2025-02 (below trend), 2025-06 (above trend) | Corporate: no clear trend (slope -933.26 per month, R\u00b2 0.13); peak 2025-04, trough 2025-10; anomalous periods: 2025-04 (above trend). Saved as 'df_4'.",
+  "output_dataset": "df_4",
+  "data": {
+   "metric": "sum_revenue",
+   "time_grain": "month",
+   "series": {
+    "Consumer": {
+     "n_periods": 12,
+     "direction": "no clear trend",
+     "anomalies": [],
+     "peak": {
+      "period": "2025-05",
+      "value": 62977.95
+     },
+     "trough": {
+      "period": "2025-09",
+      "value": 24072.29
+     },
+     "first": {
+      "period": "2025-01",
+      "value": 61276.41
+     },
+     "last": {
+      "period": "2025-12",
+      "value": 47883.38
+     },
+     "change_first_to_last_pct": -21.856747,
+     "slope": -506.708252,
+     "intercept": 51702.338718,
+     "r2": 0.024076,
+     "p_value": 0.630144,
+     "below_trend_periods": [
+      "2025-02",
+      "2025-04",
+      "2025-06",
+      "2025-08",
+      "2025-09"
+     ]
+    },
+    "Small Business": {
+     "n_periods": 12,
+     "direction": "no clear trend",
+     "anomalies": [
+      {
+       "period": "2025-01",
+       "value": 61644.74,
+       "expected": 41532.647179,
+       "robust_z": 4.233465,
+       "position": "above"
+      },
+      {
+       "period": "2025-02",
+       "value": 20253.1,
+       "expected": 42302.671935,
+       "robust_z": -3.549167,
+       "position": "below"
+      },
+      {
+       "period": "2025-06",
+       "value": 59224.45,
+       "expected": 45382.770956,
+       "robust_z": 3.076007,
+       "position": "above"
+      }
+     ],
+     "peak": {
+      "period": "2025-01",
+      "value": 61644.74
+     },
+     "trough": {
+      "period": "2025-02",
+      "value": 20253.1
+     },
+     "first": {
+      "period": "2025-01",
+      "value": 61644.74
+     },
+     "last": {
+      "period": "2025-12",
+      "value": 44470.41
+     },
+     "change_first_to_last_pct": -27.860171,
+     "slope": 770.024755,
+     "intercept": 41532.647179,
+     "r2": 0.063377,
+     "p_value": 0.42992,
+     "below_trend_periods": [
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-07",
+      "2025-11",
+      "2025-12"
+     ]
+    },
+    "Corporate": {
+     "n_periods": 12,
+     "direction": "no clear trend",
+     "anomalies": [
+      {
+       "period": "2025-04",
+       "value": 69383.44,
+       "expected": 47151.838287,
+       "robust_z": 3.178453,
+       "position": "above"
+      }
+     ],
+     "peak": {
+      "period": "2025-04",
+      "value": 69383.44
+     },
+     "trough": {
+      "period": "2025-10",
+      "value": 35388.94
+     },
+     "first": {
+      "period": "2025-01",
+      "value": 44300.28
+     },
+     "last": {
+      "period": "2025-12",
+      "value": 45719.88
+     },
+     "change_first_to_last_pct": 3.204494,
+     "slope": -933.255315,
+     "intercept": 49951.604231,
+     "r2": 0.128571,
+     "p_value": 0.252398,
+     "below_trend_periods": [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-07",
+      "2025-08",
+      "2025-10",
+      "2025-11"
+     ]
+    }
+   },
+   "incomplete_last_period": null
+  },
+  "table": {
+   "columns": [
+    "period",
+    "customer_segment",
+    "sum_revenue",
+    "pct_vs_prev",
+    "rolling_mean",
+    "trend",
+    "residual",
+    "vs_trend",
+    "robust_z",
+    "anomaly"
+   ],
+   "rows": [
+    {
+     "period": "2025-01",
+     "customer_segment": "Consumer",
+     "sum_revenue": 61276.41,
+     "pct_vs_prev": null,
+     "rolling_mean": 61276.41,
+     "trend": 51702.338718,
+     "residual": 9574.071282,
+     "vs_trend": "above",
+     "robust_z": 0.809198,
+     "anomaly": false
+    },
+    {
+     "period": "2025-02",
+     "customer_segment": "Consumer",
+     "sum_revenue": 34045.26,
+     "pct_vs_prev": -44.439859,
+     "rolling_mean": 47660.835,
+     "trend": 51195.630466,
+     "residual": -17150.370466,
+     "vs_trend": "below",
+     "robust_z": -1.777549,
+     "anomaly": false
+    },
+    {
+     "period": "2025-03",
+     "customer_segment": "Consumer",
+     "sum_revenue": 57479.78,
+     "pct_vs_prev": 68.833429,
+     "rolling_mean": 50933.816667,
+     "trend": 50688.922214,
+     "residual": 6790.857786,
+     "vs_trend": "above",
+     "robust_z": 0.539802,
+     "anomaly": false
+    },
+    {
+     "period": "2025-04",
+     "customer_segment": "Consumer",
+     "sum_revenue": 48547.26,
+     "pct_vs_prev": -15.540282,
+     "rolling_mean": 46690.766667,
+     "trend": 50182.213963,
+     "residual": -1634.953963,
+     "vs_trend": "below",
+     "robust_z": -0.275761,
+     "anomaly": false
+    },
+    {
+     "period": "2025-05",
+     "customer_segment": "Consumer",
+     "sum_revenue": 62977.95,
+     "pct_vs_prev": 29.725035,
+     "rolling_mean": 56334.996667,
+     "trend": 49675.505711,
+     "residual": 13302.444289,
+     "vs_trend": "above",
+     "robust_z": 1.17008,
+     "anomaly": false
+    },
+    {
+     "period": "2025-06",
+     "customer_segment": "Consumer",
+     "sum_revenue": 48898.24,
+     "pct_vs_prev": -22.356571,
+     "rolling_mean": 53474.483333,
+     "trend": 49168.797459,
+     "residual": -270.557459,
+     "vs_trend": "below",
+     "robust_z": -0.143696,
+     "anomaly": false
+    },
+    {
+     "period": "2025-07",
+     "customer_segment": "Consumer",
+     "sum_revenue": 50658.76,
+     "pct_vs_prev": 3.600375,
+     "rolling_mean": 54178.316667,
+     "trend": 48662.089207,
+     "residual": 1996.670793,
+     "vs_trend": "above",
+     "robust_z": 0.075756,
+     "anomaly": false
+    },
+    {
+     "period": "2025-08",
+     "customer_segment": "Consumer",
+     "sum_revenue": 40660.81,
+     "pct_vs_prev": -19.735876,
+     "rolling_mean": 46739.27,
+     "trend": 48155.380956,
+     "residual": -7494.570956,
+     "vs_trend": "below",
+     "robust_z": -0.842932,
+     "anomaly": false
+    },
+    {
+     "period": "2025-09",
+     "customer_segment": "Consumer",
+     "sum_revenue": 24072.29,
+     "pct_vs_prev": -40.797318,
+     "rolling_mean": 38463.953333,
+     "trend": 47648.672704,
+     "residual": -23576.382704,
+     "vs_trend": "below",
+     "robust_z": -2.399544,
+     "anomaly": false
+    },
+    {
+     "period": "2025-10",
+     "customer_segment": "Consumer",
+     "sum_revenue": 47815.15,
+     "pct_vs_prev": 98.631497,
+     "rolling_mean": 37516.083333,
+     "trend": 47141.964452,
+     "residual": 673.185548,
+     "vs_trend": "above",
+     "robust_z": -0.052348,
+     "anomaly": false
+    },
+    {
+     "period": "2025-11",
+     "customer_segment": "Consumer",
+     "sum_revenue": 62670.03,
+     "pct_vs_prev": 31.067308,
+     "rolling_mean": 44852.49,
+     "trend": 46635.2562,
+     "residual": 16034.7738,
+     "vs_trend": "above",
+     "robust_z": 1.434551,
+     "anomaly": false
+    },
+    {
+     "period": "2025-12",
+     "customer_segment": "Consumer",
+     "sum_revenue": 47883.38,
+     "pct_vs_prev": -23.594452,
+     "rolling_mean": 52789.52,
+     "trend": 46128.547949,
+     "residual": 1754.832051,
+     "vs_trend": "above",
+     "robust_z": 0.052348,
+     "anomaly": false
+    },
+    {
+     "period": "2025-01",
+     "customer_segment": "Small Business",
+     "sum_revenue": 61644.74,
+     "pct_vs_prev": null,
+     "rolling_mean": 61644.74,
+     "trend": 41532.647179,
+     "residual": 20112.092821,
+     "vs_trend": "above",
+     "robust_z": 4.233465,
+     "anomaly": true
+    },
+    {
+     "period": "2025-02",
+     "customer_segment": "Small Business",
+     "sum_revenue": 20253.1,
+     "pct_vs_prev": -67.145453,
+     "rolling_mean": 40948.92,
+     "trend": 42302.671935,
+     "residual": -22049.571935,
+     "vs_trend": "below",
+     "robust_z": -3.549167,
+     "anomaly": true
+    },
+    {
+     "period": "2025-03",
+     "customer_segment": "Small Business",
+     "sum_revenue": 38947.2,
+     "pct_vs_prev": 92.302413,
+     "rolling_mean": 40281.68,
+     "trend": 43072.69669,
+     "residual": -4125.49669,
+     "vs_trend": "below",
+     "robust_z": -0.240558,
+     "anomaly": false
+    },
+    {
+     "period": "2025-04",
+     "customer_segment": "Small Business",
+     "sum_revenue": 40698.8,
+     "pct_vs_prev": 4.497371,
+     "rolling_mean": 33299.7,
+     "trend": 43842.721445,
+     "residual": -3143.921445,
+     "vs_trend": "below",
+     "robust_z": -0.059369,
+     "anomaly": false
+    },
+    {
+     "period": "2025-05",
+     "customer_segment": "Small Business",
+     "sum_revenue": 39719.55,
+     "pct_vs_prev": -2.406091,
+     "rolling_mean": 39788.516667,
+     "trend": 44612.7462,
+     "residual": -4893.1962,
+     "vs_trend": "below",
+     "robust_z": -0.382268,
+     "anomaly": false
+    },
+    {
+     "period": "2025-06",
+     "customer_segment": "Small Business",
+     "sum_revenue": 59224.45,
+     "pct_vs_prev": 49.106548,
+     "rolling_mean": 46547.6,
+     "trend": 45382.770956,
+     "residual": 13841.679044,
+     "vs_trend": "above",
+     "robust_z": 3.076007,
+     "anomaly": true
+    },
+    {
+     "period": "2025-07",
+     "customer_segment": "Small Business",
+     "sum_revenue": 42105.56,
+     "pct_vs_prev": -28.905106,
+     "rolling_mean": 47016.52,
+     "trend": 46152.795711,
+     "residual": -4047.235711,
+     "vs_trend": "below",
+     "robust_z": -0.226112,
+     "anomaly": false
+    },
+    {
+     "period": "2025-08",
+     "customer_segment": "Small Business",
+     "sum_revenue": 48698.39,
+     "pct_vs_prev": 15.657861,
+     "rolling_mean": 50009.466667,
+     "trend": 46922.820466,
+     "residual": 1775.569534,
+     "vs_trend": "above",
+     "robust_z": 0.848721,
+     "anomaly": false
+    },
+    {
+     "period": "2025-09",
+     "customer_segment": "Small Business",
+     "sum_revenue": 54946.73,
+     "pct_vs_prev": 12.830691,
+     "rolling_mean": 48583.56,
+     "trend": 47692.845221,
+     "residual": 7253.884779,
+     "vs_trend": "above",
+     "robust_z": 1.859965,
+     "anomaly": false
+    },
+    {
+     "period": "2025-10",
+     "customer_segment": "Small Business",
+     "sum_revenue": 51772.25,
+     "pct_vs_prev": -5.777377,
+     "rolling_mean": 51805.79,
+     "trend": 48462.869977,
+     "residual": 3309.380023,
+     "vs_trend": "above",
+     "robust_z": 1.131848,
+     "anomaly": false
+    },
+    {
+     "period": "2025-11",
+     "customer_segment": "Small Business",
+     "sum_revenue": 46732.22,
+     "pct_vs_prev": -9.735003,
+     "rolling_mean": 51150.4,
+     "trend": 49232.894732,
+     "residual": -2500.674732,
+     "vs_trend": "below",
+     "robust_z": 0.059369,
+     "anomaly": false
+    },
+    {
+     "period": "2025-12",
+     "customer_segment": "Small Business",
+     "sum_revenue": 44470.41,
+     "pct_vs_prev": -4.839937,
+     "rolling_mean": 47658.293333,
+     "trend": 50002.919487,
+     "residual": -5532.509487,
+     "vs_trend": "below",
+     "robust_z": -0.500279,
+     "anomaly": false
+    },
+    {
+     "period": "2025-01",
+     "customer_segment": "Corporate",
+     "sum_revenue": 44300.28,
+     "pct_vs_prev": null,
+     "rolling_mean": 44300.28,
+     "trend": 49951.604231,
+     "residual": -5651.324231,
+     "vs_trend": "below",
+     "robust_z": -0.458021,
+     "anomaly": false
+    },
+    {
+     "period": "2025-02",
+     "customer_segment": "Corporate",
+     "sum_revenue": 47926.87,
+     "pct_vs_prev": 8.186382,
+     "rolling_mean": 46113.575,
+     "trend": 49018.348916,
+     "residual": -1091.478916,
+     "vs_trend": "below",
+     "robust_z": 0.136671,
+     "anomaly": false
+    },
+    {
+     "period": "2025-03",
+     "customer_segment": "Corporate",
+     "sum_revenue": 38205.79,
+     "pct_vs_prev": -20.283152,
+     "rolling_mean": 43477.646667,
+     "trend": 48085.093601,
+     "residual": -9879.303601,
+     "vs_trend": "below",
+     "robust_z": -1.009431,
+     "anomaly": false
+    },
+    {
+     "period": "2025-04",
+     "customer_segment": "Corporate",
+     "sum_revenue": 69383.44,
+     "pct_vs_prev": 81.604516,
+     "rolling_mean": 51838.7,
+     "trend": 47151.838287,
+     "residual": 22231.601713,
+     "vs_trend": "above",
+     "robust_z": 3.178453,
+     "anomaly": true
+    },
+    {
+     "period": "2025-05",
+     "customer_segment": "Corporate",
+     "sum_revenue": 49643.04,
+     "pct_vs_prev": -28.451169,
+     "rolling_mean": 52410.756667,
+     "trend": 46218.582972,
+     "residual": 3424.457028,
+     "vs_trend": "above",
+     "robust_z": 0.725637,
+     "anomaly": false
+    },
+    {
+     "period": "2025-06",
+     "customer_segment": "Corporate",
+     "sum_revenue": 50074.89,
+     "pct_vs_prev": 0.86991,
+     "rolling_mean": 56367.123333,
+     "trend": 45285.327657,
+     "residual": 4789.562343,
+     "vs_trend": "above",
+     "robust_z": 0.903673,
+     "anomaly": false
+    },
+    {
+     "period": "2025-07",
+     "customer_segment": "Corporate",
+     "sum_revenue": 35965.65,
+     "pct_vs_prev": -28.176278,
+     "rolling_mean": 45227.86,
+     "trend": 44352.072343,
+     "residual": -8386.422343,
+     "vs_trend": "below",
+     "robust_z": -0.814731,
+     "anomaly": false
+    },
+    {
+     "period": "2025-08",
+     "customer_segment": "Corporate",
+     "sum_revenue": 38658.09,
+     "pct_vs_prev": 7.486143,
+     "rolling_mean": 41566.21,
+     "trend": 43418.817028,
+     "residual": -4760.727028,
+     "vs_trend": "below",
+     "robust_z": -0.34187,
+     "anomaly": false
+    },
+    {
+     "period": "2025-09",
+     "customer_segment": "Corporate",
+     "sum_revenue": 45125.83,
+     "pct_vs_prev": 16.730625,
+     "rolling_mean": 39916.523333,
+     "trend": 42485.561713,
+     "residual": 2640.268287,
+     "vs_trend": "above",
+     "robust_z": 0.623363,
+     "anomaly": false
+    },
+    {
+     "period": "2025-10",
+     "customer_segment": "Corporate",
+     "sum_revenue": 35388.94,
+     "pct_vs_prev": -21.577199,
+     "rolling_mean": 39724.286667,
+     "trend": 41552.306399,
+     "residual": -6163.366399,
+     "vs_trend": "below",
+     "robust_z": -0.524801,
+     "anomaly": false
+    },
+    {
+     "period": "2025-11",
+     "customer_segment": "Corporate",
+     "sum_revenue": 37431.7,
+     "pct_vs_prev": 5.772312,
+     "rolling_mean": 39315.49,
+     "trend": 40619.051084,
+     "residual": -3187.351084,
+     "vs_trend": "below",
+     "robust_z": -0.136671,
+     "anomaly": false
+    },
+    {
+     "period": "2025-12",
+     "customer_segment": "Corporate",
+     "sum_revenue": 45719.88,
+     "pct_vs_prev": 22.142142,
+     "rolling_mean": 39513.506667,
+     "trend": 39685.795769,
+     "residual": 6034.084231,
+     "vs_trend": "above",
+     "robust_z": 1.065983,
+     "anomaly": false
+    }
+   ],
+   "total_rows": 36
+  }
+ },
+ "notes": []
+}

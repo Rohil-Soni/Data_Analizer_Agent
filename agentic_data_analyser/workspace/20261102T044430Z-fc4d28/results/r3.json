@@ -1,0 +1,4037 @@
+{
+ "result_id": "r3",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "scatter",
+  "dataset": "df",
+  "x": "unit_price",
+  "y": "revenue",
+  "title": "Unit Price vs Revenue"
+ },
+ "seconds": 0.024,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Created a scatter chart: revenue vs unit_price (3,169 points).",
+  "data": {
+   "chart_type": "scatter",
+   "x": "unit_price",
+   "y": "revenue",
+   "color": null,
+   "n_points": 3169,
+   "note": null,
+   "dataset": "df"
+  },
+  "table": {
+   "columns": [
+    "unit_price",
+    "revenue"
+   ],
+   "rows": [
+    {
+     "unit_price": 164.3,
+     "revenue": 780.42
+    },
+    {
+     "unit_price": 12.94,
+     "revenue": 51.76
+    },
+    {
+     "unit_price": 98.48,
+     "revenue": 393.92
+    },
+    {
+     "unit_price": 318.88,
+     "revenue": 956.64
+    },
+    {
+     "unit_price": 127.98,
+     "revenue": 511.92
+    },
+    {
+     "unit_price": 8.62,
+     "revenue": 17.24
+    },
+    {
+     "unit_price": 878.02,
+     "revenue": 2370.65
+    },
+    {
+     "unit_price": 20.3,
+     "revenue": 60.9
+    },
+    {
+     "unit_price": 75.8,
+     "revenue": 75.8
+    },
+    {
+     "unit_price": 608.66,
+     "revenue": 3043.3
+    },
+    {
+     "unit_price": 640.08,
+     "revenue": 576.07
+    },
+    {
+     "unit_price": 11.2,
+     "revenue": 22.4
+    },
+    {
+     "unit_price": 12.0,
+     "revenue": 57.0
+    },
+    {
+     "unit_price": 52.42,
+     "revenue": 188.71
+    },
+    {
+     "unit_price": 11.03,
+     "revenue": 33.09
+    },
+    {
+     "unit_price": 579.92,
+     "revenue": 1565.78
+    },
+    {
+     "unit_price": 12.2,
+     "revenue": 12.2
+    },
+    {
+     "unit_price": 173.88,
+     "revenue": 695.52
+    },
+    {
+     "unit_price": 96.54,
+     "revenue": 275.14
+    },
+    {
+     "unit_price": 95.39,
+     "revenue": 476.95
+    },
+    {
+     "unit_price": 9.1,
+     "revenue": 17.29
+    },
+    {
+     "unit_price": 126.45,
+     "revenue": 214.96
+    },
+    {
+     "unit_price": 828.06,
+     "revenue": 1490.51
+    },
+    {
+     "unit_price": 150.45,
+     "revenue": 639.41
+    },
+    {
+     "unit_price": 933.7,
+     "revenue": 840.33
+    },
+    {
+     "unit_price": 8.67,
+     "revenue": 8.24
+    },
+    {
+     "unit_price": 171.45,
+     "revenue": 171.45
+    },
+    {
+     "unit_price": 8.36,
+     "revenue": 41.8
+    },
+    {
+     "unit_price": 120.15,
+     "revenue": 570.71
+    },
+    {
+     "unit_price": 272.43,
+     "revenue": 1362.15
+    },
+    {
+     "unit_price": 39.91,
+     "revenue": 95.78
+    },
+    {
+     "unit_price": 262.87,
+     "revenue": 262.87
+    },
+    {
+     "unit_price": 631.91,
+     "revenue": 568.72
+    },
+    {
+     "unit_price": 69.14,
+     "revenue": 124.45
+    },
+    {
+     "unit_price": 8.22,
+     "revenue": 24.66
+    },
+    {
+     "unit_price": 19.52,
+     "revenue": 58.56
+    },
+    {
+     "unit_price": 774.42,
+     "revenue": 774.42
+    },
+    {
+     "unit_price": 72.27,
+     "revenue": 307.15
+    },
+    {
+     "unit_price": 17.05,
+     "revenue": 32.4
+    },
+    {
+     "unit_price": 180.86,
+     "revenue": 813.87
+    },
+    {
+     "unit_price": 277.87,
+     "revenue": 1111.48
+    },
+    {
+     "unit_price": 9.5,
+     "revenue": 36.1
+    },
+    {
+     "unit_price": 73.28,
+     "revenue": 293.12
+    },
+    {
+     "unit_price": 586.84,
+     "revenue": 1173.68
+    },
+    {
+     "unit_price": 326.19,
+     "revenue": 1109.05
+    },
+    {
+     "unit_price": 101.62,
+     "revenue": 274.37
+    },
+    {
+     "unit_price": 16.69,
+     "revenue": 75.1
+    },
+    {
+     "unit_price": 81.69,
+     "revenue": 77.61
+    },
+    {
+     "unit_price": 121.56,
+     "revenue": 121.56
+    },
+    {
+     "unit_price": 74.88,
+     "revenue": 127.3
+    },
+    {
+     "unit_price": 876.84,
+     "revenue": 3156.62
+    },
+    {
+     "unit_price": 12.63,
+     "revenue": 50.52
+    },
+    {
+     "unit_price": 195.7,
+     "revenue": 587.1
+    },
+    {
+     "unit_price": 12.67,
+     "revenue": 50.68
+    },
+    {
+     "unit_price": 50.8,
+     "revenue": 96.52
+    },
+    {
+     "unit_price": 23.84,
+     "revenue": 95.36
+    },
+    {
+     "unit_price": 58.71,
+     "revenue": 46.97
+    },
+    {
+     "unit_price": 12.95,
+     "revenue": 64.75
+    },
+    {
+     "unit_price": 281.35,
+     "revenue": 562.7
+    },
+    {
+     "unit_price": 901.25,
+     "revenue": 4055.62
+    },
+    {
+     "unit_price": 274.15,
+     "revenue": 1233.68
+    },
+    {
+     "unit_price": 18.76,
+     "revenue": 53.47
+    },
+    {
+     "unit_price": 129.22,
+     "revenue": 387.66
+    },
+    {
+     "unit_price": 842.96,
+     "revenue": 2402.44
+    },
+    {
+     "unit_price": 91.23,
+     "revenue": 260.01
+    },
+    {
+     "unit_price": 75.13,
+     "revenue": 300.52
+    },
+    {
+     "unit_price": 816.8,
+     "revenue": 3103.84
+    },
+    {
+     "unit_price": 20.76,
+     "revenue": 103.8
+    },
+    {
+     "unit_price": 12.3,
+     "revenue": 35.06
+    },
+    {
+     "unit_price": 9.01,
+     "revenue": 32.44
+    },
+    {
+     "unit_price": 138.48,
+     "revenue": 124.63
+    },
+    {
+     "unit_price": 579.45,
+     "revenue": 2086.02
+    },
+    {
+     "unit_price": 253.36,
+     "revenue": 962.77
+    },
+    {
+     "unit_price": 681.44,
+     "revenue": 2044.32
+    },
+    {
+     "unit_price": 9.25,
+     "revenue": 18.5
+    },
+    {
+     "unit_price": 101.39,
+     "revenue": 481.6
+    },
+    {
+     "unit_price": 8.91,
+     "revenue": 44.55
+    },
+    {
+     "unit_price": 619.17,
+     "revenue": 619.17
+    },
+    {
+     "unit_price": 12.41,
+     "revenue": 49.64
+    },
+    {
+     "unit_price": 363.42,
+     "revenue": 654.16
+    },
+    {
+     "unit_price": 12.21,
+     "revenue": 12.21
+    },
+    {
+     "unit_price": 21.55,
+     "revenue": 102.36
+    },
+    {
+     "unit_price": 561.08,
+     "revenue": 2244.32
+    },
+    {
+     "unit_price": 324.91,
+     "revenue": 308.66
+    },
+    {
+     "unit_price": 848.25,
+     "revenue": 4241.25
+    },
+    {
+     "unit_price": 36.68,
+     "revenue": 66.02
+    },
+    {
+     "unit_price": 53.6,
+     "revenue": 268.0
+    },
+    {
+     "unit_price": 9.66,
+     "revenue": 34.78
+    },
+    {
+     "unit_price": 910.88,
+     "revenue": 2596.01
+    },
+    {
+     "unit_price": 19.42,
+     "revenue": 77.68
+    },
+    {
+     "unit_price": 11.52,
+     "revenue": 46.08
+    },
+    {
+     "unit_price": 238.41,
+     "revenue": 858.28
+    },
+    {
+     "unit_price": 8.83,
+     "revenue": 25.17
+    },
+    {
+     "unit_price": 53.82,
+     "revenue": 161.46
+    },
+    {
+     "unit_price": 583.05,
+     "revenue": 1749.15
+    },
+    {
+     "unit_price": 24.02,
+     "revenue": 114.09
+    },
+    {
+     "unit_price": 250.92,
+     "revenue": 1191.87
+    },
+    {
+     "unit_price": 11.52,
+     "revenue": 57.6
+    },
+    {
+     "unit_price": 263.2,
+     "revenue": 473.76
+    },
+    {
+     "unit_price": 351.87,
+     "revenue": 598.18
+    },
+    {
+     "unit_price": 16.57,
+     "revenue": 39.77
+    },
+    {
+     "unit_price": 24.02,
+     "revenue": 96.08
+    },
+    {
+     "unit_price": 852.73,
+     "revenue": 3410.92
+    },
+    {
+     "unit_price": 313.62,
+     "revenue": 940.86
+    },
+    {
+     "unit_price": 21.7,
+     "revenue": 58.59
+    },
+    {
+     "unit_price": 617.5,
+     "revenue": 3087.5
+    },
+    {
+     "unit_price": 148.82,
+     "revenue": 744.1
+    },
+    {
+     "unit_price": 766.57,
+     "revenue": 3832.85
+    },
+    {
+     "unit_price": 12.66,
+     "revenue": 63.3
+    },
+    {
+     "unit_price": 43.88,
+     "revenue": 39.49
+    },
+    {
+     "unit_price": 141.49,
+     "revenue": 424.47
+    },
+    {
+     "unit_price": 768.24,
+     "revenue": 2765.66
+    },
+    {
+     "unit_price": 9.7,
+     "revenue": 9.7
+    },
+    {
+     "unit_price": 120.18,
+     "revenue": 120.18
+    },
+    {
+     "unit_price": 123.93,
+     "revenue": 619.65
+    },
+    {
+     "unit_price": 90.32,
+     "revenue": 343.22
+    },
+    {
+     "unit_price": 152.01,
+     "revenue": 243.22
+    },
+    {
+     "unit_price": 360.13,
+     "revenue": 720.26
+    },
+    {
+     "unit_price": 269.49,
+     "revenue": 646.78
+    },
+    {
+     "unit_price": 920.14,
+     "revenue": 1840.28
+    },
+    {
+     "unit_price": 9.03,
+     "revenue": 8.13
+    },
+    {
+     "unit_price": 12.97,
+     "revenue": 46.69
+    },
+    {
+     "unit_price": 12.26,
+     "revenue": 36.78
+    },
+    {
+     "unit_price": 70.45,
+     "revenue": 140.9
+    },
+    {
+     "unit_price": 822.71,
+     "revenue": 822.71
+    },
+    {
+     "unit_price": 248.46,
+     "revenue": 745.38
+    },
+    {
+     "unit_price": 20.0,
+     "revenue": 16.0
+    },
+    {
+     "unit_price": 11.41,
+     "revenue": 10.27
+    },
+    {
+     "unit_price": 11.2,
+     "revenue": 11.2
+    },
+    {
+     "unit_price": 11.51,
+     "revenue": 57.55
+    },
+    {
+     "unit_price": 9.79,
+     "revenue": 24.96
+    },
+    {
+     "unit_price": 580.26,
+     "revenue": 2321.04
+    },
+    {
+     "unit_price": 128.99,
+     "revenue": 490.16
+    },
+    {
+     "unit_price": 924.8,
+     "revenue": 832.32
+    },
+    {
+     "unit_price": 22.16,
+     "revenue": 110.8
+    },
+    {
+     "unit_price": 283.57,
+     "revenue": 269.39
+    },
+    {
+     "unit_price": 572.75,
+     "revenue": 572.75
+    },
+    {
+     "unit_price": 157.53,
+     "revenue": 630.12
+    },
+    {
+     "unit_price": 36.02,
+     "revenue": 108.06
+    },
+    {
+     "unit_price": 576.89,
+     "revenue": 2307.56
+    },
+    {
+     "unit_price": 24.81,
+     "revenue": 47.14
+    },
+    {
+     "unit_price": 70.16,
+     "revenue": 63.14
+    },
+    {
+     "unit_price": 650.95,
+     "revenue": 1236.8
+    },
+    {
+     "unit_price": 17.52,
+     "revenue": 70.08
+    },
+    {
+     "unit_price": 81.11,
+     "revenue": 154.11
+    },
+    {
+     "unit_price": 314.55,
+     "revenue": 1494.11
+    },
+    {
+     "unit_price": 11.58,
+     "revenue": 52.11
+    },
+    {
+     "unit_price": 16.67,
+     "revenue": 83.35
+    },
+    {
+     "unit_price": 112.86,
+     "revenue": 507.87
+    },
+    {
+     "unit_price": 13.05,
+     "revenue": 65.25
+    },
+    {
+     "unit_price": 21.27,
+     "revenue": 90.4
+    },
+    {
+     "unit_price": 57.69,
+     "revenue": 259.6
+    },
+    {
+     "unit_price": 22.64,
+     "revenue": 90.56
+    },
+    {
+     "unit_price": 23.39,
+     "revenue": 46.78
+    },
+    {
+     "unit_price": 662.06,
+     "revenue": 1191.71
+    },
+    {
+     "unit_price": 581.88,
+     "revenue": 2909.4
+    },
+    {
+     "unit_price": 68.54,
+     "revenue": 308.43
+    },
+    {
+     "unit_price": 239.82,
+     "revenue": 959.28
+    },
+    {
+     "unit_price": 126.9,
+     "revenue": 456.84
+    },
+    {
+     "unit_price": 190.85,
+     "revenue": 162.22
+    },
+    {
+     "unit_price": 241.98,
+     "revenue": 483.96
+    },
+    {
+     "unit_price": 896.69,
+     "revenue": 851.86
+    },
+    {
+     "unit_price": 19.3,
+     "revenue": 36.67
+    },
+    {
+     "unit_price": 18.86,
+     "revenue": 50.92
+    },
+    {
+     "unit_price": 73.02,
+     "revenue": 219.06
+    },
+    {
+     "unit_price": 16.83,
+     "revenue": 15.15
+    },
+    {
+     "unit_price": 154.61,
+     "revenue": 154.61
+    },
+    {
+     "unit_price": 8.45,
+     "revenue": 32.11
+    },
+    {
+     "unit_price": 121.22,
+     "revenue": 218.2
+    },
+    {
+     "unit_price": 847.65,
+     "revenue": 3390.6
+    },
+    {
+     "unit_price": 8.79,
+     "revenue": 33.4
+    },
+    {
+     "unit_price": 8.79,
+     "revenue": 33.4
+    },
+    {
+     "unit_price": 242.94,
+     "revenue": 1214.7
+    },
+    {
+     "unit_price": 70.73,
+     "revenue": 212.19
+    },
+    {
+     "unit_price": 16.95,
+     "revenue": 16.95
+    },
+    {
+     "unit_price": 252.76,
+     "revenue": 505.52
+    },
+    {
+     "unit_price": 99.83,
+     "revenue": 94.84
+    },
+    {
+     "unit_price": 24.12,
+     "revenue": 68.74
+    },
+    {
+     "unit_price": 18.0,
+     "revenue": 43.2
+    },
+    {
+     "unit_price": 314.71,
+     "revenue": 1258.84
+    },
+    {
+     "unit_price": 252.65,
+     "revenue": 1010.6
+    },
+    {
+     "unit_price": 73.37,
+     "revenue": 293.48
+    },
+    {
+     "unit_price": 22.24,
+     "revenue": 44.48
+    },
+    {
+     "unit_price": 9.3,
+     "revenue": 39.52
+    },
+    {
+     "unit_price": 135.14,
+     "revenue": 513.53
+    },
+    {
+     "unit_price": 101.69,
+     "revenue": 203.38
+    },
+    {
+     "unit_price": 279.7,
+     "revenue": 1328.58
+    },
+    {
+     "unit_price": 849.42,
+     "revenue": 1359.07
+    },
+    {
+     "unit_price": 56.04,
+     "revenue": 280.2
+    },
+    {
+     "unit_price": 263.35,
+     "revenue": 1000.73
+    },
+    {
+     "unit_price": 314.05,
+     "revenue": 1413.22
+    },
+    {
+     "unit_price": 10.9,
+     "revenue": 31.06
+    },
+    {
+     "unit_price": 823.5,
+     "revenue": 699.98
+    },
+    {
+     "unit_price": 137.42,
+     "revenue": 350.42
+    },
+    {
+     "unit_price": 19.96,
+     "revenue": 31.94
+    },
+    {
+     "unit_price": 24.01,
+     "revenue": 72.03
+    },
+    {
+     "unit_price": 50.16,
+     "revenue": 50.16
+    },
+    {
+     "unit_price": 73.46,
+     "revenue": 293.84
+    },
+    {
+     "unit_price": 12.96,
+     "revenue": 23.33
+    },
+    {
+     "unit_price": 21.39,
+     "revenue": 21.39
+    },
+    {
+     "unit_price": 282.4,
+     "revenue": 1412.0
+    },
+    {
+     "unit_price": 802.18,
+     "revenue": 1363.71
+    },
+    {
+     "unit_price": 23.27,
+     "revenue": 116.35
+    },
+    {
+     "unit_price": 76.89,
+     "revenue": 276.8
+    },
+    {
+     "unit_price": 72.72,
+     "revenue": 72.72
+    },
+    {
+     "unit_price": 158.12,
+     "revenue": 158.12
+    },
+    {
+     "unit_price": 335.56,
+     "revenue": 1510.02
+    },
+    {
+     "unit_price": 239.58,
+     "revenue": 682.8
+    },
+    {
+     "unit_price": 21.94,
+     "revenue": 65.82
+    },
+    {
+     "unit_price": 123.3,
+     "revenue": 394.56
+    },
+    {
+     "unit_price": 42.5,
+     "revenue": 76.5
+    },
+    {
+     "unit_price": 87.99,
+     "revenue": 167.18
+    },
+    {
+     "unit_price": 8.3,
+     "revenue": 8.3
+    },
+    {
+     "unit_price": 667.47,
+     "revenue": 2402.89
+    },
+    {
+     "unit_price": 576.28,
+     "revenue": 1152.56
+    },
+    {
+     "unit_price": 109.68,
+     "revenue": 296.14
+    },
+    {
+     "unit_price": 9.58,
+     "revenue": 19.16
+    },
+    {
+     "unit_price": 587.87,
+     "revenue": 2939.35
+    },
+    {
+     "unit_price": 816.5,
+     "revenue": 4082.5
+    },
+    {
+     "unit_price": 9.26,
+     "revenue": 7.41
+    },
+    {
+     "unit_price": 79.37,
+     "revenue": 158.74
+    },
+    {
+     "unit_price": 608.51,
+     "revenue": 1734.25
+    },
+    {
+     "unit_price": 19.05,
+     "revenue": 15.24
+    },
+    {
+     "unit_price": 277.37,
+     "revenue": 277.37
+    },
+    {
+     "unit_price": 281.49,
+     "revenue": 1069.66
+    },
+    {
+     "unit_price": 19.67,
+     "revenue": 59.01
+    },
+    {
+     "unit_price": 189.79,
+     "revenue": 512.43
+    },
+    {
+     "unit_price": 933.99,
+     "revenue": 4669.95
+    },
+    {
+     "unit_price": 73.43,
+     "revenue": 146.86
+    },
+    {
+     "unit_price": 846.5,
+     "revenue": 3216.7
+    },
+    {
+     "unit_price": 8.83,
+     "revenue": 17.66
+    },
+    {
+     "unit_price": 8.94,
+     "revenue": 8.94
+    },
+    {
+     "unit_price": 102.74,
+     "revenue": 308.22
+    },
+    {
+     "unit_price": 675.03,
+     "revenue": 2025.09
+    },
+    {
+     "unit_price": 266.18,
+     "revenue": 798.54
+    },
+    {
+     "unit_price": 8.89,
+     "revenue": 8.45
+    },
+    {
+     "unit_price": 8.62,
+     "revenue": 25.86
+    },
+    {
+     "unit_price": 21.54,
+     "revenue": 91.54
+    },
+    {
+     "unit_price": 120.55,
+     "revenue": 433.98
+    },
+    {
+     "unit_price": 60.33,
+     "revenue": 114.63
+    },
+    {
+     "unit_price": 73.69,
+     "revenue": 294.76
+    },
+    {
+     "unit_price": 12.92,
+     "revenue": 46.51
+    },
+    {
+     "unit_price": 362.41,
+     "revenue": 1812.05
+    },
+    {
+     "unit_price": 10.93,
+     "revenue": 27.87
+    },
+    {
+     "unit_price": 8.49,
+     "revenue": 22.92
+    },
+    {
+     "unit_price": 927.95,
+     "revenue": 2644.66
+    },
+    {
+     "unit_price": 11.88,
+     "revenue": 11.88
+    },
+    {
+     "unit_price": 9.14,
+     "revenue": 7.31
+    },
+    {
+     "unit_price": 51.36,
+     "revenue": 102.72
+    },
+    {
+     "unit_price": 12.31,
+     "revenue": 35.08
+    },
+    {
+     "unit_price": 72.69,
+     "revenue": 72.69
+    },
+    {
+     "unit_price": 17.09,
+     "revenue": 68.36
+    },
+    {
+     "unit_price": 9.48,
+     "revenue": 18.96
+    },
+    {
+     "unit_price": 321.12,
+     "revenue": 578.02
+    },
+    {
+     "unit_price": 273.54,
+     "revenue": 1367.7
+    },
+    {
+     "unit_price": 75.43,
+     "revenue": 271.55
+    },
+    {
+     "unit_price": 130.12,
+     "revenue": 260.24
+    },
+    {
+     "unit_price": 37.74,
+     "revenue": 37.74
+    },
+    {
+     "unit_price": 135.96,
+     "revenue": 271.92
+    },
+    {
+     "unit_price": 24.13,
+     "revenue": 48.26
+    },
+    {
+     "unit_price": 18.0,
+     "revenue": 16.2
+    },
+    {
+     "unit_price": 23.75,
+     "revenue": 90.25
+    },
+    {
+     "unit_price": 56.53,
+     "revenue": 192.2
+    },
+    {
+     "unit_price": 115.28,
+     "revenue": 461.12
+    },
+    {
+     "unit_price": 52.46,
+     "revenue": 49.84
+    },
+    {
+     "unit_price": 21.6,
+     "revenue": 86.4
+    },
+    {
+     "unit_price": 171.9,
+     "revenue": 687.6
+    },
+    {
+     "unit_price": 88.45,
+     "revenue": 265.35
+    },
+    {
+     "unit_price": 194.15,
+     "revenue": 194.15
+    },
+    {
+     "unit_price": 37.62,
+     "revenue": 169.29
+    },
+    {
+     "unit_price": 72.0,
+     "revenue": 360.0
+    },
+    {
+     "unit_price": 885.94,
+     "revenue": 1771.88
+    },
+    {
+     "unit_price": 23.37,
+     "revenue": 46.74
+    },
+    {
+     "unit_price": 19.99,
+     "revenue": 99.95
+    },
+    {
+     "unit_price": 9.85,
+     "revenue": 9.85
+    },
+    {
+     "unit_price": 11.8,
+     "revenue": 47.2
+    },
+    {
+     "unit_price": 19.26,
+     "revenue": 54.89
+    },
+    {
+     "unit_price": 146.07,
+     "revenue": 730.35
+    },
+    {
+     "unit_price": 70.73,
+     "revenue": 353.65
+    },
+    {
+     "unit_price": 19.54,
+     "revenue": 18.56
+    },
+    {
+     "unit_price": 25.87,
+     "revenue": 129.35
+    },
+    {
+     "unit_price": 72.53,
+     "revenue": 68.9
+    },
+    {
+     "unit_price": 12.36,
+     "revenue": 10.51
+    },
+    {
+     "unit_price": 622.71,
+     "revenue": 1245.42
+    },
+    {
+     "unit_price": 20.28,
+     "revenue": 60.84
+    },
+    {
+     "unit_price": 21.46,
+     "revenue": 101.94
+    },
+    {
+     "unit_price": 118.11,
+     "revenue": 425.2
+    },
+    {
+     "unit_price": 26.32,
+     "revenue": 118.44
+    },
+    {
+     "unit_price": 74.7,
+     "revenue": 74.7
+    },
+    {
+     "unit_price": 810.19,
+     "revenue": 3240.76
+    },
+    {
+     "unit_price": 164.13,
+     "revenue": 779.62
+    },
+    {
+     "unit_price": 12.85,
+     "revenue": 61.04
+    },
+    {
+     "unit_price": 22.66,
+     "revenue": 67.98
+    },
+    {
+     "unit_price": 17.15,
+     "revenue": 51.45
+    },
+    {
+     "unit_price": 12.85,
+     "revenue": 12.85
+    },
+    {
+     "unit_price": 39.96,
+     "revenue": 119.88
+    },
+    {
+     "unit_price": 19.57,
+     "revenue": 35.23
+    },
+    {
+     "unit_price": 23.04,
+     "revenue": 92.16
+    },
+    {
+     "unit_price": 604.95,
+     "revenue": 1814.85
+    },
+    {
+     "unit_price": 169.28,
+     "revenue": 270.85
+    },
+    {
+     "unit_price": 38.52,
+     "revenue": 34.67
+    },
+    {
+     "unit_price": 9.48,
+     "revenue": 37.92
+    },
+    {
+     "unit_price": 26.35,
+     "revenue": 25.03
+    },
+    {
+     "unit_price": 265.33,
+     "revenue": 795.99
+    },
+    {
+     "unit_price": 613.58,
+     "revenue": 1840.74
+    },
+    {
+     "unit_price": 362.03,
+     "revenue": 1448.12
+    },
+    {
+     "unit_price": 8.36,
+     "revenue": 41.8
+    },
+    {
+     "unit_price": 13.03,
+     "revenue": 61.89
+    },
+    {
+     "unit_price": 19.14,
+     "revenue": 18.18
+    },
+    {
+     "unit_price": 130.49,
+     "revenue": 260.98
+    },
+    {
+     "unit_price": 336.1,
+     "revenue": 1008.3
+    },
+    {
+     "unit_price": 39.86,
+     "revenue": 159.44
+    },
+    {
+     "unit_price": 250.37,
+     "revenue": 500.74
+    },
+    {
+     "unit_price": 171.12,
+     "revenue": 513.36
+    },
+    {
+     "unit_price": 123.73,
+     "revenue": 315.51
+    },
+    {
+     "unit_price": 169.09,
+     "revenue": 642.54
+    },
+    {
+     "unit_price": 358.49,
+     "revenue": 340.57
+    },
+    {
+     "unit_price": 42.35,
+     "revenue": 84.7
+    },
+    {
+     "unit_price": 8.27,
+     "revenue": 24.81
+    },
+    {
+     "unit_price": 12.89,
+     "revenue": 36.74
+    },
+    {
+     "unit_price": 8.17,
+     "revenue": 8.17
+    },
+    {
+     "unit_price": 11.25,
+     "revenue": 50.62
+    },
+    {
+     "unit_price": 772.34,
+     "revenue": 3475.53
+    },
+    {
+     "unit_price": 54.85,
+     "revenue": 274.25
+    },
+    {
+     "unit_price": 23.75,
+     "revenue": 95.0
+    },
+    {
+     "unit_price": 172.35,
+     "revenue": 310.23
+    },
+    {
+     "unit_price": 68.5,
+     "revenue": 68.5
+    },
+    {
+     "unit_price": 244.3,
+     "revenue": 244.3
+    },
+    {
+     "unit_price": 20.41,
+     "revenue": 77.56
+    },
+    {
+     "unit_price": 10.97,
+     "revenue": 21.94
+    },
+    {
+     "unit_price": 16.44,
+     "revenue": 73.98
+    },
+    {
+     "unit_price": 17.73,
+     "revenue": 35.46
+    },
+    {
+     "unit_price": 79.96,
+     "revenue": 399.8
+    },
+    {
+     "unit_price": 183.68,
+     "revenue": 523.49
+    },
+    {
+     "unit_price": 16.23,
+     "revenue": 14.61
+    },
+    {
+     "unit_price": 22.86,
+     "revenue": 102.87
+    },
+    {
+     "unit_price": 197.68,
+     "revenue": 988.4
+    },
+    {
+     "unit_price": 127.01,
+     "revenue": 431.83
+    },
+    {
+     "unit_price": 17.27,
+     "revenue": 73.4
+    },
+    {
+     "unit_price": 9.07,
+     "revenue": 45.35
+    },
+    {
+     "unit_price": 130.36,
+     "revenue": 521.44
+    },
+    {
+     "unit_price": 18.81,
+     "revenue": 17.87
+    },
+    {
+     "unit_price": 78.28,
+     "revenue": 391.4
+    },
+    {
+     "unit_price": 350.7,
+     "revenue": 1332.66
+    },
+    {
+     "unit_price": 12.25,
+     "revenue": 49.0
+    },
+    {
+     "unit_price": 68.86,
+     "revenue": 137.72
+    },
+    {
+     "unit_price": 9.16,
+     "revenue": 18.32
+    },
+    {
+     "unit_price": 8.76,
+     "revenue": 17.52
+    },
+    {
+     "unit_price": 620.64,
+     "revenue": 3103.2
+    },
+    {
+     "unit_price": 158.18,
+     "revenue": 790.9
+    },
+    {
+     "unit_price": 68.26,
+     "revenue": 290.1
+    },
+    {
+     "unit_price": 23.41,
+     "revenue": 93.64
+    },
+    {
+     "unit_price": 8.6,
+     "revenue": 36.55
+    },
+    {
+     "unit_price": 39.7,
+     "revenue": 158.8
+    },
+    {
+     "unit_price": 789.79,
+     "revenue": 750.3
+    },
+    {
+     "unit_price": 18.31,
+     "revenue": 18.31
+    },
+    {
+     "unit_price": 118.49,
+     "revenue": 355.47
+    },
+    {
+     "unit_price": 20.56,
+     "revenue": 82.24
+    },
+    {
+     "unit_price": 23.98,
+     "revenue": 45.56
+    },
+    {
+     "unit_price": 561.84,
+     "revenue": 2668.74
+    },
+    {
+     "unit_price": 11.75,
+     "revenue": 35.25
+    },
+    {
+     "unit_price": 9.1,
+     "revenue": 32.76
+    },
+    {
+     "unit_price": 23.58,
+     "revenue": 100.21
+    },
+    {
+     "unit_price": 244.12,
+     "revenue": 488.24
+    },
+    {
+     "unit_price": 176.49,
+     "revenue": 750.08
+    },
+    {
+     "unit_price": 19.49,
+     "revenue": 58.47
+    },
+    {
+     "unit_price": 56.84,
+     "revenue": 153.47
+    },
+    {
+     "unit_price": 74.91,
+     "revenue": 127.35
+    },
+    {
+     "unit_price": 9.83,
+     "revenue": 16.71
+    },
+    {
+     "unit_price": 21.31,
+     "revenue": 21.31
+    },
+    {
+     "unit_price": 636.14,
+     "revenue": 2544.56
+    },
+    {
+     "unit_price": 89.27,
+     "revenue": 321.37
+    },
+    {
+     "unit_price": 80.72,
+     "revenue": 145.3
+    },
+    {
+     "unit_price": 8.86,
+     "revenue": 15.95
+    },
+    {
+     "unit_price": 68.55,
+     "revenue": 274.2
+    },
+    {
+     "unit_price": 21.88,
+     "revenue": 41.57
+    },
+    {
+     "unit_price": 72.62,
+     "revenue": 246.91
+    },
+    {
+     "unit_price": 125.74,
+     "revenue": 238.91
+    },
+    {
+     "unit_price": 117.15,
+     "revenue": 93.72
+    },
+    {
+     "unit_price": 16.32,
+     "revenue": 69.36
+    },
+    {
+     "unit_price": 12.75,
+     "revenue": 38.25
+    },
+    {
+     "unit_price": 18.51,
+     "revenue": 92.55
+    },
+    {
+     "unit_price": 803.49,
+     "revenue": 1285.58
+    },
+    {
+     "unit_price": 8.81,
+     "revenue": 26.43
+    },
+    {
+     "unit_price": 114.53,
+     "revenue": 343.59
+    },
+    {
+     "unit_price": 68.9,
+     "revenue": 137.8
+    },
+    {
+     "unit_price": 11.3,
+     "revenue": 45.2
+    },
+    {
+     "unit_price": 907.36,
+     "revenue": 771.26
+    },
+    {
+     "unit_price": 9.31,
+     "revenue": 26.53
+    },
+    {
+     "unit_price": 9.46,
+     "revenue": 35.95
+    },
+    {
+     "unit_price": 87.72,
+     "revenue": 333.34
+    },
+    {
+     "unit_price": 186.73,
+     "revenue": 634.88
+    },
+    {
+     "unit_price": 157.19,
+     "revenue": 282.94
+    },
+    {
+     "unit_price": 22.79,
+     "revenue": 72.93
+    },
+    {
+     "unit_price": 87.76,
+     "revenue": 175.52
+    },
+    {
+     "unit_price": 16.36,
+     "revenue": 31.08
+    },
+    {
+     "unit_price": 813.03,
+     "revenue": 3252.12
+    },
+    {
+     "unit_price": 22.77,
+     "revenue": 91.08
+    },
+    {
+     "unit_price": 256.79,
+     "revenue": 1027.16
+    },
+    {
+     "unit_price": 100.08,
+     "revenue": 400.32
+    },
+    {
+     "unit_price": 157.74,
+     "revenue": 299.71
+    },
+    {
+     "unit_price": 147.43,
+     "revenue": 589.72
+    },
+    {
+     "unit_price": 608.89,
+     "revenue": 2070.23
+    },
+    {
+     "unit_price": 108.49,
+     "revenue": 325.47
+    },
+    {
+     "unit_price": 623.6,
+     "revenue": 1870.8
+    },
+    {
+     "unit_price": 121.16,
+     "revenue": 242.32
+    },
+    {
+     "unit_price": 23.23,
+     "revenue": 110.34
+    },
+    {
+     "unit_price": 82.12,
+     "revenue": 234.04
+    },
+    {
+     "unit_price": 316.15,
+     "revenue": 948.45
+    },
+    {
+     "unit_price": 81.34,
+     "revenue": 146.41
+    },
+    {
+     "unit_price": 118.95,
+     "revenue": 237.9
+    },
+    {
+     "unit_price": 18.66,
+     "revenue": 55.98
+    },
+    {
+     "unit_price": 12.15,
+     "revenue": 46.17
+    },
+    {
+     "unit_price": 90.15,
+     "revenue": 288.48
+    },
+    {
+     "unit_price": 248.75,
+     "revenue": 995.0
+    },
+    {
+     "unit_price": 8.38,
+     "revenue": 8.38
+    },
+    {
+     "unit_price": 50.61,
+     "revenue": 202.44
+    },
+    {
+     "unit_price": 96.4,
+     "revenue": 482.0
+    },
+    {
+     "unit_price": 18.02,
+     "revenue": 51.36
+    },
+    {
+     "unit_price": 9.2,
+     "revenue": 46.0
+    },
+    {
+     "unit_price": 86.65,
+     "revenue": 433.25
+    },
+    {
+     "unit_price": 126.59,
+     "revenue": 506.36
+    },
+    {
+     "unit_price": 280.24,
+     "revenue": 798.68
+    },
+    {
+     "unit_price": 110.2,
+     "revenue": 330.6
+    },
+    {
+     "unit_price": 152.12,
+     "revenue": 152.12
+    },
+    {
+     "unit_price": 253.66,
+     "revenue": 760.98
+    },
+    {
+     "unit_price": 885.04,
+     "revenue": 3540.16
+    },
+    {
+     "unit_price": 130.18,
+     "revenue": 520.72
+    },
+    {
+     "unit_price": 9.26,
+     "revenue": 37.04
+    },
+    {
+     "unit_price": 19.02,
+     "revenue": 76.08
+    },
+    {
+     "unit_price": 90.63,
+     "revenue": 181.26
+    },
+    {
+     "unit_price": 257.19,
+     "revenue": 1285.95
+    },
+    {
+     "unit_price": 13.11,
+     "revenue": 11.8
+    },
+    {
+     "unit_price": 671.97,
+     "revenue": 1142.35
+    },
+    {
+     "unit_price": 8.19,
+     "revenue": 16.38
+    },
+    {
+     "unit_price": 798.22,
+     "revenue": 718.4
+    },
+    {
+     "unit_price": 77.2,
+     "revenue": 196.86
+    },
+    {
+     "unit_price": 185.63,
+     "revenue": 176.35
+    },
+    {
+     "unit_price": 114.55,
+     "revenue": 458.2
+    },
+    {
+     "unit_price": 319.12,
+     "revenue": 638.24
+    },
+    {
+     "unit_price": 9.72,
+     "revenue": 29.16
+    },
+    {
+     "unit_price": 8.2,
+     "revenue": 8.2
+    },
+    {
+     "unit_price": 164.29,
+     "revenue": 312.15
+    },
+    {
+     "unit_price": 8.43,
+     "revenue": 16.02
+    },
+    {
+     "unit_price": 27.32,
+     "revenue": 122.94
+    },
+    {
+     "unit_price": 70.33,
+     "revenue": 200.44
+    },
+    {
+     "unit_price": 60.33,
+     "revenue": 180.99
+    },
+    {
+     "unit_price": 12.02,
+     "revenue": 48.08
+    },
+    {
+     "unit_price": 87.03,
+     "revenue": 369.88
+    },
+    {
+     "unit_price": 12.13,
+     "revenue": 36.39
+    },
+    {
+     "unit_price": 59.58,
+     "revenue": 202.57
+    },
+    {
+     "unit_price": 165.94,
+     "revenue": 829.7
+    },
+    {
+     "unit_price": 8.36,
+     "revenue": 41.8
+    },
+    {
+     "unit_price": 9.27,
+     "revenue": 18.54
+    },
+    {
+     "unit_price": 111.94,
+     "revenue": 89.55
+    },
+    {
+     "unit_price": 669.38,
+     "revenue": 2844.86
+    },
+    {
+     "unit_price": 823.74,
+     "revenue": 1400.36
+    },
+    {
+     "unit_price": 71.56,
+     "revenue": 357.8
+    },
+    {
+     "unit_price": 18.24,
+     "revenue": 18.24
+    },
+    {
+     "unit_price": 17.42,
+     "revenue": 17.42
+    },
+    {
+     "unit_price": 581.65,
+     "revenue": 2762.84
+    },
+    {
+     "unit_price": 174.7,
+     "revenue": 663.86
+    },
+    {
+     "unit_price": 23.13,
+     "revenue": 115.65
+    },
+    {
+     "unit_price": 247.31,
+     "revenue": 1112.9
+    },
+    {
+     "unit_price": 866.94,
+     "revenue": 1473.8
+    },
+    {
+     "unit_price": 38.34,
+     "revenue": 103.52
+    },
+    {
+     "unit_price": 767.12,
+     "revenue": 3452.04
+    },
+    {
+     "unit_price": 11.78,
+     "revenue": 11.19
+    },
+    {
+     "unit_price": 235.36,
+     "revenue": 235.36
+    },
+    {
+     "unit_price": 325.88,
+     "revenue": 1629.4
+    },
+    {
+     "unit_price": 18.01,
+     "revenue": 48.63
+    },
+    {
+     "unit_price": 67.99,
+     "revenue": 203.97
+    },
+    {
+     "unit_price": 344.12,
+     "revenue": 1634.57
+    },
+    {
+     "unit_price": 16.79,
+     "revenue": 33.58
+    },
+    {
+     "unit_price": 283.62,
+     "revenue": 241.08
+    },
+    {
+     "unit_price": 41.48,
+     "revenue": 176.29
+    },
+    {
+     "unit_price": 187.15,
+     "revenue": 374.3
+    },
+    {
+     "unit_price": 8.3,
+     "revenue": 7.89
+    },
+    {
+     "unit_price": 281.17,
+     "revenue": 253.05
+    },
+    {
+     "unit_price": 87.42,
+     "revenue": 349.68
+    },
+    {
+     "unit_price": 89.91,
+     "revenue": 242.76
+    },
+    {
+     "unit_price": 251.8,
+     "revenue": 503.6
+    },
+    {
+     "unit_price": 129.08,
+     "revenue": 464.69
+    },
+    {
+     "unit_price": 86.27,
+     "revenue": 366.65
+    },
+    {
+     "unit_price": 144.84,
+     "revenue": 687.99
+    },
+    {
+     "unit_price": 104.33,
+     "revenue": 354.72
+    },
+    {
+     "unit_price": 24.76,
+     "revenue": 74.28
+    },
+    {
+     "unit_price": 266.23,
+     "revenue": 532.46
+    },
+    {
+     "unit_price": 40.42,
+     "revenue": 115.2
+    },
+    {
+     "unit_price": 162.96,
+     "revenue": 325.92
+    },
+    {
+     "unit_price": 9.36,
+     "revenue": 8.89
+    },
+    {
+     "unit_price": 12.76,
+     "revenue": 22.97
+    },
+    {
+     "unit_price": 152.12,
+     "revenue": 289.03
+    },
+    {
+     "unit_price": 12.74,
+     "revenue": 50.96
+    },
+    {
+     "unit_price": 60.18,
+     "revenue": 162.49
+    },
+    {
+     "unit_price": 236.53,
+     "revenue": 1182.65
+    },
+    {
+     "unit_price": 113.48,
+     "revenue": 453.92
+    },
+    {
+     "unit_price": 161.58,
+     "revenue": 484.74
+    },
+    {
+     "unit_price": 20.3,
+     "revenue": 34.51
+    },
+    {
+     "unit_price": 21.09,
+     "revenue": 21.09
+    },
+    {
+     "unit_price": 41.69,
+     "revenue": 141.75
+    },
+    {
+     "unit_price": 278.76,
+     "revenue": 250.88
+    },
+    {
+     "unit_price": 144.21,
+     "revenue": 721.05
+    },
+    {
+     "unit_price": 157.36,
+     "revenue": 141.62
+    },
+    {
+     "unit_price": 13.0,
+     "revenue": 65.0
+    },
+    {
+     "unit_price": 59.96,
+     "revenue": 119.92
+    },
+    {
+     "unit_price": 130.45,
+     "revenue": 521.8
+    },
+    {
+     "unit_price": 876.53,
+     "revenue": 1665.41
+    },
+    {
+     "unit_price": 11.68,
+     "revenue": 23.36
+    },
+    {
+     "unit_price": 39.61,
+     "revenue": 37.63
+    },
+    {
+     "unit_price": 77.14,
+     "revenue": 77.14
+    },
+    {
+     "unit_price": 40.71,
+     "revenue": 73.28
+    },
+    {
+     "unit_price": 254.25,
+     "revenue": 432.22
+    },
+    {
+     "unit_price": 799.54,
+     "revenue": 3198.16
+    },
+    {
+     "unit_price": 565.1,
+     "revenue": 960.67
+    },
+    {
+     "unit_price": 8.86,
+     "revenue": 17.72
+    },
+    {
+     "unit_price": 347.54,
+     "revenue": 1390.16
+    },
+    {
+     "unit_price": 9.13,
+     "revenue": 18.26
+    },
+    {
+     "unit_price": 165.32,
+     "revenue": 595.15
+    },
+    {
+     "unit_price": 162.89,
+     "revenue": 138.46
+    },
+    {
+     "unit_price": 109.46,
+     "revenue": 109.46
+    },
+    {
+     "unit_price": 12.88,
+     "revenue": 10.3
+    },
+    {
+     "unit_price": 9.41,
+     "revenue": 24.0
+    },
+    {
+     "unit_price": 23.54,
+     "revenue": 21.19
+    },
+    {
+     "unit_price": 9.38,
+     "revenue": 7.97
+    },
+    {
+     "unit_price": 37.34,
+     "revenue": 149.36
+    },
+    {
+     "unit_price": 16.51,
+     "revenue": 66.04
+    },
+    {
+     "unit_price": 11.43,
+     "revenue": 19.43
+    },
+    {
+     "unit_price": 238.6,
+     "revenue": 477.2
+    },
+    {
+     "unit_price": 12.39,
+     "revenue": 21.06
+    },
+    {
+     "unit_price": 58.22,
+     "revenue": 104.8
+    },
+    {
+     "unit_price": 238.42,
+     "revenue": 607.97
+    },
+    {
+     "unit_price": 131.05,
+     "revenue": 393.15
+    },
+    {
+     "unit_price": 16.28,
+     "revenue": 77.33
+    },
+    {
+     "unit_price": 11.8,
+     "revenue": 11.8
+    },
+    {
+     "unit_price": 12.72,
+     "revenue": 63.6
+    },
+    {
+     "unit_price": 92.91,
+     "revenue": 464.55
+    },
+    {
+     "unit_price": 9.23,
+     "revenue": 9.23
+    },
+    {
+     "unit_price": 11.59,
+     "revenue": 55.05
+    },
+    {
+     "unit_price": 12.26,
+     "revenue": 11.65
+    },
+    {
+     "unit_price": 8.61,
+     "revenue": 25.83
+    },
+    {
+     "unit_price": 320.95,
+     "revenue": 641.9
+    },
+    {
+     "unit_price": 16.3,
+     "revenue": 81.5
+    },
+    {
+     "unit_price": 23.79,
+     "revenue": 23.79
+    },
+    {
+     "unit_price": 166.32,
+     "revenue": 498.96
+    },
+    {
+     "unit_price": 255.77,
+     "revenue": 434.81
+    },
+    {
+     "unit_price": 10.89,
+     "revenue": 29.4
+    },
+    {
+     "unit_price": 25.82,
+     "revenue": 73.59
+    },
+    {
+     "unit_price": 161.44,
+     "revenue": 435.89
+    },
+    {
+     "unit_price": 21.5,
+     "revenue": 64.5
+    },
+    {
+     "unit_price": 21.69,
+     "revenue": 55.31
+    },
+    {
+     "unit_price": 151.8,
+     "revenue": 273.24
+    },
+    {
+     "unit_price": 264.48,
+     "revenue": 528.96
+    },
+    {
+     "unit_price": 97.83,
+     "revenue": 293.49
+    },
+    {
+     "unit_price": 868.41,
+     "revenue": 3690.74
+    },
+    {
+     "unit_price": 815.21,
+     "revenue": 652.17
+    },
+    {
+     "unit_price": 56.03,
+     "revenue": 95.25
+    },
+    {
+     "unit_price": 611.58,
+     "revenue": 489.26
+    },
+    {
+     "unit_price": 109.83,
+     "revenue": 439.32
+    },
+    {
+     "unit_price": 568.83,
+     "revenue": 1621.17
+    },
+    {
+     "unit_price": 585.3,
+     "revenue": 468.24
+    },
+    {
+     "unit_price": 50.39,
+     "revenue": 251.95
+    },
+    {
+     "unit_price": 822.74,
+     "revenue": 740.47
+    },
+    {
+     "unit_price": 103.17,
+     "revenue": 294.03
+    },
+    {
+     "unit_price": 87.17,
+     "revenue": 174.34
+    },
+    {
+     "unit_price": 656.76,
+     "revenue": 1247.84
+    },
+    {
+     "unit_price": 656.76,
+     "revenue": 1247.84
+    },
+    {
+     "unit_price": 12.03,
+     "revenue": 11.43
+    },
+    {
+     "unit_price": 91.45,
+     "revenue": 457.25
+    },
+    {
+     "unit_price": 11.12,
+     "revenue": 44.48
+    },
+    {
+     "unit_price": 827.34,
+     "revenue": 703.24
+    },
+    {
+     "unit_price": 19.48,
+     "revenue": 97.4
+    },
+    {
+     "unit_price": 19.93,
+     "revenue": 94.67
+    },
+    {
+     "unit_price": 92.52,
+     "revenue": 166.54
+    },
+    {
+     "unit_price": 342.67,
+     "revenue": 342.67
+    },
+    {
+     "unit_price": 907.11,
+     "revenue": 2721.33
+    },
+    {
+     "unit_price": 352.7,
+     "revenue": 1058.1
+    },
+    {
+     "unit_price": 12.98,
+     "revenue": 46.73
+    },
+    {
+     "unit_price": 8.68,
+     "revenue": 31.25
+    },
+    {
+     "unit_price": 76.34,
+     "revenue": 152.68
+    },
+    {
+     "unit_price": 80.81,
+     "revenue": 193.94
+    },
+    {
+     "unit_price": 127.16,
+     "revenue": 343.33
+    },
+    {
+     "unit_price": 22.04,
+     "revenue": 41.88
+    },
+    {
+     "unit_price": 8.8,
+     "revenue": 8.8
+    },
+    {
+     "unit_price": 22.36,
+     "revenue": 19.01
+    },
+    {
+     "unit_price": 622.95,
+     "revenue": 2118.03
+    },
+    {
+     "unit_price": 307.32,
+     "revenue": 1459.77
+    },
+    {
+     "unit_price": 82.44,
+     "revenue": 148.39
+    },
+    {
+     "unit_price": 22.68,
+     "revenue": 81.65
+    },
+    {
+     "unit_price": 130.05,
+     "revenue": 650.25
+    },
+    {
+     "unit_price": 778.73,
+     "revenue": 2219.38
+    },
+    {
+     "unit_price": 18.89,
+     "revenue": 94.45
+    },
+    {
+     "unit_price": 644.71,
+     "revenue": 1289.42
+    },
+    {
+     "unit_price": 124.3,
+     "revenue": 198.88
+    },
+    {
+     "unit_price": 17.4,
+     "revenue": 52.2
+    },
+    {
+     "unit_price": 12.14,
+     "revenue": 29.14
+    },
+    {
+     "unit_price": 109.61,
+     "revenue": 328.83
+    },
+    {
+     "unit_price": 12.68,
+     "revenue": 63.4
+    },
+    {
+     "unit_price": 908.85,
+     "revenue": 3635.4
+    },
+    {
+     "unit_price": 81.89,
+     "revenue": 327.56
+    },
+    {
+     "unit_price": 8.86,
+     "revenue": 23.92
+    },
+    {
+     "unit_price": 9.55,
+     "revenue": 38.2
+    },
+    {
+     "unit_price": 593.85,
+     "revenue": 1781.55
+    },
+    {
+     "unit_price": 366.97,
+     "revenue": 1559.62
+    },
+    {
+     "unit_price": 238.39,
+     "revenue": 476.78
+    },
+    {
+     "unit_price": 130.56,
+     "revenue": 124.03
+    },
+    {
+     "unit_price": 16.21,
+     "revenue": 41.34
+    },
+    {
+     "unit_price": 9.58,
+     "revenue": 45.5
+    },
+    {
+     "unit_price": 775.0,
+     "revenue": 697.5
+    },
+    {
+     "unit_price": 22.84,
+     "revenue": 102.78
+    },
+    {
+     "unit_price": 851.92,
+     "revenue": 2555.76
+    },
+    {
+     "unit_price": 125.53,
+     "revenue": 225.95
+    },
+    {
+     "unit_price": 11.24,
+     "revenue": 53.39
+    },
+    {
+     "unit_price": 283.51,
+     "revenue": 850.53
+    },
+    {
+     "unit_price": 18.57,
+     "revenue": 83.56
+    },
+    {
+     "unit_price": 576.18,
+     "revenue": 2304.72
+    },
+    {
+     "unit_price": 94.46,
+     "revenue": 80.29
+    },
+    {
+     "unit_price": 182.95,
+     "revenue": 493.96
+    },
+    {
+     "unit_price": 21.73,
+     "revenue": 78.23
+    },
+    {
+     "unit_price": 272.82,
+     "revenue": 818.46
+    },
+    {
+     "unit_price": 21.45,
+     "revenue": 42.9
+    },
+    {
+     "unit_price": 167.42,
+     "revenue": 602.71
+    },
+    {
+     "unit_price": 95.2,
+     "revenue": 190.4
+    },
+    {
+     "unit_price": 92.71,
+     "revenue": 278.13
+    },
+    {
+     "unit_price": 597.02,
+     "revenue": 507.47
+    },
+    {
+     "unit_price": 618.68,
+     "revenue": 1237.36
+    },
+    {
+     "unit_price": 9.29,
+     "revenue": 18.58
+    },
+    {
+     "unit_price": 127.79,
+     "revenue": 511.16
+    },
+    {
+     "unit_price": 139.54,
+     "revenue": 397.69
+    },
+    {
+     "unit_price": 23.89,
+     "revenue": 23.89
+    },
+    {
+     "unit_price": 20.85,
+     "revenue": 66.72
+    },
+    {
+     "unit_price": 20.86,
+     "revenue": 41.72
+    },
+    {
+     "unit_price": 18.12,
+     "revenue": 77.01
+    },
+    {
+     "unit_price": 20.37,
+     "revenue": 61.11
+    },
+    {
+     "unit_price": 264.63,
+     "revenue": 899.74
+    },
+    {
+     "unit_price": 838.31,
+     "revenue": 3772.39
+    },
+    {
+     "unit_price": 896.47,
+     "revenue": 4034.12
+    },
+    {
+     "unit_price": 71.02,
+     "revenue": 319.59
+    },
+    {
+     "unit_price": 340.21,
+     "revenue": 323.2
+    },
+    {
+     "unit_price": 16.38,
+     "revenue": 13.1
+    },
+    {
+     "unit_price": 24.11,
+     "revenue": 43.4
+    },
+    {
+     "unit_price": 18.97,
+     "revenue": 56.91
+    },
+    {
+     "unit_price": 8.59,
+     "revenue": 42.95
+    },
+    {
+     "unit_price": 9.1,
+     "revenue": 45.5
+    },
+    {
+     "unit_price": 9.87,
+     "revenue": 35.53
+    },
+    {
+     "unit_price": 80.75,
+     "revenue": 403.75
+    },
+    {
+     "unit_price": 19.72,
+     "revenue": 98.6
+    },
+    {
+     "unit_price": 368.76,
+     "revenue": 1401.29
+    },
+    {
+     "unit_price": 16.98,
+     "revenue": 54.34
+    },
+    {
+     "unit_price": 17.88,
+     "revenue": 89.4
+    },
+    {
+     "unit_price": 120.29,
+     "revenue": 204.49
+    },
+    {
+     "unit_price": 76.84,
+     "revenue": 153.68
+    },
+    {
+     "unit_price": 141.63,
+     "revenue": 424.89
+    },
+    {
+     "unit_price": 104.4,
+     "revenue": 417.6
+    },
+    {
+     "unit_price": 360.58,
+     "revenue": 1081.74
+    },
+    {
+     "unit_price": 138.22,
+     "revenue": 691.1
+    },
+    {
+     "unit_price": 8.25,
+     "revenue": 24.75
+    },
+    {
+     "unit_price": 11.46,
+     "revenue": 45.84
+    },
+    {
+     "unit_price": 575.64,
+     "revenue": 575.64
+    },
+    {
+     "unit_price": 8.54,
+     "revenue": 21.78
+    },
+    {
+     "unit_price": 149.35,
+     "revenue": 268.83
+    },
+    {
+     "unit_price": 38.99,
+     "revenue": 77.98
+    },
+    {
+     "unit_price": 600.95,
+     "revenue": 1802.85
+    },
+    {
+     "unit_price": 70.41,
+     "revenue": 334.45
+    },
+    {
+     "unit_price": 95.82,
+     "revenue": 364.12
+    },
+    {
+     "unit_price": 590.15,
+     "revenue": 590.15
+    },
+    {
+     "unit_price": 142.1,
+     "revenue": 639.45
+    },
+    {
+     "unit_price": 18.5,
+     "revenue": 55.5
+    },
+    {
+     "unit_price": 119.58,
+     "revenue": 568.0
+    },
+    {
+     "unit_price": 162.96,
+     "revenue": 309.62
+    },
+    {
+     "unit_price": 38.18,
+     "revenue": 108.81
+    },
+    {
+     "unit_price": 117.54,
+     "revenue": 470.16
+    },
+    {
+     "unit_price": 778.93,
+     "revenue": 2959.93
+    },
+    {
+     "unit_price": 152.56,
+     "revenue": 259.35
+    },
+    {
+     "unit_price": 155.54,
+     "revenue": 466.62
+    },
+    {
+     "unit_price": 648.48,
+     "revenue": 616.06
+    },
+    {
+     "unit_price": 352.31,
+     "revenue": 1497.32
+    },
+    {
+     "unit_price": 180.02,
+     "revenue": 855.1
+    },
+    {
+     "unit_price": 18.73,
+     "revenue": 93.65
+    },
+    {
+     "unit_price": 670.71,
+     "revenue": 670.71
+    },
+    {
+     "unit_price": 9.59,
+     "revenue": 47.95
+    },
+    {
+     "unit_price": 837.25,
+     "revenue": 3349.0
+    },
+    {
+     "unit_price": 185.61,
+     "revenue": 501.15
+    },
+    {
+     "unit_price": 111.01,
+     "revenue": 471.79
+    },
+    {
+     "unit_price": 612.87,
+     "revenue": 3064.35
+    },
+    {
+     "unit_price": 120.46,
+     "revenue": 240.92
+    },
+    {
+     "unit_price": 11.16,
+     "revenue": 53.01
+    },
+    {
+     "unit_price": 138.27,
+     "revenue": 138.27
+    },
+    {
+     "unit_price": 24.71,
+     "revenue": 70.42
+    },
+    {
+     "unit_price": 102.39,
+     "revenue": 409.56
+    },
+    {
+     "unit_price": 885.73,
+     "revenue": 3764.35
+    },
+    {
+     "unit_price": 110.89,
+     "revenue": 221.78
+    },
+    {
+     "unit_price": 593.55,
+     "revenue": 1691.62
+    },
+    {
+     "unit_price": 16.75,
+     "revenue": 60.3
+    },
+    {
+     "unit_price": 86.51,
+     "revenue": 138.42
+    },
+    {
+     "unit_price": 79.25,
+     "revenue": 376.44
+    },
+    {
+     "unit_price": 131.54,
+     "revenue": 526.16
+    },
+    {
+     "unit_price": 18.77,
+     "revenue": 37.54
+    },
+    {
+     "unit_price": 85.68,
+     "revenue": 85.68
+    },
+    {
+     "unit_price": 109.7,
+     "revenue": 93.24
+    },
+    {
+     "unit_price": 20.72,
+     "revenue": 70.45
+    },
+    {
+     "unit_price": 23.3,
+     "revenue": 46.6
+    },
+    {
+     "unit_price": 87.46,
+     "revenue": 223.02
+    },
+    {
+     "unit_price": 11.34,
+     "revenue": 56.7
+    },
+    {
+     "unit_price": 11.77,
+     "revenue": 22.36
+    },
+    {
+     "unit_price": 114.99,
+     "revenue": 574.95
+    },
+    {
+     "unit_price": 23.5,
+     "revenue": 66.97
+    },
+    {
+     "unit_price": 21.22,
+     "revenue": 84.88
+    },
+    {
+     "unit_price": 261.29,
+     "revenue": 522.58
+    },
+    {
+     "unit_price": 18.95,
+     "revenue": 18.95
+    },
+    {
+     "unit_price": 373.92,
+     "revenue": 1009.58
+    },
+    {
+     "unit_price": 20.54,
+     "revenue": 82.16
+    },
+    {
+     "unit_price": 266.43,
+     "revenue": 266.43
+    },
+    {
+     "unit_price": 94.1,
+     "revenue": 376.4
+    },
+    {
+     "unit_price": 601.4,
+     "revenue": 3007.0
+    },
+    {
+     "unit_price": 23.91,
+     "revenue": 21.52
+    },
+    {
+     "unit_price": 147.37,
+     "revenue": 147.37
+    },
+    {
+     "unit_price": 155.68,
+     "revenue": 700.56
+    },
+    {
+     "unit_price": 10.85,
+     "revenue": 48.82
+    },
+    {
+     "unit_price": 36.43,
+     "revenue": 103.83
+    },
+    {
+     "unit_price": 343.57,
+     "revenue": 1030.71
+    },
+    {
+     "unit_price": 249.58,
+     "revenue": 1247.9
+    },
+    {
+     "unit_price": 68.33,
+     "revenue": 136.66
+    },
+    {
+     "unit_price": 11.57,
+     "revenue": 46.28
+    },
+    {
+     "unit_price": 9.71,
+     "revenue": 36.9
+    },
+    {
+     "unit_price": 565.78,
+     "revenue": 1131.56
+    },
+    {
+     "unit_price": 24.16,
+     "revenue": 72.48
+    },
+    {
+     "unit_price": 330.91,
+     "revenue": 661.82
+    },
+    {
+     "unit_price": 854.81,
+     "revenue": 2564.43
+    },
+    {
+     "unit_price": 128.79,
+     "revenue": 244.7
+    },
+    {
+     "unit_price": 12.44,
+     "revenue": 47.27
+    },
+    {
+     "unit_price": 8.72,
+     "revenue": 33.14
+    },
+    {
+     "unit_price": 843.06,
+     "revenue": 1686.12
+    },
+    {
+     "unit_price": 237.81,
+     "revenue": 1189.05
+    },
+    {
+     "unit_price": 110.47,
+     "revenue": 331.41
+    },
+    {
+     "unit_price": 805.1,
+     "revenue": 3421.68
+    },
+    {
+     "unit_price": 348.63,
+     "revenue": 1394.52
+    },
+    {
+     "unit_price": 325.94,
+     "revenue": 325.94
+    },
+    {
+     "unit_price": 20.69,
+     "revenue": 55.86
+    },
+    {
+     "unit_price": 100.78,
+     "revenue": 256.99
+    },
+    {
+     "unit_price": 20.65,
+     "revenue": 98.09
+    },
+    {
+     "unit_price": 11.23,
+     "revenue": 26.95
+    },
+    {
+     "unit_price": 140.99,
+     "revenue": 507.56
+    },
+    {
+     "unit_price": 91.81,
+     "revenue": 312.15
+    },
+    {
+     "unit_price": 9.88,
+     "revenue": 39.52
+    },
+    {
+     "unit_price": 125.42,
+     "revenue": 376.26
+    },
+    {
+     "unit_price": 70.26,
+     "revenue": 351.3
+    },
+    {
+     "unit_price": 600.78,
+     "revenue": 600.78
+    },
+    {
+     "unit_price": 36.69,
+     "revenue": 124.75
+    },
+    {
+     "unit_price": 867.39,
+     "revenue": 1734.78
+    },
+    {
+     "unit_price": 142.4,
+     "revenue": 427.2
+    },
+    {
+     "unit_price": 9.59,
+     "revenue": 19.18
+    },
+    {
+     "unit_price": 249.5,
+     "revenue": 449.1
+    },
+    {
+     "unit_price": 283.5,
+     "revenue": 510.3
+    },
+    {
+     "unit_price": 19.79,
+     "revenue": 94.0
+    },
+    {
+     "unit_price": 9.4,
+     "revenue": 8.46
+    },
+    {
+     "unit_price": 112.53,
+     "revenue": 202.55
+    },
+    {
+     "unit_price": 923.13,
+     "revenue": 1846.26
+    },
+    {
+     "unit_price": 39.29,
+     "revenue": 78.58
+    },
+    {
+     "unit_price": 16.92,
+     "revenue": 67.68
+    },
+    {
+     "unit_price": 69.95,
+     "revenue": 251.82
+    },
+    {
+     "unit_price": 243.81,
+     "revenue": 975.24
+    },
+    {
+     "unit_price": 252.38,
+     "revenue": 1261.9
+    },
+    {
+     "unit_price": 18.53,
+     "revenue": 83.38
+    },
+    {
+     "unit_price": 39.54,
+     "revenue": 197.7
+    },
+    {
+     "unit_price": 16.94,
+     "revenue": 16.94
+    },
+    {
+     "unit_price": 272.42,
+     "revenue": 544.84
+    },
+    {
+     "unit_price": 41.17,
+     "revenue": 123.51
+    },
+    {
+     "unit_price": 18.86,
+     "revenue": 33.95
+    },
+    {
+     "unit_price": 16.55,
+     "revenue": 33.1
+    },
+    {
+     "unit_price": 23.14,
+     "revenue": 115.7
+    },
+    {
+     "unit_price": 67.5,
+     "revenue": 135.0
+    },
+    {
+     "unit_price": 8.36,
+     "revenue": 30.1
+    },
+    {
+     "unit_price": 327.99,
+     "revenue": 983.97
+    },
+    {
+     "unit_price": 70.03,
+     "revenue": 189.08
+    },
+    {
+     "unit_price": 94.39,
+     "revenue": 377.56
+    },
+    {
+     "unit_price": 23.23,
+     "revenue": 92.92
+    },
+    {
+     "unit_price": 592.93,
+     "revenue": 2964.65
+    },
+    {
+     "unit_price": 251.84,
+     "revenue": 717.74
+    },
+    {
+     "unit_price": 143.94,
+     "revenue": 287.88
+    },
+    {
+     "unit_price": 268.89,
+     "revenue": 268.89
+    },
+    {
+     "unit_price": 640.1,
+     "revenue": 1280.2
+    },
+    {
+     "unit_price": 162.88,
+     "revenue": 325.76
+    },
+    {
+     "unit_price": 268.44,
+     "revenue": 1342.2
+    },
+    {
+     "unit_price": 18.0,
+     "revenue": 36.0
+    },
+    {
+     "unit_price": 135.28,
+     "revenue": 642.58
+    },
+    {
+     "unit_price": 39.8,
+     "revenue": 199.0
+    },
+    {
+     "unit_price": 9.1,
+     "revenue": 8.64
+    },
+    {
+     "unit_price": 156.33,
+     "revenue": 594.05
+    },
+    {
+     "unit_price": 101.38,
+     "revenue": 506.9
+    },
+    {
+     "unit_price": 184.12,
+     "revenue": 874.57
+    },
+    {
+     "unit_price": 8.65,
+     "revenue": 17.3
+    },
+    {
+     "unit_price": 186.07,
+     "revenue": 502.39
+    },
+    {
+     "unit_price": 127.13,
+     "revenue": 508.52
+    },
+    {
+     "unit_price": 87.04,
+     "revenue": 435.2
+    },
+    {
+     "unit_price": 11.66,
+     "revenue": 23.32
+    },
+    {
+     "unit_price": 57.71,
+     "revenue": 230.84
+    },
+    {
+     "unit_price": 98.72,
+     "revenue": 419.56
+    },
+    {
+     "unit_price": 9.66,
+     "revenue": 36.71
+    },
+    {
+     "unit_price": 916.65,
+     "revenue": 1833.3
+    },
+    {
+     "unit_price": 71.87,
+     "revenue": 61.09
+    },
+    {
+     "unit_price": 16.55,
+     "revenue": 74.48
+    },
+    {
+     "unit_price": 23.49,
+     "revenue": 89.26
+    },
+    {
+     "unit_price": 12.45,
+     "revenue": 49.8
+    },
+    {
+     "unit_price": 8.28,
+     "revenue": 33.12
+    },
+    {
+     "unit_price": 279.84,
+     "revenue": 1119.36
+    },
+    {
+     "unit_price": 26.93,
+     "revenue": 22.89
+    },
+    {
+     "unit_price": 268.74,
+     "revenue": 268.74
+    },
+    {
+     "unit_price": 12.95,
+     "revenue": 25.9
+    },
+    {
+     "unit_price": 284.31,
+     "revenue": 568.62
+    },
+    {
+     "unit_price": 282.45,
+     "revenue": 1412.25
+    },
+    {
+     "unit_price": 356.75,
+     "revenue": 1516.19
+    },
+    {
+     "unit_price": 108.9,
+     "revenue": 413.82
+    },
+    {
+     "unit_price": 19.78,
+     "revenue": 16.81
+    },
+    {
+     "unit_price": 127.55,
+     "revenue": 510.2
+    },
+    {
+     "unit_price": 8.31,
+     "revenue": 39.47
+    },
+    {
+     "unit_price": 73.44,
+     "revenue": 348.84
+    },
+    {
+     "unit_price": 11.52,
+     "revenue": 34.56
+    },
+    {
+     "unit_price": 156.63,
+     "revenue": 156.63
+    },
+    {
+     "unit_price": 120.61,
+     "revenue": 343.74
+    },
+    {
+     "unit_price": 626.13,
+     "revenue": 1064.42
+    },
+    {
+     "unit_price": 21.46,
+     "revenue": 107.3
+    },
+    {
+     "unit_price": 23.94,
+     "revenue": 119.7
+    },
+    {
+     "unit_price": 8.14,
+     "revenue": 40.7
+    },
+    {
+     "unit_price": 12.13,
+     "revenue": 57.62
+    },
+    {
+     "unit_price": 124.15,
+     "revenue": 335.21
+    },
+    {
+     "unit_price": 18.49,
+     "revenue": 55.47
+    },
+    {
+     "unit_price": 259.61,
+     "revenue": 519.22
+    },
+    {
+     "unit_price": 284.26,
+     "revenue": 1350.24
+    },
+    {
+     "unit_price": 16.62,
+     "revenue": 15.79
+    },
+    {
+     "unit_price": 241.2,
+     "revenue": 964.8
+    },
+    {
+     "unit_price": 11.5,
+     "revenue": 36.8
+    },
+    {
+     "unit_price": 114.34,
+     "revenue": 308.72
+    },
+    {
+     "unit_price": 8.94,
+     "revenue": 32.18
+    },
+    {
+     "unit_price": 587.74,
+     "revenue": 1675.06
+    },
+    {
+     "unit_price": 8.37,
+     "revenue": 16.74
+    },
+    {
+     "unit_price": 827.62,
+     "revenue": 3310.48
+    },
+    {
+     "unit_price": 21.69,
+     "revenue": 41.21
+    },
+    {
+     "unit_price": 108.35,
+     "revenue": 108.35
+    },
+    {
+     "unit_price": 158.18,
+     "revenue": 150.27
+    },
+    {
+     "unit_price": 12.09,
+     "revenue": 29.02
+    },
+    {
+     "unit_price": 242.33,
+     "revenue": 230.21
+    },
+    {
+     "unit_price": 77.51,
+     "revenue": 310.04
+    },
+    {
+     "unit_price": 94.97,
+     "revenue": 322.9
+    },
+    {
+     "unit_price": 9.37,
+     "revenue": 44.51
+    },
+    {
+     "unit_price": 904.96,
+     "revenue": 2307.65
+    },
+    {
+     "unit_price": 59.16,
+     "revenue": 50.29
+    },
+    {
+     "unit_price": 794.55,
+     "revenue": 2383.65
+    },
+    {
+     "unit_price": 914.03,
+     "revenue": 2742.09
+    },
+    {
+     "unit_price": 558.69,
+     "revenue": 1787.81
+    },
+    {
+     "unit_price": 20.22,
+     "revenue": 38.42
+    },
+    {
+     "unit_price": 321.32,
+     "revenue": 642.64
+    },
+    {
+     "unit_price": 129.28,
+     "revenue": 517.12
+    },
+    {
+     "unit_price": 665.88,
+     "revenue": 1331.76
+    },
+    {
+     "unit_price": 773.56,
+     "revenue": 2320.68
+    },
+    {
+     "unit_price": 11.66,
+     "revenue": 49.56
+    },
+    {
+     "unit_price": 779.16,
+     "revenue": 3506.22
+    },
+    {
+     "unit_price": 40.3,
+     "revenue": 40.3
+    },
+    {
+     "unit_price": 101.37,
+     "revenue": 324.38
+    },
+    {
+     "unit_price": 25.5,
+     "revenue": 102.0
+    },
+    {
+     "unit_price": 273.66,
+     "revenue": 820.98
+    },
+    {
+     "unit_price": 17.51,
+     "revenue": 17.51
+    },
+    {
+     "unit_price": 558.67,
+     "revenue": 2793.35
+    },
+    {
+     "unit_price": 114.32,
+     "revenue": 228.64
+    },
+    {
+     "unit_price": 23.2,
+     "revenue": 78.88
+    },
+    {
+     "unit_price": 8.75,
+     "revenue": 43.75
+    },
+    {
+     "unit_price": 558.49,
+     "revenue": 1061.13
+    },
+    {
+     "unit_price": 23.72,
+     "revenue": 112.67
+    },
+    {
+     "unit_price": 24.12,
+     "revenue": 48.24
+    },
+    {
+     "unit_price": 354.06,
+     "revenue": 1062.18
+    },
+    {
+     "unit_price": 20.4,
+     "revenue": 102.0
+    },
+    {
+     "unit_price": 576.44,
+     "revenue": 2305.76
+    },
+    {
+     "unit_price": 20.62,
+     "revenue": 39.18
+    },
+    {
+     "unit_price": 192.46,
+     "revenue": 519.64
+    },
+    {
+     "unit_price": 316.57,
+     "revenue": 1202.97
+    },
+    {
+     "unit_price": 584.78,
+     "revenue": 1169.56
+    },
+    {
+     "unit_price": 91.42,
+     "revenue": 182.84
+    },
+    {
+     "unit_price": 37.81,
+     "revenue": 113.43
+    },
+    {
+     "unit_price": 266.05,
+     "revenue": 478.89
+    },
+    {
+     "unit_price": 671.17,
+     "revenue": 1912.83
+    },
+    {
+     "unit_price": 667.73,
+     "revenue": 2003.19
+    },
+    {
+     "unit_price": 10.98,
+     "revenue": 10.98
+    },
+    {
+     "unit_price": 631.62,
+     "revenue": 3158.1
+    },
+    {
+     "unit_price": 18.9,
+     "revenue": 51.03
+    },
+    {
+     "unit_price": 661.99,
+     "revenue": 628.89
+    },
+    {
+     "unit_price": 41.76,
+     "revenue": 177.48
+    },
+    {
+     "unit_price": 116.39,
+     "revenue": 116.39
+    },
+    {
+     "unit_price": 9.35,
+     "revenue": 906.01
+    },
+    {
+     "unit_price": 11.35,
+     "revenue": 19.29
+    },
+    {
+     "unit_price": 128.32,
+     "revenue": 513.28
+    },
+    {
+     "unit_price": 621.14,
+     "revenue": 1677.08
+    },
+    {
+     "unit_price": 316.26,
+     "revenue": 806.46
+    },
+    {
+     "unit_price": 52.62,
+     "revenue": 210.48
+    },
+    {
+     "unit_price": 12.65,
+     "revenue": 45.54
+    },
+    {
+     "unit_price": 173.81,
+     "revenue": 495.36
+    },
+    {
+     "unit_price": 22.09,
+     "revenue": 56.33
+    },
+    {
+     "unit_price": 343.63,
+     "revenue": 292.09
+    },
+    {
+     "unit_price": 9.46,
+     "revenue": 32.16
+    },
+    {
+     "unit_price": 799.28,
+     "revenue": 2277.95
+    },
+    {
+     "unit_price": 189.32,
+     "revenue": 567.96
+    },
+    {
+     "unit_price": 70.62,
+     "revenue": 67.09
+    },
+    {
+     "unit_price": 113.01,
+     "revenue": 339.03
+    },
+    {
+     "unit_price": 283.23,
+     "revenue": 849.69
+    },
+    {
+     "unit_price": 186.87,
+     "revenue": 177.53
+    },
+    {
+     "unit_price": 8.14,
+     "revenue": 16.28
+    },
+    {
+     "unit_price": 12.99,
+     "revenue": 46.76
+    },
+    {
+     "unit_price": 844.67,
+     "revenue": 760.2
+    },
+    {
+     "unit_price": 591.92,
+     "revenue": 1065.46
+    },
+    {
+     "unit_price": 78.19,
+     "revenue": 351.86
+    },
+    {
+     "unit_price": 19.28,
+     "revenue": 34.7
+    },
+    {
+     "unit_price": 56.18,
+     "revenue": 213.48
+    },
+    {
+     "unit_price": 837.02,
+     "revenue": 2511.06
+    },
+    {
+     "unit_price": 12.56,
+     "revenue": 10.68
+    },
+    {
+     "unit_price": 131.79,
+     "revenue": 250.4
+    },
+    {
+     "unit_price": 76.19,
+     "revenue": 205.71
+    },
+    {
+     "unit_price": 264.62,
+     "revenue": 1190.79
+    },
+    {
+     "unit_price": 790.42,
+     "revenue": 711.38
+    },
+    {
+     "unit_price": 19.69,
+     "revenue": 39.38
+    },
+    {
+     "unit_price": 595.53,
+     "revenue": 1131.51
+    },
+    {
+     "unit_price": 645.38,
+     "revenue": 2581.52
+    },
+    {
+     "unit_price": 114.72,
+     "revenue": 229.44
+    },
+    {
+     "unit_price": 17.57,
+     "revenue": 52.71
+    },
+    {
+     "unit_price": 17.47,
+     "revenue": 14.85
+    },
+    {
+     "unit_price": 150.05,
+     "revenue": 510.17
+    },
+    {
+     "unit_price": 12.26,
+     "revenue": 23.29
+    },
+    {
+     "unit_price": 163.8,
+     "revenue": 311.22
+    },
+    {
+     "unit_price": 17.13,
+     "revenue": 41.11
+    },
+    {
+     "unit_price": 12.46,
+     "revenue": 33.64
+    },
+    {
+     "unit_price": 38.14,
+     "revenue": 114.42
+    },
+    {
+     "unit_price": 792.18,
+     "revenue": 3960.9
+    },
+    {
+     "unit_price": 87.88,
+     "revenue": 149.4
+    },
+    {
+     "unit_price": 591.89,
+     "revenue": 1183.78
+    },
+    {
+     "unit_price": 264.32,
+     "revenue": 502.21
+    },
+    {
+     "unit_price": 18.29,
+     "revenue": 36.58
+    },
+    {
+     "unit_price": 117.26,
+     "revenue": 422.14
+    },
+    {
+     "unit_price": 27.45,
+     "revenue": 104.31
+    },
+    {
+     "unit_price": 24.02,
+     "revenue": 72.06
+    },
+    {
+     "unit_price": 160.49,
+     "revenue": 722.2
+    },
+    {
+     "unit_price": 12.83,
+     "revenue": 12.83
+    },
+    {
+     "unit_price": 20.4,
+     "revenue": 34.68
+    },
+    {
+     "unit_price": 101.04,
+     "revenue": 202.08
+    },
+    {
+     "unit_price": 182.04,
+     "revenue": 864.69
+    },
+    {
+     "unit_price": 24.97,
+     "revenue": 71.16
+    },
+    {
+     "unit_price": 101.77,
+     "revenue": 483.41
+    },
+    {
+     "unit_price": 80.11,
+     "revenue": 240.33
+    },
+    {
+     "unit_price": 314.79,
+     "revenue": 629.58
+    },
+    {
+     "unit_price": 629.67,
+     "revenue": 2392.75
+    },
+    {
+     "unit_price": 9.86,
+     "revenue": 9.37
+    },
+    {
+     "unit_price": 17.5,
+     "revenue": 35.0
+    },
+    {
+     "unit_price": 854.4,
+     "revenue": 3246.72
+    },
+    {
+     "unit_price": 670.84,
+     "revenue": 2012.52
+    },
+    {
+     "unit_price": 12.2,
+     "revenue": 48.8
+    },
+    {
+     "unit_price": 22.21,
+     "revenue": 39.98
+    },
+    {
+     "unit_price": 310.14,
+     "revenue": 883.9
+    },
+    {
+     "unit_price": 80.19,
+     "revenue": 160.38
+    },
+    {
+     "unit_price": 12.13,
+     "revenue": 36.39
+    },
+    {
+     "unit_price": 98.12,
+     "revenue": 196.24
+    },
+    {
+     "unit_price": 9.81,
+     "revenue": 35.32
+    },
+    {
+     "unit_price": 571.12,
+     "revenue": 2284.48
+    },
+    {
+     "unit_price": 103.91,
+     "revenue": 176.65
+    },
+    {
+     "unit_price": 96.11,
+     "revenue": 326.77
+    },
+    {
+     "unit_price": 76.78,
+     "revenue": 61.42
+    },
+    {
+     "unit_price": 676.23,
+     "revenue": 1352.46
+    },
+    {
+     "unit_price": 11.61,
+     "revenue": 46.44
+    },
+    {
+     "unit_price": 918.98,
+     "revenue": 1837.96
+    },
+    {
+     "unit_price": 19.99,
+     "revenue": 56.97
+    },
+    {
+     "unit_price": 11.64,
+     "revenue": 11.06
+    },
+    {
+     "unit_price": 571.48,
+     "revenue": 2714.53
+    },
+    {
+     "unit_price": 163.71,
+     "revenue": 818.55
+    },
+    {
+     "unit_price": 21.22,
+     "revenue": 106.1
+    },
+    {
+     "unit_price": 767.35,
+     "revenue": 3261.24
+    },
+    {
+     "unit_price": 327.57,
+     "revenue": 294.81
+    },
+    {
+     "unit_price": 8.77,
+     "revenue": 24.99
+    },
+    {
+     "unit_price": 284.69,
+     "revenue": 1024.88
+    },
+    {
+     "unit_price": 78.1,
+     "revenue": 74.19
+    },
+    {
+     "unit_price": 619.27,
+     "revenue": 1764.92
+    },
+    {
+     "unit_price": 156.43,
+     "revenue": 664.83
+    },
+    {
+     "unit_price": 76.98,
+     "revenue": 230.94
+    },
+    {
+     "unit_price": 129.82,
+     "revenue": 259.64
+    },
+    {
+     "unit_price": 22.29,
+     "revenue": 44.58
+    },
+    {
+     "unit_price": 21.39,
+     "revenue": 68.45
+    },
+    {
+     "unit_price": 89.24,
+     "revenue": 321.26
+    },
+    {
+     "unit_price": 57.93,
+     "revenue": 275.17
+    },
+    {
+     "unit_price": 86.6,
+     "revenue": 433.0
+    },
+    {
+     "unit_price": 42.71,
+     "revenue": 213.55
+    },
+    {
+     "unit_price": 9.72,
+     "revenue": 27.7
+    },
+    {
+     "unit_price": 85.6,
+     "revenue": 171.2
+    },
+    {
+     "unit_price": 36.22,
+     "revenue": 28.98
+    },
+    {
+     "unit_price": 36.8,
+     "revenue": 69.92
+    },
+    {
+     "unit_price": 108.02,
+     "revenue": 432.08
+    },
+    {
+     "unit_price": 928.6,
+     "revenue": 928.6
+    },
+    {
+     "unit_price": 89.7,
+     "revenue": 269.1
+    },
+    {
+     "unit_price": 575.4,
+     "revenue": 2877.0
+    },
+    {
+     "unit_price": 775.51,
+     "revenue": 1395.92
+    },
+    {
+     "unit_price": 9.37,
+     "revenue": 9.37
+    },
+    {
+     "unit_price": 337.4,
+     "revenue": 1349.6
+    },
+    {
+     "unit_price": 277.62,
+     "revenue": 555.24
+    },
+    {
+     "unit_price": 71.57,
+     "revenue": 71.57
+    },
+    {
+     "unit_price": 164.24,
+     "revenue": 656.96
+    },
+    {
+     "unit_price": 20.45,
+     "revenue": 97.14
+    }
+   ],
+   "total_rows": 1000
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

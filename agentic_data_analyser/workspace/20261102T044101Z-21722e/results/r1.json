@@ -1,0 +1,58 @@
+{
+ "result_id": "r1",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "product"
+  ],
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   }
+  ],
+  "sort_by": "sum_revenue",
+  "top_n": 5
+ },
+ "seconds": 0.0047,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "Computed sum_revenue by product over 3,169 rows \u2192 5 row(s). Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "total_sum_revenue": 1674023.12
+  },
+  "table": {
+   "columns": [
+    "product",
+    "sum_revenue"
+   ],
+   "rows": [
+    {
+     "product": "Laptop",
+     "sum_revenue": 524284.8
+    },
+    {
+     "product": "Smartphone",
+     "sum_revenue": 378309.63
+    },
+    {
+     "product": "Desk",
+     "sum_revenue": 180430.53
+    },
+    {
+     "product": "Monitor",
+     "sum_revenue": 175495.02
+    },
+    {
+     "product": "Bookshelf",
+     "sum_revenue": 76713.31
+    }
+   ],
+   "total_rows": 5
+  }
+ },
+ "notes": []
+}

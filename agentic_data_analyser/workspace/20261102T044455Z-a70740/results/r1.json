@@ -1,0 +1,63 @@
+{
+ "result_id": "r1",
+ "tool": "compare_groups",
+ "args": {
+  "dataset": "df",
+  "group_column": "customer_segment",
+  "groups": [
+   "Corporate",
+   "Consumer"
+  ],
+  "metric_column": "revenue"
+ },
+ "seconds": 0.0078,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "Mean revenue by customer_segment: highest Consumer 539.01 (n=1089), lowest Corporate 512.70 (n=1049). Welch t-test p = 0.4479; Cohen's d 0.03 (negligible). Significant at 5%: no. Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "metric": "revenue",
+   "group_column": "customer_segment",
+   "groups": 2,
+   "test": "Welch t-test",
+   "statistic": 0.75906,
+   "p_value": 0.4479,
+   "mann_whitney_u": 581380.5,
+   "mann_whitney_p": 0.474755,
+   "effect_size_cohens_d": 0.032816,
+   "effect_size_label": "negligible",
+   "significant_at_5pct": "no"
+  },
+  "table": {
+   "columns": [
+    "customer_segment",
+    "n",
+    "mean",
+    "median",
+    "std",
+    "sum"
+   ],
+   "rows": [
+    {
+     "customer_segment": "Consumer",
+     "n": 1089,
+     "mean": 539.01315,
+     "median": 196.67,
+     "std": 815.740127,
+     "sum": 586985.32
+    },
+    {
+     "customer_segment": "Corporate",
+     "n": 1049,
+     "mean": 512.702002,
+     "median": 191.97,
+     "std": 787.015863,
+     "sum": 537824.4
+    }
+   ],
+   "total_rows": 2
+  }
+ },
+ "notes": []
+}

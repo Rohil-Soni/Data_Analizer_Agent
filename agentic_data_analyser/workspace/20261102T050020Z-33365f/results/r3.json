@@ -1,0 +1,4035 @@
+{
+ "result_id": "r3",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "scatter",
+  "x": "discount",
+  "y": "revenue"
+ },
+ "seconds": 0.0277,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Created a scatter chart: revenue vs discount (3,106 points).",
+  "data": {
+   "chart_type": "scatter",
+   "x": "discount",
+   "y": "revenue",
+   "color": null,
+   "n_points": 3106,
+   "note": null,
+   "dataset": "df"
+  },
+  "table": {
+   "columns": [
+    "discount",
+    "revenue"
+   ],
+   "rows": [
+    {
+     "discount": 0.05,
+     "revenue": 780.42
+    },
+    {
+     "discount": 0.0,
+     "revenue": 51.76
+    },
+    {
+     "discount": 0.2,
+     "revenue": 393.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 956.64
+    },
+    {
+     "discount": 0.0,
+     "revenue": 511.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 17.24
+    },
+    {
+     "discount": 0.1,
+     "revenue": 2370.65
+    },
+    {
+     "discount": 0.0,
+     "revenue": 60.9
+    },
+    {
+     "discount": 0.0,
+     "revenue": 75.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3043.3
+    },
+    {
+     "discount": 0.1,
+     "revenue": 576.07
+    },
+    {
+     "discount": 0.0,
+     "revenue": 22.4
+    },
+    {
+     "discount": 0.05,
+     "revenue": 57.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 188.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 33.09
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1565.78
+    },
+    {
+     "discount": 0.0,
+     "revenue": 12.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 695.52
+    },
+    {
+     "discount": 0.0,
+     "revenue": 476.95
+    },
+    {
+     "discount": 0.05,
+     "revenue": 17.29
+    },
+    {
+     "discount": 0.15,
+     "revenue": 214.96
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1490.51
+    },
+    {
+     "discount": 0.15,
+     "revenue": 639.41
+    },
+    {
+     "discount": 0.1,
+     "revenue": 840.33
+    },
+    {
+     "discount": 0.05,
+     "revenue": 8.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 171.45
+    },
+    {
+     "discount": 0.0,
+     "revenue": 41.8
+    },
+    {
+     "discount": 0.05,
+     "revenue": 570.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1362.15
+    },
+    {
+     "discount": 0.2,
+     "revenue": 95.78
+    },
+    {
+     "discount": 0.0,
+     "revenue": 262.87
+    },
+    {
+     "discount": 0.1,
+     "revenue": 568.72
+    },
+    {
+     "discount": 0.1,
+     "revenue": 124.45
+    },
+    {
+     "discount": 0.0,
+     "revenue": 58.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 774.42
+    },
+    {
+     "discount": 0.15,
+     "revenue": 307.15
+    },
+    {
+     "discount": 0.05,
+     "revenue": 32.4
+    },
+    {
+     "discount": 0.1,
+     "revenue": 813.87
+    },
+    {
+     "discount": 0.2,
+     "revenue": 1111.48
+    },
+    {
+     "discount": 0.05,
+     "revenue": 36.1
+    },
+    {
+     "discount": 0.0,
+     "revenue": 293.12
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1173.68
+    },
+    {
+     "discount": 0.15,
+     "revenue": 1109.05
+    },
+    {
+     "discount": 0.1,
+     "revenue": 75.1
+    },
+    {
+     "discount": 0.05,
+     "revenue": 77.61
+    },
+    {
+     "discount": 0.0,
+     "revenue": 121.56
+    },
+    {
+     "discount": 0.15,
+     "revenue": 127.3
+    },
+    {
+     "discount": 0.1,
+     "revenue": 3156.62
+    },
+    {
+     "discount": 0.0,
+     "revenue": 50.52
+    },
+    {
+     "discount": 0.0,
+     "revenue": 587.1
+    },
+    {
+     "discount": 0.0,
+     "revenue": 50.68
+    },
+    {
+     "discount": 0.05,
+     "revenue": 96.52
+    },
+    {
+     "discount": 0.0,
+     "revenue": 95.36
+    },
+    {
+     "discount": 0.2,
+     "revenue": 46.97
+    },
+    {
+     "discount": 0.0,
+     "revenue": 64.75
+    },
+    {
+     "discount": 0.0,
+     "revenue": 562.7
+    },
+    {
+     "discount": 0.1,
+     "revenue": 4055.62
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1233.68
+    },
+    {
+     "discount": 0.05,
+     "revenue": 53.47
+    },
+    {
+     "discount": 0.0,
+     "revenue": 387.66
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2402.44
+    },
+    {
+     "discount": 0.05,
+     "revenue": 260.01
+    },
+    {
+     "discount": 0.0,
+     "revenue": 300.52
+    },
+    {
+     "discount": 0.05,
+     "revenue": 3103.84
+    },
+    {
+     "discount": 0.0,
+     "revenue": 103.8
+    },
+    {
+     "discount": 0.05,
+     "revenue": 35.06
+    },
+    {
+     "discount": 0.1,
+     "revenue": 32.44
+    },
+    {
+     "discount": 0.1,
+     "revenue": 124.63
+    },
+    {
+     "discount": 0.1,
+     "revenue": 2086.02
+    },
+    {
+     "discount": 0.05,
+     "revenue": 962.77
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2044.32
+    },
+    {
+     "discount": 0.0,
+     "revenue": 18.5
+    },
+    {
+     "discount": 0.05,
+     "revenue": 481.6
+    },
+    {
+     "discount": 0.0,
+     "revenue": 44.55
+    },
+    {
+     "discount": 0.0,
+     "revenue": 619.17
+    },
+    {
+     "discount": 0.0,
+     "revenue": 49.64
+    },
+    {
+     "discount": 0.1,
+     "revenue": 654.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 12.21
+    },
+    {
+     "discount": 0.05,
+     "revenue": 102.36
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2244.32
+    },
+    {
+     "discount": 0.05,
+     "revenue": 308.66
+    },
+    {
+     "discount": 0.0,
+     "revenue": 4241.25
+    },
+    {
+     "discount": 0.0,
+     "revenue": 268.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 34.78
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2596.01
+    },
+    {
+     "discount": 0.0,
+     "revenue": 77.68
+    },
+    {
+     "discount": 0.0,
+     "revenue": 46.08
+    },
+    {
+     "discount": 0.1,
+     "revenue": 858.28
+    },
+    {
+     "discount": 0.05,
+     "revenue": 25.17
+    },
+    {
+     "discount": 0.0,
+     "revenue": 161.46
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1749.15
+    },
+    {
+     "discount": 0.05,
+     "revenue": 114.09
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1191.87
+    },
+    {
+     "discount": 0.0,
+     "revenue": 57.6
+    },
+    {
+     "discount": 0.1,
+     "revenue": 473.76
+    },
+    {
+     "discount": 0.15,
+     "revenue": 598.18
+    },
+    {
+     "discount": 0.2,
+     "revenue": 39.77
+    },
+    {
+     "discount": 0.0,
+     "revenue": 96.08
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3410.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 940.86
+    },
+    {
+     "discount": 0.1,
+     "revenue": 58.59
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3087.5
+    },
+    {
+     "discount": 0.0,
+     "revenue": 744.1
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3832.85
+    },
+    {
+     "discount": 0.0,
+     "revenue": 63.3
+    },
+    {
+     "discount": 0.0,
+     "revenue": 424.47
+    },
+    {
+     "discount": 0.1,
+     "revenue": 2765.66
+    },
+    {
+     "discount": 0.0,
+     "revenue": 9.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 120.18
+    },
+    {
+     "discount": 0.0,
+     "revenue": 619.65
+    },
+    {
+     "discount": 0.05,
+     "revenue": 343.22
+    },
+    {
+     "discount": 0.2,
+     "revenue": 243.22
+    },
+    {
+     "discount": 0.0,
+     "revenue": 720.26
+    },
+    {
+     "discount": 0.2,
+     "revenue": 646.78
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1840.28
+    },
+    {
+     "discount": 0.1,
+     "revenue": 8.13
+    },
+    {
+     "discount": 0.1,
+     "revenue": 46.69
+    },
+    {
+     "discount": 0.0,
+     "revenue": 36.78
+    },
+    {
+     "discount": 0.0,
+     "revenue": 140.9
+    },
+    {
+     "discount": 0.0,
+     "revenue": 822.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 745.38
+    },
+    {
+     "discount": 0.2,
+     "revenue": 16.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 10.27
+    },
+    {
+     "discount": 0.0,
+     "revenue": 11.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 57.55
+    },
+    {
+     "discount": 0.15,
+     "revenue": 24.96
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2321.04
+    },
+    {
+     "discount": 0.05,
+     "revenue": 490.16
+    },
+    {
+     "discount": 0.1,
+     "revenue": 832.32
+    },
+    {
+     "discount": 0.0,
+     "revenue": 110.8
+    },
+    {
+     "discount": 0.05,
+     "revenue": 269.39
+    },
+    {
+     "discount": 0.0,
+     "revenue": 572.75
+    },
+    {
+     "discount": 0.0,
+     "revenue": 630.12
+    },
+    {
+     "discount": 0.0,
+     "revenue": 108.06
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2307.56
+    },
+    {
+     "discount": 0.05,
+     "revenue": 47.14
+    },
+    {
+     "discount": 0.1,
+     "revenue": 63.14
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1236.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 70.08
+    },
+    {
+     "discount": 0.05,
+     "revenue": 154.11
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1494.11
+    },
+    {
+     "discount": 0.1,
+     "revenue": 52.11
+    },
+    {
+     "discount": 0.0,
+     "revenue": 83.35
+    },
+    {
+     "discount": 0.1,
+     "revenue": 507.87
+    },
+    {
+     "discount": 0.0,
+     "revenue": 65.25
+    },
+    {
+     "discount": 0.15,
+     "revenue": 90.4
+    },
+    {
+     "discount": 0.1,
+     "revenue": 259.6
+    },
+    {
+     "discount": 0.0,
+     "revenue": 90.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 46.78
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1191.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2909.4
+    },
+    {
+     "discount": 0.1,
+     "revenue": 308.43
+    },
+    {
+     "discount": 0.0,
+     "revenue": 959.28
+    },
+    {
+     "discount": 0.1,
+     "revenue": 456.84
+    },
+    {
+     "discount": 0.15,
+     "revenue": 162.22
+    },
+    {
+     "discount": 0.0,
+     "revenue": 483.96
+    },
+    {
+     "discount": 0.05,
+     "revenue": 851.86
+    },
+    {
+     "discount": 0.05,
+     "revenue": 36.67
+    },
+    {
+     "discount": 0.1,
+     "revenue": 50.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 219.06
+    },
+    {
+     "discount": 0.1,
+     "revenue": 15.15
+    },
+    {
+     "discount": 0.0,
+     "revenue": 154.61
+    },
+    {
+     "discount": 0.05,
+     "revenue": 32.11
+    },
+    {
+     "discount": 0.1,
+     "revenue": 218.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3390.6
+    },
+    {
+     "discount": 0.05,
+     "revenue": 33.4
+    },
+    {
+     "discount": 0.05,
+     "revenue": 33.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1214.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 212.19
+    },
+    {
+     "discount": 0.0,
+     "revenue": 16.95
+    },
+    {
+     "discount": 0.0,
+     "revenue": 505.52
+    },
+    {
+     "discount": 0.05,
+     "revenue": 94.84
+    },
+    {
+     "discount": 0.05,
+     "revenue": 68.74
+    },
+    {
+     "discount": 0.2,
+     "revenue": 43.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1258.84
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1010.6
+    },
+    {
+     "discount": 0.0,
+     "revenue": 293.48
+    },
+    {
+     "discount": 0.0,
+     "revenue": 44.48
+    },
+    {
+     "discount": 0.15,
+     "revenue": 39.52
+    },
+    {
+     "discount": 0.05,
+     "revenue": 513.53
+    },
+    {
+     "discount": 0.0,
+     "revenue": 203.38
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1328.58
+    },
+    {
+     "discount": 0.2,
+     "revenue": 1359.07
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1000.73
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1413.22
+    },
+    {
+     "discount": 0.05,
+     "revenue": 31.06
+    },
+    {
+     "discount": 0.15,
+     "revenue": 699.98
+    },
+    {
+     "discount": 0.15,
+     "revenue": 350.42
+    },
+    {
+     "discount": 0.2,
+     "revenue": 31.94
+    },
+    {
+     "discount": 0.0,
+     "revenue": 72.03
+    },
+    {
+     "discount": 0.0,
+     "revenue": 50.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 293.84
+    },
+    {
+     "discount": 0.1,
+     "revenue": 23.33
+    },
+    {
+     "discount": 0.0,
+     "revenue": 21.39
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1412.0
+    },
+    {
+     "discount": 0.15,
+     "revenue": 1363.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 116.35
+    },
+    {
+     "discount": 0.1,
+     "revenue": 276.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 72.72
+    },
+    {
+     "discount": 0.0,
+     "revenue": 158.12
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1510.02
+    },
+    {
+     "discount": 0.05,
+     "revenue": 682.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 65.82
+    },
+    {
+     "discount": 0.2,
+     "revenue": 394.56
+    },
+    {
+     "discount": 0.1,
+     "revenue": 76.5
+    },
+    {
+     "discount": 0.05,
+     "revenue": 167.18
+    },
+    {
+     "discount": 0.0,
+     "revenue": 8.3
+    },
+    {
+     "discount": 0.1,
+     "revenue": 2402.89
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1152.56
+    },
+    {
+     "discount": 0.1,
+     "revenue": 296.14
+    },
+    {
+     "discount": 0.0,
+     "revenue": 19.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2939.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 4082.5
+    },
+    {
+     "discount": 0.2,
+     "revenue": 7.41
+    },
+    {
+     "discount": 0.0,
+     "revenue": 158.74
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1734.25
+    },
+    {
+     "discount": 0.2,
+     "revenue": 15.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 277.37
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1069.66
+    },
+    {
+     "discount": 0.0,
+     "revenue": 59.01
+    },
+    {
+     "discount": 0.1,
+     "revenue": 512.43
+    },
+    {
+     "discount": 0.0,
+     "revenue": 4669.95
+    },
+    {
+     "discount": 0.0,
+     "revenue": 146.86
+    },
+    {
+     "discount": 0.05,
+     "revenue": 3216.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 17.66
+    },
+    {
+     "discount": 0.0,
+     "revenue": 8.94
+    },
+    {
+     "discount": 0.0,
+     "revenue": 308.22
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2025.09
+    },
+    {
+     "discount": 0.0,
+     "revenue": 798.54
+    },
+    {
+     "discount": 0.05,
+     "revenue": 8.45
+    },
+    {
+     "discount": 0.0,
+     "revenue": 25.86
+    },
+    {
+     "discount": 0.15,
+     "revenue": 91.54
+    },
+    {
+     "discount": 0.1,
+     "revenue": 433.98
+    },
+    {
+     "discount": 0.05,
+     "revenue": 114.63
+    },
+    {
+     "discount": 0.0,
+     "revenue": 294.76
+    },
+    {
+     "discount": 0.1,
+     "revenue": 46.51
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1812.05
+    },
+    {
+     "discount": 0.15,
+     "revenue": 27.87
+    },
+    {
+     "discount": 0.1,
+     "revenue": 22.92
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2644.66
+    },
+    {
+     "discount": 0.0,
+     "revenue": 11.88
+    },
+    {
+     "discount": 0.2,
+     "revenue": 7.31
+    },
+    {
+     "discount": 0.0,
+     "revenue": 102.72
+    },
+    {
+     "discount": 0.05,
+     "revenue": 35.08
+    },
+    {
+     "discount": 0.0,
+     "revenue": 72.69
+    },
+    {
+     "discount": 0.0,
+     "revenue": 68.36
+    },
+    {
+     "discount": 0.0,
+     "revenue": 18.96
+    },
+    {
+     "discount": 0.1,
+     "revenue": 578.02
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1367.7
+    },
+    {
+     "discount": 0.1,
+     "revenue": 271.55
+    },
+    {
+     "discount": 0.0,
+     "revenue": 260.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 37.74
+    },
+    {
+     "discount": 0.0,
+     "revenue": 271.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 48.26
+    },
+    {
+     "discount": 0.1,
+     "revenue": 16.2
+    },
+    {
+     "discount": 0.05,
+     "revenue": 90.25
+    },
+    {
+     "discount": 0.15,
+     "revenue": 192.2
+    },
+    {
+     "discount": 0.2,
+     "revenue": 461.12
+    },
+    {
+     "discount": 0.05,
+     "revenue": 49.84
+    },
+    {
+     "discount": 0.0,
+     "revenue": 86.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 687.6
+    },
+    {
+     "discount": 0.0,
+     "revenue": 265.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 194.15
+    },
+    {
+     "discount": 0.1,
+     "revenue": 169.29
+    },
+    {
+     "discount": 0.0,
+     "revenue": 360.0
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1771.88
+    },
+    {
+     "discount": 0.0,
+     "revenue": 46.74
+    },
+    {
+     "discount": 0.0,
+     "revenue": 99.95
+    },
+    {
+     "discount": 0.0,
+     "revenue": 47.2
+    },
+    {
+     "discount": 0.05,
+     "revenue": 54.89
+    },
+    {
+     "discount": 0.0,
+     "revenue": 730.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 353.65
+    },
+    {
+     "discount": 0.05,
+     "revenue": 18.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 129.35
+    },
+    {
+     "discount": 0.05,
+     "revenue": 68.9
+    },
+    {
+     "discount": 0.15,
+     "revenue": 10.51
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1245.42
+    },
+    {
+     "discount": 0.0,
+     "revenue": 60.84
+    },
+    {
+     "discount": 0.05,
+     "revenue": 101.94
+    },
+    {
+     "discount": 0.1,
+     "revenue": 425.2
+    },
+    {
+     "discount": 0.1,
+     "revenue": 118.44
+    },
+    {
+     "discount": 0.0,
+     "revenue": 74.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3240.76
+    },
+    {
+     "discount": 0.05,
+     "revenue": 779.62
+    },
+    {
+     "discount": 0.05,
+     "revenue": 61.04
+    },
+    {
+     "discount": 0.0,
+     "revenue": 67.98
+    },
+    {
+     "discount": 0.0,
+     "revenue": 51.45
+    },
+    {
+     "discount": 0.0,
+     "revenue": 12.85
+    },
+    {
+     "discount": 0.0,
+     "revenue": 119.88
+    },
+    {
+     "discount": 0.1,
+     "revenue": 35.23
+    },
+    {
+     "discount": 0.0,
+     "revenue": 92.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1814.85
+    },
+    {
+     "discount": 0.2,
+     "revenue": 270.85
+    },
+    {
+     "discount": 0.1,
+     "revenue": 34.67
+    },
+    {
+     "discount": 0.0,
+     "revenue": 37.92
+    },
+    {
+     "discount": 0.05,
+     "revenue": 25.03
+    },
+    {
+     "discount": 0.0,
+     "revenue": 795.99
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1840.74
+    },
+    {
+     "discount": 0.2,
+     "revenue": 1448.12
+    },
+    {
+     "discount": 0.0,
+     "revenue": 41.8
+    },
+    {
+     "discount": 0.05,
+     "revenue": 61.89
+    },
+    {
+     "discount": 0.0,
+     "revenue": 260.98
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1008.3
+    },
+    {
+     "discount": 0.0,
+     "revenue": 159.44
+    },
+    {
+     "discount": 0.0,
+     "revenue": 500.74
+    },
+    {
+     "discount": 0.0,
+     "revenue": 513.36
+    },
+    {
+     "discount": 0.15,
+     "revenue": 315.51
+    },
+    {
+     "discount": 0.05,
+     "revenue": 642.54
+    },
+    {
+     "discount": 0.05,
+     "revenue": 340.57
+    },
+    {
+     "discount": 0.0,
+     "revenue": 84.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 24.81
+    },
+    {
+     "discount": 0.05,
+     "revenue": 36.74
+    },
+    {
+     "discount": 0.0,
+     "revenue": 8.17
+    },
+    {
+     "discount": 0.1,
+     "revenue": 50.62
+    },
+    {
+     "discount": 0.1,
+     "revenue": 3475.53
+    },
+    {
+     "discount": 0.0,
+     "revenue": 274.25
+    },
+    {
+     "discount": 0.0,
+     "revenue": 95.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 310.23
+    },
+    {
+     "discount": 0.0,
+     "revenue": 68.5
+    },
+    {
+     "discount": 0.0,
+     "revenue": 244.3
+    },
+    {
+     "discount": 0.05,
+     "revenue": 77.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 21.94
+    },
+    {
+     "discount": 0.1,
+     "revenue": 73.98
+    },
+    {
+     "discount": 0.0,
+     "revenue": 35.46
+    },
+    {
+     "discount": 0.0,
+     "revenue": 399.8
+    },
+    {
+     "discount": 0.05,
+     "revenue": 523.49
+    },
+    {
+     "discount": 0.1,
+     "revenue": 14.61
+    },
+    {
+     "discount": 0.1,
+     "revenue": 102.87
+    },
+    {
+     "discount": 0.0,
+     "revenue": 988.4
+    },
+    {
+     "discount": 0.15,
+     "revenue": 431.83
+    },
+    {
+     "discount": 0.15,
+     "revenue": 73.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 45.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 521.44
+    },
+    {
+     "discount": 0.05,
+     "revenue": 17.87
+    },
+    {
+     "discount": 0.0,
+     "revenue": 391.4
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1332.66
+    },
+    {
+     "discount": 0.0,
+     "revenue": 49.0
+    },
+    {
+     "discount": 0.0,
+     "revenue": 137.72
+    },
+    {
+     "discount": 0.0,
+     "revenue": 18.32
+    },
+    {
+     "discount": 0.0,
+     "revenue": 17.52
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3103.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 790.9
+    },
+    {
+     "discount": 0.15,
+     "revenue": 290.1
+    },
+    {
+     "discount": 0.0,
+     "revenue": 93.64
+    },
+    {
+     "discount": 0.15,
+     "revenue": 36.55
+    },
+    {
+     "discount": 0.0,
+     "revenue": 158.8
+    },
+    {
+     "discount": 0.05,
+     "revenue": 750.3
+    },
+    {
+     "discount": 0.0,
+     "revenue": 18.31
+    },
+    {
+     "discount": 0.0,
+     "revenue": 355.47
+    },
+    {
+     "discount": 0.0,
+     "revenue": 82.24
+    },
+    {
+     "discount": 0.05,
+     "revenue": 45.56
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2668.74
+    },
+    {
+     "discount": 0.0,
+     "revenue": 35.25
+    },
+    {
+     "discount": 0.1,
+     "revenue": 32.76
+    },
+    {
+     "discount": 0.15,
+     "revenue": 100.21
+    },
+    {
+     "discount": 0.0,
+     "revenue": 488.24
+    },
+    {
+     "discount": 0.15,
+     "revenue": 750.08
+    },
+    {
+     "discount": 0.0,
+     "revenue": 58.47
+    },
+    {
+     "discount": 0.1,
+     "revenue": 153.47
+    },
+    {
+     "discount": 0.15,
+     "revenue": 127.35
+    },
+    {
+     "discount": 0.15,
+     "revenue": 16.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 21.31
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2544.56
+    },
+    {
+     "discount": 0.1,
+     "revenue": 321.37
+    },
+    {
+     "discount": 0.1,
+     "revenue": 145.3
+    },
+    {
+     "discount": 0.1,
+     "revenue": 15.95
+    },
+    {
+     "discount": 0.0,
+     "revenue": 274.2
+    },
+    {
+     "discount": 0.05,
+     "revenue": 41.57
+    },
+    {
+     "discount": 0.15,
+     "revenue": 246.91
+    },
+    {
+     "discount": 0.05,
+     "revenue": 238.91
+    },
+    {
+     "discount": 0.2,
+     "revenue": 93.72
+    },
+    {
+     "discount": 0.15,
+     "revenue": 69.36
+    },
+    {
+     "discount": 0.0,
+     "revenue": 38.25
+    },
+    {
+     "discount": 0.0,
+     "revenue": 92.55
+    },
+    {
+     "discount": 0.2,
+     "revenue": 1285.58
+    },
+    {
+     "discount": 0.0,
+     "revenue": 26.43
+    },
+    {
+     "discount": 0.0,
+     "revenue": 343.59
+    },
+    {
+     "discount": 0.0,
+     "revenue": 137.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 45.2
+    },
+    {
+     "discount": 0.15,
+     "revenue": 771.26
+    },
+    {
+     "discount": 0.05,
+     "revenue": 26.53
+    },
+    {
+     "discount": 0.05,
+     "revenue": 35.95
+    },
+    {
+     "discount": 0.05,
+     "revenue": 333.34
+    },
+    {
+     "discount": 0.15,
+     "revenue": 634.88
+    },
+    {
+     "discount": 0.1,
+     "revenue": 282.94
+    },
+    {
+     "discount": 0.2,
+     "revenue": 72.93
+    },
+    {
+     "discount": 0.0,
+     "revenue": 175.52
+    },
+    {
+     "discount": 0.05,
+     "revenue": 31.08
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3252.12
+    },
+    {
+     "discount": 0.2,
+     "revenue": 91.08
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1027.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 400.32
+    },
+    {
+     "discount": 0.05,
+     "revenue": 299.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 589.72
+    },
+    {
+     "discount": 0.15,
+     "revenue": 2070.23
+    },
+    {
+     "discount": 0.0,
+     "revenue": 325.47
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1870.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 242.32
+    },
+    {
+     "discount": 0.05,
+     "revenue": 110.34
+    },
+    {
+     "discount": 0.05,
+     "revenue": 234.04
+    },
+    {
+     "discount": 0.0,
+     "revenue": 948.45
+    },
+    {
+     "discount": 0.1,
+     "revenue": 146.41
+    },
+    {
+     "discount": 0.0,
+     "revenue": 237.9
+    },
+    {
+     "discount": 0.0,
+     "revenue": 55.98
+    },
+    {
+     "discount": 0.05,
+     "revenue": 46.17
+    },
+    {
+     "discount": 0.2,
+     "revenue": 288.48
+    },
+    {
+     "discount": 0.0,
+     "revenue": 995.0
+    },
+    {
+     "discount": 0.0,
+     "revenue": 8.38
+    },
+    {
+     "discount": 0.0,
+     "revenue": 202.44
+    },
+    {
+     "discount": 0.0,
+     "revenue": 482.0
+    },
+    {
+     "discount": 0.05,
+     "revenue": 51.36
+    },
+    {
+     "discount": 0.0,
+     "revenue": 46.0
+    },
+    {
+     "discount": 0.0,
+     "revenue": 506.36
+    },
+    {
+     "discount": 0.05,
+     "revenue": 798.68
+    },
+    {
+     "discount": 0.0,
+     "revenue": 330.6
+    },
+    {
+     "discount": 0.0,
+     "revenue": 152.12
+    },
+    {
+     "discount": 0.0,
+     "revenue": 760.98
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3540.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 520.72
+    },
+    {
+     "discount": 0.0,
+     "revenue": 37.04
+    },
+    {
+     "discount": 0.0,
+     "revenue": 76.08
+    },
+    {
+     "discount": 0.0,
+     "revenue": 181.26
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1285.95
+    },
+    {
+     "discount": 0.1,
+     "revenue": 11.8
+    },
+    {
+     "discount": 0.15,
+     "revenue": 1142.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 16.38
+    },
+    {
+     "discount": 0.1,
+     "revenue": 718.4
+    },
+    {
+     "discount": 0.15,
+     "revenue": 196.86
+    },
+    {
+     "discount": 0.05,
+     "revenue": 176.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 458.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 638.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 29.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 8.2
+    },
+    {
+     "discount": 0.05,
+     "revenue": 312.15
+    },
+    {
+     "discount": 0.05,
+     "revenue": 16.02
+    },
+    {
+     "discount": 0.1,
+     "revenue": 122.94
+    },
+    {
+     "discount": 0.05,
+     "revenue": 200.44
+    },
+    {
+     "discount": 0.0,
+     "revenue": 180.99
+    },
+    {
+     "discount": 0.0,
+     "revenue": 48.08
+    },
+    {
+     "discount": 0.15,
+     "revenue": 369.88
+    },
+    {
+     "discount": 0.0,
+     "revenue": 36.39
+    },
+    {
+     "discount": 0.15,
+     "revenue": 202.57
+    },
+    {
+     "discount": 0.0,
+     "revenue": 829.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 41.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 18.54
+    },
+    {
+     "discount": 0.2,
+     "revenue": 89.55
+    },
+    {
+     "discount": 0.15,
+     "revenue": 2844.86
+    },
+    {
+     "discount": 0.15,
+     "revenue": 1400.36
+    },
+    {
+     "discount": 0.0,
+     "revenue": 357.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 18.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 17.42
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2762.84
+    },
+    {
+     "discount": 0.05,
+     "revenue": 663.86
+    },
+    {
+     "discount": 0.0,
+     "revenue": 115.65
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1112.9
+    },
+    {
+     "discount": 0.15,
+     "revenue": 1473.8
+    },
+    {
+     "discount": 0.1,
+     "revenue": 103.52
+    },
+    {
+     "discount": 0.1,
+     "revenue": 3452.04
+    },
+    {
+     "discount": 0.05,
+     "revenue": 11.19
+    },
+    {
+     "discount": 0.0,
+     "revenue": 235.36
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1629.4
+    },
+    {
+     "discount": 0.1,
+     "revenue": 48.63
+    },
+    {
+     "discount": 0.0,
+     "revenue": 203.97
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1634.57
+    },
+    {
+     "discount": 0.0,
+     "revenue": 33.58
+    },
+    {
+     "discount": 0.15,
+     "revenue": 241.08
+    },
+    {
+     "discount": 0.15,
+     "revenue": 176.29
+    },
+    {
+     "discount": 0.0,
+     "revenue": 374.3
+    },
+    {
+     "discount": 0.05,
+     "revenue": 7.89
+    },
+    {
+     "discount": 0.1,
+     "revenue": 253.05
+    },
+    {
+     "discount": 0.0,
+     "revenue": 349.68
+    },
+    {
+     "discount": 0.0,
+     "revenue": 503.6
+    },
+    {
+     "discount": 0.1,
+     "revenue": 464.69
+    },
+    {
+     "discount": 0.15,
+     "revenue": 366.65
+    },
+    {
+     "discount": 0.05,
+     "revenue": 687.99
+    },
+    {
+     "discount": 0.15,
+     "revenue": 354.72
+    },
+    {
+     "discount": 0.0,
+     "revenue": 74.28
+    },
+    {
+     "discount": 0.0,
+     "revenue": 532.46
+    },
+    {
+     "discount": 0.05,
+     "revenue": 115.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 325.92
+    },
+    {
+     "discount": 0.05,
+     "revenue": 8.89
+    },
+    {
+     "discount": 0.1,
+     "revenue": 22.97
+    },
+    {
+     "discount": 0.05,
+     "revenue": 289.03
+    },
+    {
+     "discount": 0.0,
+     "revenue": 50.96
+    },
+    {
+     "discount": 0.1,
+     "revenue": 162.49
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1182.65
+    },
+    {
+     "discount": 0.0,
+     "revenue": 453.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 484.74
+    },
+    {
+     "discount": 0.15,
+     "revenue": 34.51
+    },
+    {
+     "discount": 0.0,
+     "revenue": 21.09
+    },
+    {
+     "discount": 0.15,
+     "revenue": 141.75
+    },
+    {
+     "discount": 0.1,
+     "revenue": 250.88
+    },
+    {
+     "discount": 0.0,
+     "revenue": 721.05
+    },
+    {
+     "discount": 0.1,
+     "revenue": 141.62
+    },
+    {
+     "discount": 0.0,
+     "revenue": 65.0
+    },
+    {
+     "discount": 0.0,
+     "revenue": 119.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 521.8
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1665.41
+    },
+    {
+     "discount": 0.0,
+     "revenue": 23.36
+    },
+    {
+     "discount": 0.05,
+     "revenue": 37.63
+    },
+    {
+     "discount": 0.0,
+     "revenue": 77.14
+    },
+    {
+     "discount": 0.1,
+     "revenue": 73.28
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3198.16
+    },
+    {
+     "discount": 0.15,
+     "revenue": 960.67
+    },
+    {
+     "discount": 0.0,
+     "revenue": 17.72
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1390.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 18.26
+    },
+    {
+     "discount": 0.1,
+     "revenue": 595.15
+    },
+    {
+     "discount": 0.15,
+     "revenue": 138.46
+    },
+    {
+     "discount": 0.0,
+     "revenue": 109.46
+    },
+    {
+     "discount": 0.2,
+     "revenue": 10.3
+    },
+    {
+     "discount": 0.15,
+     "revenue": 24.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 21.19
+    },
+    {
+     "discount": 0.15,
+     "revenue": 7.97
+    },
+    {
+     "discount": 0.0,
+     "revenue": 149.36
+    },
+    {
+     "discount": 0.0,
+     "revenue": 66.04
+    },
+    {
+     "discount": 0.15,
+     "revenue": 19.43
+    },
+    {
+     "discount": 0.15,
+     "revenue": 21.06
+    },
+    {
+     "discount": 0.1,
+     "revenue": 104.8
+    },
+    {
+     "discount": 0.15,
+     "revenue": 607.97
+    },
+    {
+     "discount": 0.0,
+     "revenue": 393.15
+    },
+    {
+     "discount": 0.05,
+     "revenue": 77.33
+    },
+    {
+     "discount": 0.0,
+     "revenue": 11.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 63.6
+    },
+    {
+     "discount": 0.0,
+     "revenue": 464.55
+    },
+    {
+     "discount": 0.0,
+     "revenue": 9.23
+    },
+    {
+     "discount": 0.05,
+     "revenue": 55.05
+    },
+    {
+     "discount": 0.05,
+     "revenue": 11.65
+    },
+    {
+     "discount": 0.0,
+     "revenue": 25.83
+    },
+    {
+     "discount": 0.0,
+     "revenue": 641.9
+    },
+    {
+     "discount": 0.0,
+     "revenue": 81.5
+    },
+    {
+     "discount": 0.0,
+     "revenue": 23.79
+    },
+    {
+     "discount": 0.0,
+     "revenue": 498.96
+    },
+    {
+     "discount": 0.15,
+     "revenue": 434.81
+    },
+    {
+     "discount": 0.1,
+     "revenue": 29.4
+    },
+    {
+     "discount": 0.05,
+     "revenue": 73.59
+    },
+    {
+     "discount": 0.1,
+     "revenue": 435.89
+    },
+    {
+     "discount": 0.0,
+     "revenue": 64.5
+    },
+    {
+     "discount": 0.15,
+     "revenue": 55.31
+    },
+    {
+     "discount": 0.0,
+     "revenue": 528.96
+    },
+    {
+     "discount": 0.0,
+     "revenue": 293.49
+    },
+    {
+     "discount": 0.15,
+     "revenue": 3690.74
+    },
+    {
+     "discount": 0.2,
+     "revenue": 652.17
+    },
+    {
+     "discount": 0.15,
+     "revenue": 95.25
+    },
+    {
+     "discount": 0.2,
+     "revenue": 489.26
+    },
+    {
+     "discount": 0.0,
+     "revenue": 439.32
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1621.17
+    },
+    {
+     "discount": 0.2,
+     "revenue": 468.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 251.95
+    },
+    {
+     "discount": 0.1,
+     "revenue": 740.47
+    },
+    {
+     "discount": 0.05,
+     "revenue": 294.03
+    },
+    {
+     "discount": 0.0,
+     "revenue": 174.34
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1247.84
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1247.84
+    },
+    {
+     "discount": 0.05,
+     "revenue": 11.43
+    },
+    {
+     "discount": 0.0,
+     "revenue": 457.25
+    },
+    {
+     "discount": 0.0,
+     "revenue": 44.48
+    },
+    {
+     "discount": 0.15,
+     "revenue": 703.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 97.4
+    },
+    {
+     "discount": 0.05,
+     "revenue": 94.67
+    },
+    {
+     "discount": 0.1,
+     "revenue": 166.54
+    },
+    {
+     "discount": 0.0,
+     "revenue": 342.67
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2721.33
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1058.1
+    },
+    {
+     "discount": 0.1,
+     "revenue": 46.73
+    },
+    {
+     "discount": 0.1,
+     "revenue": 31.25
+    },
+    {
+     "discount": 0.0,
+     "revenue": 152.68
+    },
+    {
+     "discount": 0.2,
+     "revenue": 193.94
+    },
+    {
+     "discount": 0.1,
+     "revenue": 343.33
+    },
+    {
+     "discount": 0.05,
+     "revenue": 41.88
+    },
+    {
+     "discount": 0.0,
+     "revenue": 8.8
+    },
+    {
+     "discount": 0.15,
+     "revenue": 19.01
+    },
+    {
+     "discount": 0.15,
+     "revenue": 2118.03
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1459.77
+    },
+    {
+     "discount": 0.1,
+     "revenue": 148.39
+    },
+    {
+     "discount": 0.1,
+     "revenue": 81.65
+    },
+    {
+     "discount": 0.0,
+     "revenue": 650.25
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2219.38
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1289.42
+    },
+    {
+     "discount": 0.2,
+     "revenue": 198.88
+    },
+    {
+     "discount": 0.0,
+     "revenue": 52.2
+    },
+    {
+     "discount": 0.2,
+     "revenue": 29.14
+    },
+    {
+     "discount": 0.0,
+     "revenue": 328.83
+    },
+    {
+     "discount": 0.0,
+     "revenue": 63.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3635.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 327.56
+    },
+    {
+     "discount": 0.1,
+     "revenue": 23.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 38.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1781.55
+    },
+    {
+     "discount": 0.15,
+     "revenue": 1559.62
+    },
+    {
+     "discount": 0.0,
+     "revenue": 476.78
+    },
+    {
+     "discount": 0.05,
+     "revenue": 124.03
+    },
+    {
+     "discount": 0.15,
+     "revenue": 41.34
+    },
+    {
+     "discount": 0.05,
+     "revenue": 45.5
+    },
+    {
+     "discount": 0.1,
+     "revenue": 697.5
+    },
+    {
+     "discount": 0.1,
+     "revenue": 102.78
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2555.76
+    },
+    {
+     "discount": 0.1,
+     "revenue": 225.95
+    },
+    {
+     "discount": 0.05,
+     "revenue": 53.39
+    },
+    {
+     "discount": 0.0,
+     "revenue": 850.53
+    },
+    {
+     "discount": 0.1,
+     "revenue": 83.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2304.72
+    },
+    {
+     "discount": 0.15,
+     "revenue": 80.29
+    },
+    {
+     "discount": 0.1,
+     "revenue": 493.96
+    },
+    {
+     "discount": 0.1,
+     "revenue": 78.23
+    },
+    {
+     "discount": 0.0,
+     "revenue": 818.46
+    },
+    {
+     "discount": 0.0,
+     "revenue": 42.9
+    },
+    {
+     "discount": 0.1,
+     "revenue": 602.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 190.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 278.13
+    },
+    {
+     "discount": 0.15,
+     "revenue": 507.47
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1237.36
+    },
+    {
+     "discount": 0.0,
+     "revenue": 18.58
+    },
+    {
+     "discount": 0.0,
+     "revenue": 511.16
+    },
+    {
+     "discount": 0.05,
+     "revenue": 397.69
+    },
+    {
+     "discount": 0.0,
+     "revenue": 23.89
+    },
+    {
+     "discount": 0.2,
+     "revenue": 66.72
+    },
+    {
+     "discount": 0.0,
+     "revenue": 41.72
+    },
+    {
+     "discount": 0.15,
+     "revenue": 77.01
+    },
+    {
+     "discount": 0.0,
+     "revenue": 61.11
+    },
+    {
+     "discount": 0.15,
+     "revenue": 899.74
+    },
+    {
+     "discount": 0.1,
+     "revenue": 3772.39
+    },
+    {
+     "discount": 0.1,
+     "revenue": 4034.12
+    },
+    {
+     "discount": 0.1,
+     "revenue": 319.59
+    },
+    {
+     "discount": 0.05,
+     "revenue": 323.2
+    },
+    {
+     "discount": 0.2,
+     "revenue": 13.1
+    },
+    {
+     "discount": 0.1,
+     "revenue": 43.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 56.91
+    },
+    {
+     "discount": 0.0,
+     "revenue": 42.95
+    },
+    {
+     "discount": 0.0,
+     "revenue": 45.5
+    },
+    {
+     "discount": 0.1,
+     "revenue": 35.53
+    },
+    {
+     "discount": 0.0,
+     "revenue": 403.75
+    },
+    {
+     "discount": 0.0,
+     "revenue": 98.6
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1401.29
+    },
+    {
+     "discount": 0.2,
+     "revenue": 54.34
+    },
+    {
+     "discount": 0.0,
+     "revenue": 89.4
+    },
+    {
+     "discount": 0.15,
+     "revenue": 204.49
+    },
+    {
+     "discount": 0.0,
+     "revenue": 153.68
+    },
+    {
+     "discount": 0.0,
+     "revenue": 424.89
+    },
+    {
+     "discount": 0.0,
+     "revenue": 417.6
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1081.74
+    },
+    {
+     "discount": 0.0,
+     "revenue": 691.1
+    },
+    {
+     "discount": 0.0,
+     "revenue": 24.75
+    },
+    {
+     "discount": 0.0,
+     "revenue": 45.84
+    },
+    {
+     "discount": 0.0,
+     "revenue": 575.64
+    },
+    {
+     "discount": 0.15,
+     "revenue": 21.78
+    },
+    {
+     "discount": 0.1,
+     "revenue": 268.83
+    },
+    {
+     "discount": 0.0,
+     "revenue": 77.98
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1802.85
+    },
+    {
+     "discount": 0.05,
+     "revenue": 334.45
+    },
+    {
+     "discount": 0.05,
+     "revenue": 364.12
+    },
+    {
+     "discount": 0.0,
+     "revenue": 590.15
+    },
+    {
+     "discount": 0.1,
+     "revenue": 639.45
+    },
+    {
+     "discount": 0.0,
+     "revenue": 55.5
+    },
+    {
+     "discount": 0.05,
+     "revenue": 568.0
+    },
+    {
+     "discount": 0.05,
+     "revenue": 309.62
+    },
+    {
+     "discount": 0.05,
+     "revenue": 108.81
+    },
+    {
+     "discount": 0.0,
+     "revenue": 470.16
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2959.93
+    },
+    {
+     "discount": 0.15,
+     "revenue": 259.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 466.62
+    },
+    {
+     "discount": 0.05,
+     "revenue": 616.06
+    },
+    {
+     "discount": 0.15,
+     "revenue": 1497.32
+    },
+    {
+     "discount": 0.05,
+     "revenue": 855.1
+    },
+    {
+     "discount": 0.0,
+     "revenue": 93.65
+    },
+    {
+     "discount": 0.0,
+     "revenue": 670.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 47.95
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3349.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 501.15
+    },
+    {
+     "discount": 0.15,
+     "revenue": 471.79
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3064.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 240.92
+    },
+    {
+     "discount": 0.05,
+     "revenue": 53.01
+    },
+    {
+     "discount": 0.0,
+     "revenue": 138.27
+    },
+    {
+     "discount": 0.05,
+     "revenue": 70.42
+    },
+    {
+     "discount": 0.0,
+     "revenue": 409.56
+    },
+    {
+     "discount": 0.15,
+     "revenue": 3764.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 221.78
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1691.62
+    },
+    {
+     "discount": 0.1,
+     "revenue": 60.3
+    },
+    {
+     "discount": 0.2,
+     "revenue": 138.42
+    },
+    {
+     "discount": 0.05,
+     "revenue": 376.44
+    },
+    {
+     "discount": 0.0,
+     "revenue": 526.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 37.54
+    },
+    {
+     "discount": 0.0,
+     "revenue": 85.68
+    },
+    {
+     "discount": 0.15,
+     "revenue": 93.24
+    },
+    {
+     "discount": 0.15,
+     "revenue": 70.45
+    },
+    {
+     "discount": 0.0,
+     "revenue": 46.6
+    },
+    {
+     "discount": 0.15,
+     "revenue": 223.02
+    },
+    {
+     "discount": 0.0,
+     "revenue": 56.7
+    },
+    {
+     "discount": 0.05,
+     "revenue": 22.36
+    },
+    {
+     "discount": 0.0,
+     "revenue": 574.95
+    },
+    {
+     "discount": 0.05,
+     "revenue": 66.97
+    },
+    {
+     "discount": 0.0,
+     "revenue": 84.88
+    },
+    {
+     "discount": 0.0,
+     "revenue": 522.58
+    },
+    {
+     "discount": 0.0,
+     "revenue": 18.95
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1009.58
+    },
+    {
+     "discount": 0.0,
+     "revenue": 82.16
+    },
+    {
+     "discount": 0.0,
+     "revenue": 266.43
+    },
+    {
+     "discount": 0.2,
+     "revenue": 376.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3007.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 21.52
+    },
+    {
+     "discount": 0.0,
+     "revenue": 147.37
+    },
+    {
+     "discount": 0.1,
+     "revenue": 700.56
+    },
+    {
+     "discount": 0.1,
+     "revenue": 48.82
+    },
+    {
+     "discount": 0.05,
+     "revenue": 103.83
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1030.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1247.9
+    },
+    {
+     "discount": 0.0,
+     "revenue": 136.66
+    },
+    {
+     "discount": 0.0,
+     "revenue": 46.28
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1131.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 661.82
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2564.43
+    },
+    {
+     "discount": 0.05,
+     "revenue": 244.7
+    },
+    {
+     "discount": 0.05,
+     "revenue": 47.27
+    },
+    {
+     "discount": 0.05,
+     "revenue": 33.14
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1686.12
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1189.05
+    },
+    {
+     "discount": 0.0,
+     "revenue": 331.41
+    },
+    {
+     "discount": 0.15,
+     "revenue": 3421.68
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1394.52
+    },
+    {
+     "discount": 0.0,
+     "revenue": 325.94
+    },
+    {
+     "discount": 0.1,
+     "revenue": 55.86
+    },
+    {
+     "discount": 0.15,
+     "revenue": 256.99
+    },
+    {
+     "discount": 0.05,
+     "revenue": 98.09
+    },
+    {
+     "discount": 0.2,
+     "revenue": 26.95
+    },
+    {
+     "discount": 0.1,
+     "revenue": 507.56
+    },
+    {
+     "discount": 0.15,
+     "revenue": 312.15
+    },
+    {
+     "discount": 0.0,
+     "revenue": 39.52
+    },
+    {
+     "discount": 0.0,
+     "revenue": 376.26
+    },
+    {
+     "discount": 0.0,
+     "revenue": 351.3
+    },
+    {
+     "discount": 0.0,
+     "revenue": 600.78
+    },
+    {
+     "discount": 0.15,
+     "revenue": 124.75
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1734.78
+    },
+    {
+     "discount": 0.0,
+     "revenue": 427.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 19.18
+    },
+    {
+     "discount": 0.1,
+     "revenue": 449.1
+    },
+    {
+     "discount": 0.1,
+     "revenue": 510.3
+    },
+    {
+     "discount": 0.05,
+     "revenue": 94.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 8.46
+    },
+    {
+     "discount": 0.1,
+     "revenue": 202.55
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1846.26
+    },
+    {
+     "discount": 0.0,
+     "revenue": 78.58
+    },
+    {
+     "discount": 0.0,
+     "revenue": 67.68
+    },
+    {
+     "discount": 0.1,
+     "revenue": 251.82
+    },
+    {
+     "discount": 0.0,
+     "revenue": 975.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1261.9
+    },
+    {
+     "discount": 0.1,
+     "revenue": 83.38
+    },
+    {
+     "discount": 0.0,
+     "revenue": 197.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 16.94
+    },
+    {
+     "discount": 0.0,
+     "revenue": 544.84
+    },
+    {
+     "discount": 0.0,
+     "revenue": 123.51
+    },
+    {
+     "discount": 0.1,
+     "revenue": 33.95
+    },
+    {
+     "discount": 0.0,
+     "revenue": 33.1
+    },
+    {
+     "discount": 0.0,
+     "revenue": 115.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 135.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 30.1
+    },
+    {
+     "discount": 0.0,
+     "revenue": 983.97
+    },
+    {
+     "discount": 0.1,
+     "revenue": 189.08
+    },
+    {
+     "discount": 0.0,
+     "revenue": 377.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 92.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2964.65
+    },
+    {
+     "discount": 0.05,
+     "revenue": 717.74
+    },
+    {
+     "discount": 0.0,
+     "revenue": 287.88
+    },
+    {
+     "discount": 0.0,
+     "revenue": 268.89
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1280.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 325.76
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1342.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 36.0
+    },
+    {
+     "discount": 0.05,
+     "revenue": 642.58
+    },
+    {
+     "discount": 0.0,
+     "revenue": 199.0
+    },
+    {
+     "discount": 0.05,
+     "revenue": 8.64
+    },
+    {
+     "discount": 0.05,
+     "revenue": 594.05
+    },
+    {
+     "discount": 0.0,
+     "revenue": 506.9
+    },
+    {
+     "discount": 0.05,
+     "revenue": 874.57
+    },
+    {
+     "discount": 0.0,
+     "revenue": 17.3
+    },
+    {
+     "discount": 0.1,
+     "revenue": 502.39
+    },
+    {
+     "discount": 0.0,
+     "revenue": 508.52
+    },
+    {
+     "discount": 0.0,
+     "revenue": 23.32
+    },
+    {
+     "discount": 0.0,
+     "revenue": 230.84
+    },
+    {
+     "discount": 0.15,
+     "revenue": 419.56
+    },
+    {
+     "discount": 0.05,
+     "revenue": 36.71
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1833.3
+    },
+    {
+     "discount": 0.15,
+     "revenue": 61.09
+    },
+    {
+     "discount": 0.1,
+     "revenue": 74.48
+    },
+    {
+     "discount": 0.05,
+     "revenue": 89.26
+    },
+    {
+     "discount": 0.0,
+     "revenue": 49.8
+    },
+    {
+     "discount": 0.0,
+     "revenue": 33.12
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1119.36
+    },
+    {
+     "discount": 0.15,
+     "revenue": 22.89
+    },
+    {
+     "discount": 0.0,
+     "revenue": 268.74
+    },
+    {
+     "discount": 0.0,
+     "revenue": 25.9
+    },
+    {
+     "discount": 0.0,
+     "revenue": 568.62
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1412.25
+    },
+    {
+     "discount": 0.15,
+     "revenue": 1516.19
+    },
+    {
+     "discount": 0.05,
+     "revenue": 413.82
+    },
+    {
+     "discount": 0.15,
+     "revenue": 16.81
+    },
+    {
+     "discount": 0.0,
+     "revenue": 510.2
+    },
+    {
+     "discount": 0.05,
+     "revenue": 39.47
+    },
+    {
+     "discount": 0.05,
+     "revenue": 348.84
+    },
+    {
+     "discount": 0.0,
+     "revenue": 34.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 156.63
+    },
+    {
+     "discount": 0.05,
+     "revenue": 343.74
+    },
+    {
+     "discount": 0.15,
+     "revenue": 1064.42
+    },
+    {
+     "discount": 0.0,
+     "revenue": 107.3
+    },
+    {
+     "discount": 0.0,
+     "revenue": 119.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 40.7
+    },
+    {
+     "discount": 0.05,
+     "revenue": 57.62
+    },
+    {
+     "discount": 0.1,
+     "revenue": 335.21
+    },
+    {
+     "discount": 0.0,
+     "revenue": 55.47
+    },
+    {
+     "discount": 0.0,
+     "revenue": 519.22
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1350.24
+    },
+    {
+     "discount": 0.05,
+     "revenue": 15.79
+    },
+    {
+     "discount": 0.0,
+     "revenue": 964.8
+    },
+    {
+     "discount": 0.2,
+     "revenue": 36.8
+    },
+    {
+     "discount": 0.1,
+     "revenue": 308.72
+    },
+    {
+     "discount": 0.1,
+     "revenue": 32.18
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1675.06
+    },
+    {
+     "discount": 0.0,
+     "revenue": 16.74
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3310.48
+    },
+    {
+     "discount": 0.05,
+     "revenue": 41.21
+    },
+    {
+     "discount": 0.0,
+     "revenue": 108.35
+    },
+    {
+     "discount": 0.05,
+     "revenue": 150.27
+    },
+    {
+     "discount": 0.2,
+     "revenue": 29.02
+    },
+    {
+     "discount": 0.05,
+     "revenue": 230.21
+    },
+    {
+     "discount": 0.0,
+     "revenue": 310.04
+    },
+    {
+     "discount": 0.05,
+     "revenue": 44.51
+    },
+    {
+     "discount": 0.15,
+     "revenue": 2307.65
+    },
+    {
+     "discount": 0.15,
+     "revenue": 50.29
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2383.65
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2742.09
+    },
+    {
+     "discount": 0.2,
+     "revenue": 1787.81
+    },
+    {
+     "discount": 0.05,
+     "revenue": 38.42
+    },
+    {
+     "discount": 0.0,
+     "revenue": 642.64
+    },
+    {
+     "discount": 0.0,
+     "revenue": 517.12
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1331.76
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2320.68
+    },
+    {
+     "discount": 0.15,
+     "revenue": 49.56
+    },
+    {
+     "discount": 0.1,
+     "revenue": 3506.22
+    },
+    {
+     "discount": 0.0,
+     "revenue": 40.3
+    },
+    {
+     "discount": 0.2,
+     "revenue": 324.38
+    },
+    {
+     "discount": 0.0,
+     "revenue": 102.0
+    },
+    {
+     "discount": 0.0,
+     "revenue": 820.98
+    },
+    {
+     "discount": 0.0,
+     "revenue": 17.51
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2793.35
+    },
+    {
+     "discount": 0.0,
+     "revenue": 228.64
+    },
+    {
+     "discount": 0.15,
+     "revenue": 78.88
+    },
+    {
+     "discount": 0.0,
+     "revenue": 43.75
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1061.13
+    },
+    {
+     "discount": 0.05,
+     "revenue": 112.67
+    },
+    {
+     "discount": 0.0,
+     "revenue": 48.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1062.18
+    },
+    {
+     "discount": 0.0,
+     "revenue": 102.0
+    },
+    {
+     "discount": 0.2,
+     "revenue": 2305.76
+    },
+    {
+     "discount": 0.05,
+     "revenue": 39.18
+    },
+    {
+     "discount": 0.1,
+     "revenue": 519.64
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1202.97
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1169.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 182.84
+    },
+    {
+     "discount": 0.0,
+     "revenue": 113.43
+    },
+    {
+     "discount": 0.1,
+     "revenue": 478.89
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1912.83
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2003.19
+    },
+    {
+     "discount": 0.0,
+     "revenue": 10.98
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3158.1
+    },
+    {
+     "discount": 0.1,
+     "revenue": 51.03
+    },
+    {
+     "discount": 0.05,
+     "revenue": 628.89
+    },
+    {
+     "discount": 0.15,
+     "revenue": 177.48
+    },
+    {
+     "discount": 0.0,
+     "revenue": 116.39
+    },
+    {
+     "discount": 0.05,
+     "revenue": 906.01
+    },
+    {
+     "discount": 0.15,
+     "revenue": 19.29
+    },
+    {
+     "discount": 0.0,
+     "revenue": 513.28
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1677.08
+    },
+    {
+     "discount": 0.15,
+     "revenue": 806.46
+    },
+    {
+     "discount": 0.2,
+     "revenue": 210.48
+    },
+    {
+     "discount": 0.1,
+     "revenue": 45.54
+    },
+    {
+     "discount": 0.05,
+     "revenue": 495.36
+    },
+    {
+     "discount": 0.15,
+     "revenue": 56.33
+    },
+    {
+     "discount": 0.15,
+     "revenue": 292.09
+    },
+    {
+     "discount": 0.15,
+     "revenue": 32.16
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2277.95
+    },
+    {
+     "discount": 0.0,
+     "revenue": 567.96
+    },
+    {
+     "discount": 0.05,
+     "revenue": 67.09
+    },
+    {
+     "discount": 0.0,
+     "revenue": 339.03
+    },
+    {
+     "discount": 0.0,
+     "revenue": 849.69
+    },
+    {
+     "discount": 0.05,
+     "revenue": 177.53
+    },
+    {
+     "discount": 0.0,
+     "revenue": 16.28
+    },
+    {
+     "discount": 0.1,
+     "revenue": 46.76
+    },
+    {
+     "discount": 0.1,
+     "revenue": 760.2
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1065.46
+    },
+    {
+     "discount": 0.1,
+     "revenue": 351.86
+    },
+    {
+     "discount": 0.1,
+     "revenue": 34.7
+    },
+    {
+     "discount": 0.05,
+     "revenue": 213.48
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2511.06
+    },
+    {
+     "discount": 0.15,
+     "revenue": 10.68
+    },
+    {
+     "discount": 0.05,
+     "revenue": 250.4
+    },
+    {
+     "discount": 0.1,
+     "revenue": 205.71
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1190.79
+    },
+    {
+     "discount": 0.1,
+     "revenue": 711.38
+    },
+    {
+     "discount": 0.0,
+     "revenue": 39.38
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2581.52
+    },
+    {
+     "discount": 0.0,
+     "revenue": 229.44
+    },
+    {
+     "discount": 0.0,
+     "revenue": 52.71
+    },
+    {
+     "discount": 0.15,
+     "revenue": 14.85
+    },
+    {
+     "discount": 0.15,
+     "revenue": 510.17
+    },
+    {
+     "discount": 0.05,
+     "revenue": 23.29
+    },
+    {
+     "discount": 0.05,
+     "revenue": 311.22
+    },
+    {
+     "discount": 0.2,
+     "revenue": 41.11
+    },
+    {
+     "discount": 0.1,
+     "revenue": 33.64
+    },
+    {
+     "discount": 0.0,
+     "revenue": 114.42
+    },
+    {
+     "discount": 0.0,
+     "revenue": 3960.9
+    },
+    {
+     "discount": 0.15,
+     "revenue": 149.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1183.78
+    },
+    {
+     "discount": 0.05,
+     "revenue": 502.21
+    },
+    {
+     "discount": 0.0,
+     "revenue": 36.58
+    },
+    {
+     "discount": 0.1,
+     "revenue": 422.14
+    },
+    {
+     "discount": 0.05,
+     "revenue": 104.31
+    },
+    {
+     "discount": 0.0,
+     "revenue": 72.06
+    },
+    {
+     "discount": 0.1,
+     "revenue": 722.2
+    },
+    {
+     "discount": 0.0,
+     "revenue": 12.83
+    },
+    {
+     "discount": 0.15,
+     "revenue": 34.68
+    },
+    {
+     "discount": 0.0,
+     "revenue": 202.08
+    },
+    {
+     "discount": 0.05,
+     "revenue": 864.69
+    },
+    {
+     "discount": 0.05,
+     "revenue": 71.16
+    },
+    {
+     "discount": 0.05,
+     "revenue": 483.41
+    },
+    {
+     "discount": 0.0,
+     "revenue": 240.33
+    },
+    {
+     "discount": 0.0,
+     "revenue": 629.58
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2392.75
+    },
+    {
+     "discount": 0.05,
+     "revenue": 9.37
+    },
+    {
+     "discount": 0.0,
+     "revenue": 35.0
+    },
+    {
+     "discount": 0.05,
+     "revenue": 3246.72
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2012.52
+    },
+    {
+     "discount": 0.2,
+     "revenue": 48.8
+    },
+    {
+     "discount": 0.1,
+     "revenue": 39.98
+    },
+    {
+     "discount": 0.05,
+     "revenue": 883.9
+    },
+    {
+     "discount": 0.0,
+     "revenue": 160.38
+    },
+    {
+     "discount": 0.0,
+     "revenue": 36.39
+    },
+    {
+     "discount": 0.0,
+     "revenue": 196.24
+    },
+    {
+     "discount": 0.1,
+     "revenue": 35.32
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2284.48
+    },
+    {
+     "discount": 0.15,
+     "revenue": 176.65
+    },
+    {
+     "discount": 0.15,
+     "revenue": 326.77
+    },
+    {
+     "discount": 0.2,
+     "revenue": 61.42
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1352.46
+    },
+    {
+     "discount": 0.0,
+     "revenue": 46.44
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1837.96
+    },
+    {
+     "discount": 0.05,
+     "revenue": 56.97
+    },
+    {
+     "discount": 0.05,
+     "revenue": 11.06
+    },
+    {
+     "discount": 0.05,
+     "revenue": 2714.53
+    },
+    {
+     "discount": 0.0,
+     "revenue": 818.55
+    },
+    {
+     "discount": 0.0,
+     "revenue": 106.1
+    },
+    {
+     "discount": 0.15,
+     "revenue": 3261.24
+    },
+    {
+     "discount": 0.1,
+     "revenue": 294.81
+    },
+    {
+     "discount": 0.05,
+     "revenue": 24.99
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1024.88
+    },
+    {
+     "discount": 0.05,
+     "revenue": 74.19
+    },
+    {
+     "discount": 0.05,
+     "revenue": 1764.92
+    },
+    {
+     "discount": 0.15,
+     "revenue": 664.83
+    },
+    {
+     "discount": 0.0,
+     "revenue": 230.94
+    },
+    {
+     "discount": 0.0,
+     "revenue": 259.64
+    },
+    {
+     "discount": 0.0,
+     "revenue": 44.58
+    },
+    {
+     "discount": 0.2,
+     "revenue": 68.45
+    },
+    {
+     "discount": 0.1,
+     "revenue": 321.26
+    },
+    {
+     "discount": 0.05,
+     "revenue": 275.17
+    },
+    {
+     "discount": 0.0,
+     "revenue": 433.0
+    },
+    {
+     "discount": 0.0,
+     "revenue": 213.55
+    },
+    {
+     "discount": 0.05,
+     "revenue": 27.7
+    },
+    {
+     "discount": 0.0,
+     "revenue": 171.2
+    },
+    {
+     "discount": 0.2,
+     "revenue": 28.98
+    },
+    {
+     "discount": 0.05,
+     "revenue": 69.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 432.08
+    },
+    {
+     "discount": 0.0,
+     "revenue": 928.6
+    },
+    {
+     "discount": 0.0,
+     "revenue": 269.1
+    },
+    {
+     "discount": 0.0,
+     "revenue": 2877.0
+    },
+    {
+     "discount": 0.1,
+     "revenue": 1395.92
+    },
+    {
+     "discount": 0.0,
+     "revenue": 9.37
+    },
+    {
+     "discount": 0.2,
+     "revenue": 1349.6
+    },
+    {
+     "discount": 0.0,
+     "revenue": 555.24
+    },
+    {
+     "discount": 0.0,
+     "revenue": 71.57
+    },
+    {
+     "discount": 0.0,
+     "revenue": 656.96
+    },
+    {
+     "discount": 0.05,
+     "revenue": 97.14
+    },
+    {
+     "discount": 0.05,
+     "revenue": 36.91
+    },
+    {
+     "discount": 0.15,
+     "revenue": 183.87
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1289.3
+    },
+    {
+     "discount": 0.05,
+     "revenue": 20.58
+    },
+    {
+     "discount": 0.1,
+     "revenue": 2849.62
+    },
+    {
+     "discount": 0.1,
+     "revenue": 16.93
+    },
+    {
+     "discount": 0.05,
+     "revenue": 11.93
+    },
+    {
+     "discount": 0.05,
+     "revenue": 91.07
+    },
+    {
+     "discount": 0.0,
+     "revenue": 985.15
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1204.5
+    },
+    {
+     "discount": 0.0,
+     "revenue": 1279.4
+    },
+    {
+     "discount": 0.15,
+     "revenue": 81.63
+    },
+    {
+     "discount": 0.2,
+     "revenue": 34.88
+    },
+    {
+     "discount": 0.05,
+     "revenue": 94.9
+    },
+    {
+     "discount": 0.0,
+     "revenue": 229.56
+    },
+    {
+     "discount": 0.0,
+     "revenue": 946.4
+    },
+    {
+     "discount": 0.0,
+     "revenue": 350.0
+    },
+    {
+     "discount": 0.0,
+     "revenue": 982.2
+    },
+    {
+     "discount": 0.1,
+     "revenue": 346.0
+    }
+   ],
+   "total_rows": 1000
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

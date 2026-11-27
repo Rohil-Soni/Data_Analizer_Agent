@@ -1,0 +1,278 @@
+{
+ "result_id": "r5",
+ "tool": "create_chart",
+ "args": {
+  "dataset": "df_4",
+  "chart_type": "line",
+  "x": "period",
+  "y": "sum_revenue",
+  "color": "region"
+ },
+ "seconds": 0.2747,
+ "payload": {
+  "result_id": "r5",
+  "ok": true,
+  "summary": "Created a line chart: sum_revenue over period by region (48 points).",
+  "data": {
+   "chart_type": "line",
+   "x": "period",
+   "y": "sum_revenue",
+   "color": "region",
+   "n_points": 48,
+   "note": null,
+   "dataset": "df_4"
+  },
+  "table": {
+   "columns": [
+    "period",
+    "region",
+    "sum_revenue"
+   ],
+   "rows": [
+    {
+     "period": "2025-01",
+     "region": "North",
+     "sum_revenue": 31551.53
+    },
+    {
+     "period": "2025-01",
+     "region": "East",
+     "sum_revenue": 32637.35
+    },
+    {
+     "period": "2025-01",
+     "region": "South",
+     "sum_revenue": 35503.69
+    },
+    {
+     "period": "2025-01",
+     "region": "West",
+     "sum_revenue": 30304.5
+    },
+    {
+     "period": "2025-02",
+     "region": "North",
+     "sum_revenue": 29715.93
+    },
+    {
+     "period": "2025-02",
+     "region": "East",
+     "sum_revenue": 10731.45
+    },
+    {
+     "period": "2025-02",
+     "region": "South",
+     "sum_revenue": 15724.7
+    },
+    {
+     "period": "2025-02",
+     "region": "West",
+     "sum_revenue": 8922.22
+    },
+    {
+     "period": "2025-03",
+     "region": "North",
+     "sum_revenue": 13351.71
+    },
+    {
+     "period": "2025-03",
+     "region": "East",
+     "sum_revenue": 32662.01
+    },
+    {
+     "period": "2025-03",
+     "region": "South",
+     "sum_revenue": 21860.7
+    },
+    {
+     "period": "2025-03",
+     "region": "West",
+     "sum_revenue": 28287.98
+    },
+    {
+     "period": "2025-04",
+     "region": "North",
+     "sum_revenue": 45538.39
+    },
+    {
+     "period": "2025-04",
+     "region": "East",
+     "sum_revenue": 20135.74
+    },
+    {
+     "period": "2025-04",
+     "region": "South",
+     "sum_revenue": 26040.36
+    },
+    {
+     "period": "2025-04",
+     "region": "West",
+     "sum_revenue": 28907.88
+    },
+    {
+     "period": "2025-05",
+     "region": "North",
+     "sum_revenue": 29496.54
+    },
+    {
+     "period": "2025-05",
+     "region": "East",
+     "sum_revenue": 21015.29
+    },
+    {
+     "period": "2025-05",
+     "region": "South",
+     "sum_revenue": 20388.02
+    },
+    {
+     "period": "2025-05",
+     "region": "West",
+     "sum_revenue": 29388.52
+    },
+    {
+     "period": "2025-06",
+     "region": "North",
+     "sum_revenue": 30720.37
+    },
+    {
+     "period": "2025-06",
+     "region": "East",
+     "sum_revenue": 21060.14
+    },
+    {
+     "period": "2025-06",
+     "region": "South",
+     "sum_revenue": 33603.82
+    },
+    {
+     "period": "2025-06",
+     "region": "West",
+     "sum_revenue": 26869.86
+    },
+    {
+     "period": "2025-07",
+     "region": "North",
+     "sum_revenue": 19693.25
+    },
+    {
+     "period": "2025-07",
+     "region": "East",
+     "sum_revenue": 28552.06
+    },
+    {
+     "period": "2025-07",
+     "region": "South",
+     "sum_revenue": 30224.03
+    },
+    {
+     "period": "2025-07",
+     "region": "West",
+     "sum_revenue": 7815.25
+    },
+    {
+     "period": "2025-08",
+     "region": "North",
+     "sum_revenue": 9288.95
+    },
+    {
+     "period": "2025-08",
+     "region": "East",
+     "sum_revenue": 33648.85
+    },
+    {
+     "period": "2025-08",
+     "region": "South",
+     "sum_revenue": 20832.71
+    },
+    {
+     "period": "2025-08",
+     "region": "West",
+     "sum_revenue": 6613.24
+    },
+    {
+     "period": "2025-09",
+     "region": "North",
+     "sum_revenue": 33986.87
+    },
+    {
+     "period": "2025-09",
+     "region": "East",
+     "sum_revenue": 24385.64
+    },
+    {
+     "period": "2025-09",
+     "region": "South",
+     "sum_revenue": 15574.73
+    },
+    {
+     "period": "2025-09",
+     "region": "West",
+     "sum_revenue": 8130.99
+    },
+    {
+     "period": "2025-10",
+     "region": "North",
+     "sum_revenue": 31775.26
+    },
+    {
+     "period": "2025-10",
+     "region": "East",
+     "sum_revenue": 24051.69
+    },
+    {
+     "period": "2025-10",
+     "region": "South",
+     "sum_revenue": 20270.44
+    },
+    {
+     "period": "2025-10",
+     "region": "West",
+     "sum_revenue": 16515.41
+    },
+    {
+     "period": "2025-11",
+     "region": "North",
+     "sum_revenue": 23742.66
+    },
+    {
+     "period": "2025-11",
+     "region": "East",
+     "sum_revenue": 33721.6
+    },
+    {
+     "period": "2025-11",
+     "region": "South",
+     "sum_revenue": 20564.78
+    },
+    {
+     "period": "2025-11",
+     "region": "West",
+     "sum_revenue": 31109.39
+    },
+    {
+     "period": "2025-12",
+     "region": "North",
+     "sum_revenue": 24798.65
+    },
+    {
+     "period": "2025-12",
+     "region": "East",
+     "sum_revenue": 32857.67
+    },
+    {
+     "period": "2025-12",
+     "region": "South",
+     "sum_revenue": 17969.54
+    },
+    {
+     "period": "2025-12",
+     "region": "West",
+     "sum_revenue": 12166.02
+    }
+   ],
+   "total_rows": 48
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

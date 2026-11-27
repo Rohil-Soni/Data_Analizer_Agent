@@ -1,0 +1,436 @@
+{
+ "result_id": "r3",
+ "tool": "trend_analysis",
+ "args": {
+  "dataset": "df",
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "metric": {
+   "column": "revenue",
+   "function": "sum"
+  },
+  "by": "product_category"
+ },
+ "seconds": 0.0336,
+ "payload": {
+  "result_id": "r3",
+  "ok": true,
+  "summary": "Trend of sum_revenue per quarter. Electronics: no clear trend (slope -9,955.03 per quarter, R\u00b2 0.11); peak 2025Q2, trough 2025Q3; anomalous periods: none | Furniture: no clear trend (slope +4,328.47 per quarter, R\u00b2 0.28); peak 2025Q3, trough 2025Q1; anomalous periods: none | Clothing: no clear trend (slope +622.61 per quarter, R\u00b2 0.67); peak 2025Q3, trough 2025Q1; anomalous periods: none | Groceries: no clear trend (slope +633.89 per quarter, R\u00b2 0.19); peak 2025Q2, trough 2025Q3; anomalous periods: none | Toys: no clear trend (slope +283.88 per quarter, R\u00b2 0.13); peak 2025Q2, trough 2025Q1; anomalous periods: none. Saved as 'df_3'.",
+  "output_dataset": "df_3",
+  "data": {
+   "metric": "sum_revenue",
+   "time_grain": "quarter",
+   "series": {
+    "Electronics": {
+     "n_periods": 4,
+     "direction": "no clear trend",
+     "anomalies": [],
+     "peak": {
+      "period": "2025Q2",
+      "value": 333164.93
+     },
+     "trough": {
+      "period": "2025Q3",
+      "value": 238746.57
+     },
+     "first": {
+      "period": "2025Q1",
+      "value": 291253.77
+     },
+     "last": {
+      "period": "2025Q4",
+      "value": 289543.11
+     },
+     "change_first_to_last_pct": -0.587343,
+     "slope": -9955.034,
+     "intercept": 303109.646,
+     "r2": 0.11064,
+     "p_value": 0.667374,
+     "below_trend_periods": [
+      "2025Q1",
+      "2025Q3"
+     ]
+    },
+    "Furniture": {
+     "n_periods": 4,
+     "direction": "no clear trend",
+     "anomalies": [],
+     "peak": {
+      "period": "2025Q3",
+      "value": 94956.26
+     },
+     "trough": {
+      "period": "2025Q1",
+      "value": 69411.06
+     },
+     "first": {
+      "period": "2025Q1",
+      "value": 69411.06
+     },
+     "last": {
+      "period": "2025Q4",
+      "value": 80694.42
+     },
+     "change_first_to_last_pct": 16.255853,
+     "slope": 4328.466,
+     "intercept": 76153.156,
+     "r2": 0.276512,
+     "p_value": 0.474155,
+     "below_trend_periods": [
+      "2025Q1",
+      "2025Q4"
+     ]
+    },
+    "Clothing": {
+     "n_periods": 4,
+     "direction": "no clear trend",
+     "anomalies": [],
+     "peak": {
+      "period": "2025Q3",
+      "value": 30492.17
+     },
+     "trough": {
+      "period": "2025Q1",
+      "value": 28205.75
+     },
+     "first": {
+      "period": "2025Q1",
+      "value": 28205.75
+     },
+     "last": {
+      "period": "2025Q4",
+      "value": 29985.64
+     },
+     "change_first_to_last_pct": 6.31038,
+     "slope": 622.61,
+     "intercept": 28638.41,
+     "r2": 0.671688,
+     "p_value": 0.180434,
+     "below_trend_periods": [
+      "2025Q1",
+      "2025Q4"
+     ]
+    },
+    "Groceries": {
+     "n_periods": 4,
+     "direction": "no clear trend",
+     "anomalies": [],
+     "peak": {
+      "period": "2025Q2",
+      "value": 10801.5
+     },
+     "trough": {
+      "period": "2025Q3",
+      "value": 7473.9
+     },
+     "first": {
+      "period": "2025Q1",
+      "value": 7568.63
+     },
+     "last": {
+      "period": "2025Q4",
+      "value": 10790.79
+     },
+     "change_first_to_last_pct": 42.572566,
+     "slope": 633.888,
+     "intercept": 8207.873,
+     "r2": 0.187249,
+     "p_value": 0.567277,
+     "below_trend_periods": [
+      "2025Q1",
+      "2025Q3"
+     ]
+    },
+    "Toys": {
+     "n_periods": 4,
+     "direction": "no clear trend",
+     "anomalies": [],
+     "peak": {
+      "period": "2025Q2",
+      "value": 10073.77
+     },
+     "trough": {
+      "period": "2025Q1",
+      "value": 7640.22
+     },
+     "first": {
+      "period": "2025Q1",
+      "value": 7640.22
+     },
+     "last": {
+      "period": "2025Q4",
+      "value": 8870.0
+     },
+     "change_first_to_last_pct": 16.096133,
+     "slope": 283.878,
+     "intercept": 8525.983,
+     "r2": 0.131703,
+     "p_value": 0.637091,
+     "below_trend_periods": [
+      "2025Q1",
+      "2025Q4"
+     ]
+    }
+   },
+   "incomplete_last_period": null
+  },
+  "table": {
+   "columns": [
+    "period",
+    "product_category",
+    "sum_revenue",
+    "pct_vs_prev",
+    "rolling_mean",
+    "trend",
+    "residual",
+    "vs_trend",
+    "robust_z",
+    "anomaly"
+   ],
+   "rows": [
+    {
+     "period": "2025Q1",
+     "product_category": "Electronics",
+     "sum_revenue": 291253.77,
+     "pct_vs_prev": null,
+     "rolling_mean": 291253.77,
+     "trend": 303109.646,
+     "residual": -11855.876,
+     "vs_trend": "below",
+     "robust_z": -0.366138,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q2",
+     "product_category": "Electronics",
+     "sum_revenue": 333164.93,
+     "pct_vs_prev": 14.389912,
+     "rolling_mean": 312209.35,
+     "trend": 293154.612,
+     "residual": 40010.318,
+     "vs_trend": "above",
+     "robust_z": 0.982862,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q3",
+     "product_category": "Electronics",
+     "sum_revenue": 238746.57,
+     "pct_vs_prev": -28.339826,
+     "rolling_mean": 287721.756667,
+     "trend": 283199.578,
+     "residual": -44453.008,
+     "vs_trend": "below",
+     "robust_z": -1.213964,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q4",
+     "product_category": "Electronics",
+     "sum_revenue": 289543.11,
+     "pct_vs_prev": 21.276343,
+     "rolling_mean": 287151.536667,
+     "trend": 273244.544,
+     "residual": 16298.566,
+     "vs_trend": "above",
+     "robust_z": 0.366138,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q1",
+     "product_category": "Furniture",
+     "sum_revenue": 69411.06,
+     "pct_vs_prev": null,
+     "rolling_mean": 69411.06,
+     "trend": 76153.156,
+     "residual": -6742.096,
+     "vs_trend": "below",
+     "robust_z": -0.589361,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q2",
+     "product_category": "Furniture",
+     "sum_revenue": 85521.68,
+     "pct_vs_prev": 23.210451,
+     "rolling_mean": 77466.37,
+     "trend": 80481.622,
+     "residual": 5040.058,
+     "vs_trend": "above",
+     "robust_z": 0.589361,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q3",
+     "product_category": "Furniture",
+     "sum_revenue": 94956.26,
+     "pct_vs_prev": 11.031799,
+     "rolling_mean": 83296.333333,
+     "trend": 84810.088,
+     "residual": 10146.172,
+     "vs_trend": "above",
+     "robust_z": 1.100193,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q4",
+     "product_category": "Furniture",
+     "sum_revenue": 80694.42,
+     "pct_vs_prev": -15.019378,
+     "rolling_mean": 87057.453333,
+     "trend": 89138.554,
+     "residual": -8444.134,
+     "vs_trend": "below",
+     "robust_z": -0.759639,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q1",
+     "product_category": "Clothing",
+     "sum_revenue": 28205.75,
+     "pct_vs_prev": null,
+     "rolling_mean": 28205.75,
+     "trend": 28638.41,
+     "residual": -432.66,
+     "vs_trend": "below",
+     "robust_z": -0.605952,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q2",
+     "product_category": "Clothing",
+     "sum_revenue": 29605.74,
+     "pct_vs_prev": 4.963491,
+     "rolling_mean": 28905.745,
+     "trend": 29261.02,
+     "residual": 344.72,
+     "vs_trend": "above",
+     "robust_z": 0.605952,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q3",
+     "product_category": "Clothing",
+     "sum_revenue": 30492.17,
+     "pct_vs_prev": 2.994115,
+     "rolling_mean": 29434.553333,
+     "trend": 29883.63,
+     "residual": 608.54,
+     "vs_trend": "above",
+     "robust_z": 1.017238,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q4",
+     "product_category": "Clothing",
+     "sum_revenue": 29985.64,
+     "pct_vs_prev": -1.661181,
+     "rolling_mean": 30027.85,
+     "trend": 30506.24,
+     "residual": -520.6,
+     "vs_trend": "below",
+     "robust_z": -0.743048,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q1",
+     "product_category": "Groceries",
+     "sum_revenue": 7568.63,
+     "pct_vs_prev": null,
+     "rolling_mean": 7568.63,
+     "trend": 8207.873,
+     "residual": -639.243,
+     "vs_trend": "below",
+     "robust_z": -0.342701,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q2",
+     "product_category": "Groceries",
+     "sum_revenue": 10801.5,
+     "pct_vs_prev": 42.714071,
+     "rolling_mean": 9185.065,
+     "trend": 8841.761,
+     "residual": 1959.739,
+     "vs_trend": "above",
+     "robust_z": 1.006299,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q3",
+     "product_category": "Groceries",
+     "sum_revenue": 7473.9,
+     "pct_vs_prev": -30.806832,
+     "rolling_mean": 8614.676667,
+     "trend": 9475.649,
+     "residual": -2001.749,
+     "vs_trend": "below",
+     "robust_z": -1.049909,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q4",
+     "product_category": "Groceries",
+     "sum_revenue": 10790.79,
+     "pct_vs_prev": 44.379641,
+     "rolling_mean": 9688.73,
+     "trend": 10109.537,
+     "residual": 681.253,
+     "vs_trend": "above",
+     "robust_z": 0.342701,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q1",
+     "product_category": "Toys",
+     "sum_revenue": 7640.22,
+     "pct_vs_prev": null,
+     "rolling_mean": 7640.22,
+     "trend": 8525.983,
+     "residual": -885.763,
+     "vs_trend": "below",
+     "robust_z": -0.925732,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q2",
+     "product_category": "Toys",
+     "sum_revenue": 10073.77,
+     "pct_vs_prev": 31.851831,
+     "rolling_mean": 8856.995,
+     "trend": 8809.861,
+     "residual": 1263.909,
+     "vs_trend": "above",
+     "robust_z": 1.930661,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q3",
+     "product_category": "Toys",
+     "sum_revenue": 9223.21,
+     "pct_vs_prev": -8.443314,
+     "rolling_mean": 8979.066667,
+     "trend": 9093.739,
+     "residual": 129.471,
+     "vs_trend": "above",
+     "robust_z": 0.423268,
+     "anomaly": false
+    },
+    {
+     "period": "2025Q4",
+     "product_category": "Toys",
+     "sum_revenue": 8870.0,
+     "pct_vs_prev": -3.829578,
+     "rolling_mean": 9388.993333,
+     "trend": 9377.617,
+     "residual": -507.617,
+     "vs_trend": "below",
+     "robust_z": -0.423268,
+     "anomaly": false
+    }
+   ],
+   "total_rows": 20
+  }
+ },
+ "notes": []
+}

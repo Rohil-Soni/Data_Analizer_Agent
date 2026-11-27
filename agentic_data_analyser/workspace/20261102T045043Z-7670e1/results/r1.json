@@ -1,0 +1,101 @@
+{
+ "result_id": "r1",
+ "tool": "compare_periods",
+ "args": {
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "period_a": "2025Q2",
+  "period_b": "2025Q3",
+  "metric": {
+   "column": "revenue",
+   "function": "sum"
+  },
+  "by": [
+   "product_category"
+  ]
+ },
+ "seconds": 0.0072,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "sum_revenue fell from 469,167.62 (2025Q2) to 380,892.11 (2025Q3), change -88,275.51 (-18.8%). Broken down by product_category. Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "metric": "sum_revenue",
+   "period_a": "2025Q2",
+   "period_b": "2025Q3",
+   "total_a": 469167.62,
+   "total_b": 380892.11,
+   "total_change": -88275.51,
+   "total_pct_change": -18.815346,
+   "top_drivers": [
+    {
+     "product_category": "Electronics",
+     "change": -94418.36
+    },
+    {
+     "product_category": "Groceries",
+     "change": -3327.6
+    },
+    {
+     "product_category": "Toys",
+     "change": -850.56
+    }
+   ]
+  },
+  "table": {
+   "columns": [
+    "product_category",
+    "2025Q2",
+    "2025Q3",
+    "change",
+    "pct_change",
+    "share_of_total_change_pct"
+   ],
+   "rows": [
+    {
+     "product_category": "Electronics",
+     "2025Q2": 333164.93,
+     "2025Q3": 238746.57,
+     "change": -94418.36,
+     "pct_change": -28.339826,
+     "share_of_total_change_pct": 106.958725
+    },
+    {
+     "product_category": "Groceries",
+     "2025Q2": 10801.5,
+     "2025Q3": 7473.9,
+     "change": -3327.6,
+     "pct_change": -30.806832,
+     "share_of_total_change_pct": 3.769562
+    },
+    {
+     "product_category": "Toys",
+     "2025Q2": 10073.77,
+     "2025Q3": 9223.21,
+     "change": -850.56,
+     "pct_change": -8.443314,
+     "share_of_total_change_pct": 0.963529
+    },
+    {
+     "product_category": "Clothing",
+     "2025Q2": 29605.74,
+     "2025Q3": 30492.17,
+     "change": 886.43,
+     "pct_change": 2.994115,
+     "share_of_total_change_pct": -1.004163
+    },
+    {
+     "product_category": "Furniture",
+     "2025Q2": 85521.68,
+     "2025Q3": 94956.26,
+     "change": 9434.58,
+     "pct_change": 11.031799,
+     "share_of_total_change_pct": -10.687653
+    }
+   ],
+   "total_rows": 5
+  }
+ },
+ "notes": []
+}

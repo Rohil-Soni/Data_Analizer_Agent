@@ -1,0 +1,68 @@
+{
+ "result_id": "r5",
+ "tool": "aggregate",
+ "args": {
+  "dataset": "df",
+  "group_by": [
+   "product_category"
+  ],
+  "metrics": [
+   {
+    "column": "revenue",
+    "function": "sum"
+   },
+   {
+    "column": "units",
+    "function": "sum"
+   }
+  ],
+  "sort_by": "sum_revenue"
+ },
+ "seconds": 0.0021,
+ "payload": {
+  "result_id": "r5",
+  "ok": true,
+  "summary": "Computed sum_revenue, sum_units by product_category over 3,169 rows \u2192 5 row(s). Saved as 'df_3'.",
+  "output_dataset": "df_3",
+  "data": {
+   "total_sum_revenue": 1674023.12,
+   "total_sum_units": 10133.0
+  },
+  "table": {
+   "columns": [
+    "product_category",
+    "sum_revenue",
+    "sum_units"
+   ],
+   "rows": [
+    {
+     "product_category": "Electronics",
+     "sum_revenue": 1152708.38,
+     "sum_units": 2658
+    },
+    {
+     "product_category": "Furniture",
+     "sum_revenue": 330583.42,
+     "sum_units": 1518
+    },
+    {
+     "product_category": "Clothing",
+     "sum_revenue": 118289.3,
+     "sum_units": 1954
+    },
+    {
+     "product_category": "Groceries",
+     "sum_revenue": 36634.82,
+     "sum_units": 3049
+    },
+    {
+     "product_category": "Toys",
+     "sum_revenue": 35807.2,
+     "sum_units": 954
+    }
+   ],
+   "total_rows": 5
+  }
+ },
+ "notes": []
+}

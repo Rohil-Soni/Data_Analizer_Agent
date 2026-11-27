@@ -1,0 +1,53 @@
+{
+ "result_id": "r2",
+ "tool": "create_chart",
+ "args": {
+  "chart_type": "bar",
+  "x": "region",
+  "y": "mean_revenue",
+  "dataset": "df_1",
+  "title": "Average Order Value by Region"
+ },
+ "seconds": 0.0251,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Created a bar chart: mean_revenue by region (4 bars; first North = 563.05).",
+  "data": {
+   "chart_type": "bar",
+   "x": "region",
+   "y": "mean_revenue",
+   "color": null,
+   "n_points": 4,
+   "note": null,
+   "dataset": "df_1"
+  },
+  "table": {
+   "columns": [
+    "region",
+    "mean_revenue"
+   ],
+   "rows": [
+    {
+     "region": "North",
+     "mean_revenue": 563.048264
+    },
+    {
+     "region": "East",
+     "mean_revenue": 528.635084
+    },
+    {
+     "region": "South",
+     "mean_revenue": 522.224039
+    },
+    {
+     "region": "West",
+     "mean_revenue": 496.012427
+    }
+   ],
+   "total_rows": 4
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}

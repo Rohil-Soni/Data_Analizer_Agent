@@ -1,0 +1,48 @@
+{
+ "result_id": "r6",
+ "tool": "column_values",
+ "args": {
+  "column": "customer_segment",
+  "dataset": "df"
+ },
+ "seconds": 0.0047,
+ "payload": {
+  "result_id": "r6",
+  "ok": true,
+  "summary": "'customer_segment' has 3 distinct value(s); 3: Consumer (1,089), Corporate (1,049), Small Business (1,031)",
+  "data": {
+   "column": "customer_segment",
+   "kind": "text",
+   "distinct": 3,
+   "missing": 0,
+   "matches": 3,
+   "values": [
+    "Consumer",
+    "Corporate",
+    "Small Business"
+   ]
+  },
+  "table": {
+   "columns": [
+    "value",
+    "count"
+   ],
+   "rows": [
+    {
+     "value": "Consumer",
+     "count": 1089
+    },
+    {
+     "value": "Corporate",
+     "count": 1049
+    },
+    {
+     "value": "Small Business",
+     "count": 1031
+    }
+   ],
+   "total_rows": 3
+  }
+ },
+ "notes": []
+}

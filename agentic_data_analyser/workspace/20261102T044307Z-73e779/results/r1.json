@@ -1,0 +1,64 @@
+{
+ "result_id": "r1",
+ "tool": "correlation",
+ "args": {
+  "dataset": "df",
+  "columns": [
+   "discount",
+   "revenue"
+  ],
+  "method": "pearson"
+ },
+ "seconds": 0.0111,
+ "payload": {
+  "result_id": "r1",
+  "ok": true,
+  "summary": "Pearson correlation over 1 pair(s). Strongest: discount ~ revenue r = -0.066 (negligible). Saved as 'df_1'.",
+  "output_dataset": "df_1",
+  "data": {
+   "method": "pearson",
+   "strongest": {
+    "column_a": "discount",
+    "column_b": "revenue",
+    "r": -0.066353
+   },
+   "matrix": {
+    "discount": {
+     "discount": 1.0,
+     "revenue": -0.0664
+    },
+    "revenue": {
+     "discount": -0.0664,
+     "revenue": 1.0
+    }
+   }
+  },
+  "table": {
+   "columns": [
+    "column_a",
+    "column_b",
+    "r",
+    "p_value",
+    "n",
+    "strength"
+   ],
+   "rows": [
+    {
+     "column_a": "discount",
+     "column_b": "revenue",
+     "r": -0.066353,
+     "p_value": 0.000215,
+     "n": 3106,
+     "strength": "negligible"
+    }
+   ],
+   "total_rows": 1
+  },
+  "notes": [
+   "Correlation measures association, not causation."
+  ]
+ },
+ "notes": [
+  "Correlation measures association, not causation."
+ ]
+}

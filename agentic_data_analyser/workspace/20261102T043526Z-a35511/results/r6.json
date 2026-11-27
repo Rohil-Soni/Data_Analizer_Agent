@@ -1,0 +1,158 @@
+{
+ "result_id": "r6",
+ "tool": "compare_periods",
+ "args": {
+  "dataset": "df",
+  "time_column": "order_date",
+  "time_grain": "quarter",
+  "period_a": "2025Q2",
+  "period_b": "2025Q3",
+  "metric": {
+   "column": "revenue",
+   "function": "sum"
+  },
+  "by": [
+   "product",
+   "region"
+  ],
+  "top_n": 10
+ },
+ "seconds": 0.0102,
+ "payload": {
+  "result_id": "r6",
+  "ok": true,
+  "summary": "sum_revenue fell from 469,167.62 (2025Q2) to 380,892.11 (2025Q3), change -88,275.51 (-18.8%). Broken down by product, region. Saved as 'df_5'.",
+  "output_dataset": "df_5",
+  "data": {
+   "metric": "sum_revenue",
+   "period_a": "2025Q2",
+   "period_b": "2025Q3",
+   "total_a": 469167.62,
+   "total_b": 380892.11,
+   "total_change": -88275.51,
+   "total_pct_change": -18.815346,
+   "top_drivers": [
+    {
+     "product": "Laptop",
+     "region": "West",
+     "change": -27533.0
+    },
+    {
+     "product": "Smartphone",
+     "region": "West",
+     "change": -25301.39
+    },
+    {
+     "product": "Smartphone",
+     "region": "North",
+     "change": -25195.54
+    }
+   ]
+  },
+  "table": {
+   "columns": [
+    "product",
+    "region",
+    "2025Q2",
+    "2025Q3",
+    "change",
+    "pct_change",
+    "share_of_total_change_pct"
+   ],
+   "rows": [
+    {
+     "product": "Laptop",
+     "region": "West",
+     "2025Q2": 38183.0,
+     "2025Q3": 10650.0,
+     "change": -27533.0,
+     "pct_change": -72.108006,
+     "share_of_total_change_pct": 31.189851
+    },
+    {
+     "product": "Smartphone",
+     "region": "West",
+     "2025Q2": 31803.96,
+     "2025Q3": 6502.57,
+     "change": -25301.39,
+     "pct_change": -79.554213,
+     "share_of_total_change_pct": 28.661845
+    },
+    {
+     "product": "Smartphone",
+     "region": "North",
+     "2025Q2": 38437.72,
+     "2025Q3": 13242.18,
+     "change": -25195.54,
+     "pct_change": -65.548997,
+     "share_of_total_change_pct": 28.541936
+    },
+    {
+     "product": "Desk",
+     "region": "East",
+     "2025Q2": 19289.73,
+     "2025Q3": 10147.93,
+     "change": -9141.8,
+     "pct_change": -47.392058,
+     "share_of_total_change_pct": 10.355987
+    },
+    {
+     "product": "Laptop",
+     "region": "North",
+     "2025Q2": 45928.24,
+     "2025Q3": 37734.15,
+     "change": -8194.09,
+     "pct_change": -17.841071,
+     "share_of_total_change_pct": 9.282405
+    },
+    {
+     "product": "Smartphone",
+     "region": "South",
+     "2025Q2": 29185.27,
+     "2025Q3": 21253.63,
+     "change": -7931.64,
+     "pct_change": -27.17686,
+     "share_of_total_change_pct": 8.985097
+    },
+    {
+     "product": "Monitor",
+     "region": "North",
+     "2025Q2": 16607.84,
+     "2025Q3": 9100.19,
+     "change": -7507.65,
+     "pct_change": -45.205457,
+     "share_of_total_change_pct": 8.504794
+    },
+    {
+     "product": "Monitor",
+     "region": "West",
+     "2025Q2": 10235.46,
+     "2025Q3": 3276.31,
+     "change": -6959.15,
+     "pct_change": -67.990593,
+     "share_of_total_change_pct": 7.883444
+    },
+    {
+     "product": "Monitor",
+     "region": "South",
+     "2025Q2": 13986.36,
+     "2025Q3": 8089.76,
+     "change": -5896.6,
+     "pct_change": -42.159647,
+     "share_of_total_change_pct": 6.679769
+    },
+    {
+     "product": "Headphones",
+     "region": "West",
+     "2025Q2": 4943.84,
+     "2025Q3": 2130.6,
+     "change": -2813.24,
+     "pct_change": -56.903945,
+     "share_of_total_change_pct": 3.186886
+    }
+   ],
+   "total_rows": 10
+  }
+ },
+ "notes": []
+}

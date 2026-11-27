@@ -1,0 +1,56 @@
+{
+ "result_id": "r2",
+ "tool": "create_chart",
+ "args": {
+  "dataset": "df_1",
+  "chart_type": "bar",
+  "x": "product_category",
+  "y": "change"
+ },
+ "seconds": 0.0194,
+ "payload": {
+  "result_id": "r2",
+  "ok": true,
+  "summary": "Created a bar chart: change by product_category (5 bars; first Electronics = -94,418.36).",
+  "data": {
+   "chart_type": "bar",
+   "x": "product_category",
+   "y": "change",
+   "color": null,
+   "n_points": 5,
+   "note": null,
+   "dataset": "df_1"
+  },
+  "table": {
+   "columns": [
+    "product_category",
+    "change"
+   ],
+   "rows": [
+    {
+     "product_category": "Electronics",
+     "change": -94418.36
+    },
+    {
+     "product_category": "Groceries",
+     "change": -3327.6
+    },
+    {
+     "product_category": "Toys",
+     "change": -850.56
+    },
+    {
+     "product_category": "Clothing",
+     "change": 886.43
+    },
+    {
+     "product_category": "Furniture",
+     "change": 9434.58
+    }
+   ],
+   "total_rows": 5
+  },
+  "chart": "A chart was created and will be shown to the user."
+ },
+ "notes": []
+}
